@@ -1,0 +1,5226 @@
+initial	rhyme	reading	status	example_characters
+	aan	aan	attested	殷眼黫黰㗴㸶𤡥𦎣
+	aen	aen	attested	侒晏案荌䀂詽鴳䁙
+	an	an	attested	安岸按洝䅁喭頇鞌鴈㷳顏䮗
+	en	en	attested	犴豻偐堰雁雃楌鳫躽贋𤜵𥈔
+	eon	eon	attested	遃甗讞
+	ian	ian	attested	匽偃焉堰郾傿嫣漹鄢蔫蝘褗
+	ien	ien	attested	俓泿研圁珢焉硏釿揅嫣鄞鄢
+	in	in	attested	印因听咽垔垠㘻姻㧢洇垽宴
+	n	n	gap	
+	oen	oen	attested	圻䭓𤇯䭡
+	on	on	attested	垠泿恩煾
+	uaen	uaen	attested	冤婉惌晼菀畹睕蒬踠䡝鴛鵷
+	uan	uan	attested	夗宛怨苑倇眢琬葾蜿裷䥉𤗍
+	uen	uen	attested	听妘抎斦貟垽娟紜耺鄆雲愪
+	ueon	ueon	attested	悁蜎嬛𡷡
+	uin	uin	attested	囦肙剈弲淵㾓蜎奫裫噮蝹頵
+	un	un	attested	乚云圻夽忶沄芸垠員殷狺耘
+	uon	uon	gap	
+	waan	waan	gap	
+	waen	waen	gap	
+	wan	wan	gap	
+	woen	woen	gap	
+	won	won	gap	
+	wyn	wyn	gap	
+	yeon	yeon	gap	
+	yn	yn	gap	
+	aam	aam	attested	黤巖礹𪒠
+	aem	aem	attested	奄弇覎埯淹晻罨醃閹𡆑㛪𡹮
+	am	am	attested	唵埯庵喑媕嵁揜揞晻菴隌暗
+	em	em	attested	淊嵒揞羬顑韽麙黬黯𤟟𧇱
+	eom	eom	attested	俺崦渰碞裺𪙊𣃧𣄉𤗎㺂𦑎𧬌
+	iem	iem	attested	唫㤿掩荶訡媕揜㭺腌菴碞𣃰
+	im	im	attested	吟音崟㤿喑愔䅧窨僸趛檿𤃷
+	m	m	gap	
+	oem	oem	gap	
+	om	om	attested	隌蔭癊懕厴饜𢜰𤸌
+	ym	ym	gap	
+	yom	yom	gap	
+	aang	aang	attested	咉坱泱迎胦盎莖嫈罃褮醠嚶
+	aeng	aeng	attested	卬仰㭿鞕瀅𡵙㟅𢣙𨋕𩳍
+	ang	ang	attested	佒姎昂枊䒢俓映娙眏硬𧲱軮
+	eng	eng	attested	矨瑩鎣巊瀴䀴
+	eong	eong	gap	
+	iang	iang	attested	央怏炴秧紻鉠䬬駚霙㿮
+	ieng	ieng	attested	岟泱柍殃胦䄃詇鞅鴦𧵌
+	ing	ing	attested	嫈賏凝噟縈褮嬰應膺廮攖譍
+	iong	iong	attested	邕嗈雍噰壅擁澭郺雝罋廱灉
+	iung	iung	gap	
+	oeng	oeng	attested	塕蓊郺㮬𤌏𦉥
+	ong	ong	attested	瓮喁滃暡䐥顒鰅䩺𩔚𩤛𪖵
+	uaang	uaang	gap	
+	ueng	ueng	gap	
+	ung	ung	attested	翁勜螉甕罋㟅䈵䱵
+	waang	waang	gap	
+	waeng	waeng	gap	
+	wang	wang	gap	
+	wueng	wueng	gap	
+	wung	wung	gap	
+	yang	yang	gap	
+	yeng	yeng	gap	
+	yeong	yeong	gap	
+	yng	yng	gap	
+	aay	aay	attested	阸哇娃洼崖猚睚躷𠴺𨽴𩂢
+	aey	aey	attested	厓啀涯硋嵦矮隑隘閡䅬儗賹
+	ay	ay	attested	呃毐哀唉埃挨娾欸剴愛敳獃
+	eoy	eoy	gap	
+	ey	ey	attested	衣依㛄庡扆偯郼僾毅螘繶藙
+	uy	uy	attested	沂豙溰顗顡
+	waay	waay	gap	
+	waey	waey	gap	
+	way	way	gap	
+	wey	wey	gap	
+	wy	wy	gap	
+	y	y	gap	
+	yay	yay	gap	
+	aaw	aaw	attested	夭镺奡滶獒摮熬遨𢿣磝翺襖
+	aew	aew	attested	傲嗷嗸嫯嶅蔜墺螯鏖驁鰲𩑤
+	aw	aw	attested	敖奥樂燠磽聱謷鏊齩鷔𢧴𤏶
+	eow	eow	attested	芺懊蝹㤇䐿𩟇
+	ew	ew	attested	郩媪澳隩𧇠䜒𪁾
+	iaew	iaew	attested	拗眑袎軪靿箹㑃𠣑𢂊
+	iaw	iaw	attested	㕭坳狕咬窅梎鴢𥃯䫜
+	iew	iew	attested	夭仸妖枖殀芺祅訞
+	iw	iw	gap	
+	oew	oew	attested	剾歐毆甌蕅䁱謳醧藕鏂齵㸸
+	ow	ow	attested	𠙶偶區嘔塸漚耦膒蓲瞘櫙髃
+	yeow	yeow	gap	
+	aei	aei	attested	嗄䔽鴱藹𢣏𣋞𣩱䬵
+	ai	ai	attested	艾欬喝壒曖餲馤靄𧰿𪕭
+	i	i	attested	伊兒狋盻倚堄涯羛陭晲棿欹
+	uei	uei	attested	唯蜼蓶踓遺濰孈纗𢣘㨊𣄧𤀷
+	waei	waei	gap	
+	wai	wai	gap	
+	wi	wi	gap	
+	aak	aak	attested	峉啞詻頟額䩹𩚬䱮
+	aek	aek	attested	岳啞堮鄂楃腛遌箹鳽𠿟諤嬳
+	ak	ak	attested	咢偔捳喔㗁媉崿幄惡愕湂豟
+	ek	ek	attested	阸偓握渥艗鶂龏蠖鷁虉𠩫㧖
+	eok	eok	attested	厄戹呝蚅堊蝁臒鷽𢙣𦯏
+	iaak	iaak	attested	臒彠𡤬
+	iak	iak	attested	約葯嬳
+	iek	iek	attested	肊抑淢琙罭緎膉蜮億檍薏癔
+	ik	ik	attested	益域棫嗌憶澺嶷懝臆謚繶齸
+	iok	iok	gap	
+	iuk	iuk	attested	郁彧栯戫稶噢墺懊澳隩燠薁
+	oek	oek	gap	
+	ok	ok	attested	沃鋈觷鱟𤛹䁷䑁䮸
+	uaak	uaak	attested	擭濩彠㠛䪝
+	uek	uek	gap	
+	uk	uk	attested	屋剭殕餩𡲃䑁𦤼𨜘𪑱
+	waak	waak	gap	
+	waek	waek	gap	
+	yeok	yeok	gap	
+	yk	yk	gap	
+	aach	aach	attested	屰逆縌
+	ach	ach	attested	虐瘧磭
+	aech	aech	attested	𠱘㘙𥿬
+	och	och	attested	玉頊獄鳿
+	oech	oech	gap	
+	uch	uch	attested	砡
+	uech	uech	gap	
+	aat	aat	attested	圠穵軋婠聉揠猰䰲嗗嗢窫嫼
+	aet	aet	attested	劜胺閼餲靄𠥜𡇼𪆰
+	at	at	attested	刖咀咹𠱥堨頇遏頞嶭齃𢉥㩵
+	eot	eot	gap	
+	et	et	attested	𣎴屵歺圪妜耴枿聉聐隉槷櫱
+	iat	iat	attested	暍噦謁閼黦𡡕𢉥𩚴
+	iet	iet	attested	焆噦𠵭
+	it	it	attested	一乙弌妜抉咽䆕臬焆壹鳦亄
+	oet	oet	gap	
+	ot	ot	attested	圪抭疙觱𢔥𢯮
+	t	t	gap	
+	uet	uet	gap	
+	ut	ut	attested	仡尉崛菀熨蔚黦欝鬱灪爩𥘄
+	waet	waet	gap	
+	wat	wat	gap	
+	woet	woet	gap	
+	wot	wot	gap	
+	yeot	yeot	gap	
+	yt	yt	gap	
+	aats	aats	attested	𦘍
+	aets	aets	attested	糱𡴎䡾䶬
+	ats	ats	attested	闑孼㜸讞
+	eots	eots	gap	
+	ets	ets	attested	櫱蠥钀𤅊
+	uts	uts	attested	屹䁌䬑
+	aap	aap	attested	庘押閘㬎儑鴨壓㾑䆘
+	aep	aep	attested	砐唈䑥媕罨盦鞥礘㔩𡀾𩇠𩋊
+	ap	ap	attested	佮哈姶庵廅搕罯礏鰪𤸱𨂁
+	eop	eop	gap	
+	ep	ep	attested	凹浥圔䀴𨂁
+	iep	iep	attested	浥殗腌罨裛鄓餣㡋㪑𢽱䁆𦀖
+	ip	ip	attested	邑唈悒挹浥䓃揖煜裛厭嬮擪
+	oep	oep	gap	
+	op	op	attested	嶪𠟪𩼋
+	p	p	gap	
+	yp	yp	gap	
+	av	av	attested	魥𥋙
+	eov	eov	gap	
+	ev	ev	attested	業澲驜鸈𠄅㗼𢢜䧨
+	iv	iv	attested	熠
+	ov	ov	attested	鄴㸣𩑃䲜
+	aenn	aenn	attested	虤
+	ann	ann	attested	言䇾甗巘䓂𧥜
+	enn	enn	attested	彥唁喭嵃諺𤫣
+	eonn	eonn	attested	這巘齴
+	onn	onn	attested	屵琂鬳𤬝𪗛
+	aeyh	aeyh	gap	
+	ah	ah	attested	牙厊吾庌砑衙齖㿿
+	ayh	ayh	attested	乂刈艾㣻㲼䖊䢃𩾘
+	emh	emh	attested	广噞嬐儼釅𠆲𢇘㢂䉷䲓
+	eomh	eomh	attested	隒嶮嚴顩驗曮礹𪙊𣄝
+	ueh	ueh	attested	圄魚馭漁鋙聱蘌𩺰䥏𩼪
+	uh	uh	attested	圉御敔衙語䰻禦篽齬籞䁩
+	ar	ar	attested	兒㛅洏眲貳陾樲髶鴯邇臡𣚊
+	er	er	attested	二耳峏洱耏栭胹唲婼衈駬鮞
+	r	r	gap	
+			gap	
+	a	a	attested	丫疋覀呀犽亞枒芽迓俹啞婭
+	aa	aa	attested	我妿阿哦峩娿莪䄉痾蛾鈳誐
+	aae	aae	gap	
+	ae	ae	attested	侉妸俄娥涐椏睋硪騀鵝㧴㫊
+	ao	ao	attested	垚堯嶢𠹑
+	au	au	attested	僥澆獟顤𪖐
+	e	e	attested	埶槸蓺褹藝囈㓷㦣䆿
+	eo	eo	gap	
+	eou	eou	attested	泑飫箊黝𧍘𩜏
+	eu	eu	attested	扵怮幽瘀鄔醧𡫽
+	ia	ia	gap	
+	iaeu	iaeu	gap	
+	iau	iau	attested	幺怮杳苭窅窈偠窔婹葽鴢騕
+	ie	ie	attested	瘞䔽餲䋵𦝲
+	ieu	ieu	attested	約要喓腰葽䙅邀闄蟯𧍔䳩
+	iou	iou	attested	妋怮麀䬀憂優嚘懮瀀獶鄾櫌
+	iu	iu	attested	幼呦於眑唹淤蚴棜菸䬀𢆶𢮁
+	o	o	attested	五圬扝汚吳吾忤旿娛悮捂烏
+	oe	oe	attested	午仵伍汙杇於迕洿娪峿悟浯
+	oeu	oeu	gap	
+	ou	ou	attested	牛𪖐
+	u	u	attested	于吁羽芋雨禺竽娛栩祤媀㝢
+	ua	ua	attested	𠏃𦚢
+	uae	uae	gap	
+	ue	ue	attested	宇汙邘杅玗迂盂俁禹釪雩堣
+	ueo	ueo	gap	
+	uu	uu	attested	扜迂紆虶陓蓲䨕䩽
+	wa	wa	gap	
+	wae	wae	gap	
+	yeo	yeo	gap	
+	yeou	yeou	gap	
+zh	aan	zhaan	attested	琖盞醆譠㣶𧣴
+zh	aen	zhaen	attested	袒綻𤣆䋎
+zh	an	zhan	attested	拃䎒䩆
+zh	en	zhen	attested	旃栴嫸醆戰橏燀皽顫䁴䆄𨭖
+zh	eon	zheon	attested	樿氈旜饘鸇𠟉㔊𥊳䎒𦗢䡀𩔣
+zh	ian	zhian	attested	㐱唇㖘畛眞敐裖瑱賑鎭䢻䳲
+zh	ien	zhien	attested	挋娠振紾軫塡䟴磌稹薽𦕑𩒉
+zh	in	zhin	attested	侲珍胗屒帪疹眕桭袗診槇甄
+zh	n	zhn	gap	
+zh	oen	zhoen	gap	
+zh	on	zhon	gap	
+zh	uaen	zhuaen	gap	
+zh	uan	zhuan	attested	孨剬專跧嫥篿顓囀鱄鷒𡇰𡰝
+zh	uen	zhuen	attested	恮湍傳剸鄟膞甎竱諯蟤轉𣓧
+zh	ueon	zhueon	attested	沌堟傳椽瑑摶篆𦁆䧘
+zh	uin	zhuin	gap	
+zh	un	zhun	attested	屯肫迍盹窀准純埻惇訰準稕
+zh	uon	zhuon	gap	
+zh	waan	zhwaan	gap	
+zh	waen	zhwaen	gap	
+zh	wan	zhwan	attested	跧
+zh	woen	zhwoen	gap	
+zh	won	zhwon	gap	
+zh	wyn	zhwyn	gap	
+zh	yeon	zhyeon	gap	
+zh	yn	zhyn	attested	紖陣眹陳診趁塵敶䀕䍶䏖𨳌
+zh	aam	zhaam	attested	覱𩅼𩈻
+zh	aem	zhaem	gap	
+zh	am	zham	attested	斬鵮𣳤䩇
+zh	em	zhem	attested	站詀蘸𪉜
+zh	eom	zheom	attested	偡湛詀譧㴴𧸖
+zh	iem	zhiem	attested	厃枮揕戡椹葴詹䪴颭噡瞻簪
+zh	im	zhim	attested	旡占㘰坫枕砧針斟瑊碪撍箴
+zh	m	zhm	gap	
+zh	oem	zhoem	gap	
+zh	om	zhom	gap	
+zh	ym	zhym	attested	沉枕栚莐湛鰧顩㼉𦩗
+zh	yom	zhyom	gap	
+zh	aang	zhaang	attested	盯倀偵趟㡧𩏠𩘽
+zh	aeng	zhaeng	attested	杖盯長挰掁場揨棖湞䂻腸噇
+zh	ang	zhang	attested	丁仉朾壯妝張猙莊章脹痮墇
+zh	eng	zheng	attested	政楨鴊鯖𨺟
+zh	eong	zheong	attested	貞湞癥䋊䒱
+zh	iang	zhiang	gap	
+zh	ieng	zhieng	gap	
+zh	ing	zhing	attested	正氶延拯烝眐証鉦𦙫𨢹
+zh	iong	zhiong	gap	
+zh	iung	zhiung	gap	
+zh	oeng	zhoeng	attested	重緟蝩褈穜鮦襱𢝆𨉢䳯
+zh	ong	zhong	attested	伀妐彸忪炂冢䇗蚣衳偅喠堹
+zh	uaang	zhuaang	gap	
+zh	ueng	zhueng	attested	仲沖𦬕盅种翀蟲爞𩿀
+zh	ung	zhung	attested	中𦬕衷鼨𣧩䈺𩅧
+zh	waang	zhwaang	gap	
+zh	waeng	zhwaeng	gap	
+zh	wang	zhwang	gap	
+zh	wueng	zhwueng	gap	
+zh	wung	zhwung	gap	
+zh	yang	zhyang	gap	
+zh	yeng	zhyeng	gap	
+zh	yeong	zhyeong	gap	
+zh	yng	zhyng	attested	呈徎程䇸裎瞪㽀𪑬𪒘
+zh	aay	zhaay	attested	債
+zh	aey	zhaey	attested	豸廌𧳋
+zh	ay	zhay	attested	祭齋𨝋
+zh	eoy	zheoy	gap	
+zh	ey	zhey	attested	榸瘵𪘨
+zh	uy	zhuy	gap	
+zh	waay	zhwaay	attested	膪𢕮
+zh	waey	zhwaey	attested	尵㧳𩓬
+zh	way	zhway	attested	𩬳
+zh	wey	zhwey	gap	
+zh	wy	zhwy	attested	桘椎腄槌甀硾膇墜縋錘顀懟
+zh	y	zhy	attested	池阤坻岻彽治庤值𠊷㨁畤痔
+zh	yay	zhyay	gap	
+zh	aaw	zhaaw	attested	爪笊罩摷罺鵃鵫㕚𠿈𦬔䝖䞴
+zh	aew	zhaew	attested	䄻棹濯櫂㷹
+zh	aw	zhaw	attested	抓啁鳭瑵䈇嘲獠癄𢁬䍜𦗔䝤
+zh	eow	zheow	attested	垗旐朝䍮肇趙潮鼂𠧞
+zh	ew	zhew	attested	朝𦩻
+zh	iaew	zhiaew	gap	
+zh	iaw	zhiaw	gap	
+zh	iew	zhiew	gap	
+zh	iw	zhiw	gap	
+zh	oew	zhoew	gap	
+zh	ow	zhow	gap	
+zh	yeow	zhyeow	gap	
+zh	aei	zhaei	attested	𦤧
+zh	ai	zhai	gap	
+zh	i	zhi	attested	之支𠂔只伎旨厎坁志忮汥沚
+zh	uei	zhuei	gap	
+zh	waei	zhwaei	gap	
+zh	wai	zhwai	gap	
+zh	wi	zhwi	attested	追娺惴萑箠錐鵻轛𦓝䨨䮔䶆
+zh	aak	zhaak	attested	杔虴窄笮舴嫡諎㳻𤜤
+zh	aek	zhaek	attested	宅翟澤嬥濯䕪蠗鐲鸅𢺡𤂥㺟
+zh	ak	zhak	attested	厇捉桌㧻斮晫棏琢䐁嘖幘摘
+zh	ek	zhek	attested	咋矺啅涿責菿債斀𢽚䊞𦟜𧐐
+zh	eok	zheok	attested	卓倬啄嫧斲諑噣㩇𤟍𥢔𩔳
+zh	iaak	zhiaak	gap	
+zh	iak	zhiak	gap	
+zh	iek	zhiek	gap	
+zh	ik	zhik	attested	夨仄拓戠稙墌摭樴䗪織職蹠
+zh	iok	zhiok	gap	
+zh	iuk	zhiuk	gap	
+zh	oek	zhoek	attested	蠋
+zh	ok	zhok	attested	属燭韣孎欘矚钃𢒔𤷚䌵
+zh	uaak	zhuaak	gap	
+zh	uek	zhuek	attested	妯舳筑篴𧏿䮱
+zh	uk	zhuk	attested	竹柷喌琡粥築
+zh	waak	zhwaak	gap	
+zh	waek	zhwaek	gap	
+zh	yeok	zhyeok	gap	
+zh	yk	zhyk	attested	直𡸜犆潪擲擿蹢躑䐈𧓸䵂
+zh	aach	zhaach	attested	勺妁彴灼斫斮櫡鐯𣃈𥖛𧘑䶂
+zh	ach	zhach	attested	犳芍酌焯著擆禚䅵謶繳㣿𥯩
+zh	aech	zhaech	attested	著
+zh	och	zhoch	attested	瘃噣蠋屬囑鸀斸蠾㰲䟉
+zh	oech	zhoech	attested	躅蠾
+zh	uch	zhuch	attested	竺祝茿筑縬𡎺𥴁
+zh	uech	zhuech	attested	柚逐軸碡蓫鱁
+zh	aat	zhaat	attested	扎札茁娺紮聉蚻窡鵽𠿡㱜𩿤
+zh	aet	zhaet	attested	悊瀄
+zh	at	zhat	attested	哳眣窡錣鵽𢧖𧶇
+zh	eot	zheot	attested	折拙炪梲𠭴䀿䂐䩢𩍕䫎
+zh	et	zhet	attested	浙晢晣䖦準蝃靼䏳𨢬䪼
+zh	iat	zhiat	gap	
+zh	iet	zhiet	gap	
+zh	it	zhit	attested	侄挃桎秷蛭劕螲礩騭鑕㗧䑇
+zh	oet	zhoet	gap	
+zh	ot	zhot	gap	
+zh	t	zht	gap	
+zh	uet	zhuet	attested	术炢𦬸
+zh	ut	zhut	attested	茁窋逫𠭴𡢑䂐
+zh	waet	zhwaet	gap	
+zh	wat	zhwat	gap	
+zh	woet	zhwoet	gap	
+zh	wot	zhwot	gap	
+zh	yeot	zhyeot	gap	
+zh	yt	zhyt	attested	妷帙姪柣秩紩翐袠豑𡙮𣗻𧽮
+zh	aats	zhaats	attested	叕茁喆畷餟
+zh	aets	zhaets	attested	剟蜇
+zh	ats	zhats	attested	啜腏醊擳㘉
+zh	eots	zheots	attested	徹撤澈轍㯙
+zh	ets	zhets	attested	哲惙掇楖罬綴輟櫛嚞𥠈𧖀䟾
+zh	uts	zhuts	attested	泏絀㑁㤕𦦖
+zh	aap	zhaap	gap	
+zh	aep	zhaep	attested	喋霅擖鞢𠗨𤁳
+zh	ap	zhap	attested	譫
+zh	eop	zheop	attested	㙷
+zh	ep	zhep	attested	眨偛劄𠍹㞚𥀈𧉫䙄䛽
+zh	iep	zhiep	attested	汁戢霅濈謺囁襵𠿠𡂣𡠗𧥄䜆
+zh	ip	zhip	attested	執㗊慴摺慹蕺霵𣠞
+zh	oep	zhoep	gap	
+zh	op	zhop	gap	
+zh	p	zhp	gap	
+zh	yp	zhyp	attested	俋蟄譶㙷㞏䐲
+zh	av	zhav	gap	
+zh	eov	zheov	attested	殜䐑
+zh	ev	zhev	attested	耴㭯輒鮿襵㡇𢬴𦯍
+zh	iv	zhiv	attested	瓡縶懾讋𥊬𧤏䥍
+zh	ov	zhov	gap	
+zh	aenn	zhaenn	attested	紾溱樼轃邅瀙㞡
+zh	ann	zhann	attested	㜊潧臻襢驙𣐽𣓀𧎰
+zh	enn	zhenn	attested	展㠭搌搸榛蓁輾皽𩥇鱣𧝑𧤛
+zh	eonn	zheonn	attested	廛緾邅瀍鄽纏躔㙻𧔊𧾍𨷭
+zh	onn	zhonn	gap	
+zh	aeyh	zhaeyh	gap	
+zh	ah	zhah	attested	炙者柘爹堵嗻樜蔗諸赭遮䗪
+zh	ayh	zhayh	gap	
+zh	emh	zhemh	attested	沾霑𪏉
+zh	eomh	zheomh	attested	誗㶣𪏂
+zh	ueh	zhueh	attested	宁佇苧茅涂除紵筯箸蒢篨𦿀
+zh	uh	zhuh	attested	俎猪陼著詝煑褚豬瀦櫫櫧藸
+zh	ar	zhar	gap	
+zh	er	zher	gap	
+zh	r	zhr	gap	
+zh		zh	gap	
+zh	a	zha	attested	灹咋咤哆柤笮溠樝膪鮓謯㓃
+zh	aa	zhaa	attested	奼厏浾痄渣觰皻㪥𤹡𥰭
+zh	aae	zhaae	gap	
+zh	ae	zhae	attested	秅茶梌荼䖳塗䣝𡝐𡨀𣘻𤶠䅊
+zh	ao	zhao	gap	
+zh	au	zhau	gap	
+zh	e	zhe	attested	制迣狾晢淛䇽䎺製𠛐㝂𢝃𤴟
+zh	eo	zheo	attested	彘滯銐璏蹛𦭮𩻼
+zh	eou	zheou	gap	
+zh	eu	zheu	attested	招沼昭炤盄釗菬詔照鉊䈃鵃
+zh	ia	zhia	gap	
+zh	iaeu	zhiaeu	gap	
+zh	iau	zhiau	attested	冑棸幬繇薵鯈躊䈙䛆𪇘
+zh	ie	zhie	gap	
+zh	ieu	zhieu	attested	怞胄紬椆菗葤綢裯檮𠷎𪆇
+zh	iou	zhiou	gap	
+zh	iu	zhiu	attested	侜咮洲啁郰鄒甃皺賙輖噣齱
+zh	o	zho	gap	
+zh	oe	zhoe	gap	
+zh	oeu	zhoeu	attested	伷宙疛紂酎稠駎儔鮋懤鮦燽
+zh	ou	zhou	attested	州舟扭肘周帚疛婤郮陬晭棷
+zh	u	zhu	attested	丶主朱侏拄注柱邾疰祩秼㑳
+zh	ua	zhua	gap	
+zh	uae	zhuae	gap	
+zh	ue	zhue	attested	住笍啜嵀牏裯廚醊餟幮蹰䄌
+zh	ueo	zhueo	attested	𨮱
+zh	uu	zhuu	attested	亍住枓壴炷珠硃絑袾誅𪐴鼄
+zh	wa	zhwa	attested	檛膼髽簻𥬸
+zh	wae	zhwae	gap	
+zh	yeo	zhyeo	gap	
+zh	yeou	zhyeou	gap	
+ch	aan	chaan	attested	丳剗鏟羼㦃㺗䐮
+ch	aen	chaen	gap	
+ch	an	chan	attested	㬄鏟羼㹽㾺䴼
+ch	en	chen	attested	幝繟闡𦆀𨼒
+ch	eon	cheon	attested	硟嘽灛
+ch	ian	chian	gap	
+ch	ien	chien	gap	
+ch	in	chin	attested	疢胂趁嗔瞋縝謓辴𣞟𤣆䐜
+ch	n	chn	gap	
+ch	oen	choen	gap	
+ch	on	chon	gap	
+ch	uaen	chuaen	gap	
+ch	uan	chuan	gap	
+ch	uen	chuen	attested	川舛穿荈剶釧喘猭諯竁鶨灥
+ch	ueon	chueon	gap	
+ch	uin	chuin	gap	
+ch	un	chun	attested	杶春偆惷椿楯瑃僢踳輴櫄鶞
+ch	uon	chuon	gap	
+ch	waan	chwaan	attested	㦃𥽽
+ch	waen	chwaen	gap	
+ch	wan	chwan	attested	篡
+ch	woen	chwoen	gap	
+ch	won	chwon	gap	
+ch	wyn	chwyn	gap	
+ch	yeon	chyeon	gap	
+ch	yn	chyn	gap	
+ch	aam	chaam	attested	儳懺醶𤮭
+ch	aem	chaem	attested	摲嚵攙㺖
+ch	am	cham	attested	妗琛綝緂槮賝磣瀋襜韂㙴𢛈
+ch	em	chem	attested	旵𠐩䑎䤘
+ch	eom	cheom	gap	
+ch	iem	chiem	gap	
+ch	im	chim	attested	參梫郴棽墋嵾裧幨踸鍖駸醦
+ch	m	chm	gap	
+ch	oem	choem	gap	
+ch	om	chom	attested	𠑆𨇧
+ch	ym	chym	gap	
+ch	yom	chyom	gap	
+ch	aang	chaang	attested	牚琤槍樘橕瞠竀鎗鐺㵾䟓
+ch	aeng	chaeng	gap	
+ch	ang	chang	attested	囪昶倀唱猖窓創敞棦琤菖搶
+ch	eng	cheng	attested	昌悵堫滄僘噌廠憃氅鏦𢠵𥍷
+ch	eong	cheong	attested	剏倡凈鬯琩傸愴裮磢鋹錚韔
+ch	iang	chiang	attested	爯偁睖僜稱䞓
+ch	ieng	chieng	attested	逞裎遉靗赬覴
+ch	ing	ching	attested	虰悜秤偵庱睈檉竀騁蟶䟓䩶
+ch	iong	chiong	gap	
+ch	iung	chiung	gap	
+ch	oeng	choeng	attested	埫傭潼衝褈罿𠟍䂌䝑𧼙𨙦𪒒
+ch	ong	chong	attested	喠憃憧艟寵蹱𠝤𦟛𧘂䡴𨤩𨿿
+ch	uaang	chuaang	gap	
+ch	ueng	chueng	gap	
+ch	ung	chung	attested	充忡㳘盅茺浺珫銃㤝䘪𪎽
+ch	waang	chwaang	gap	
+ch	waeng	chwaeng	gap	
+ch	wang	chwang	gap	
+ch	wueng	chwueng	gap	
+ch	wung	chwung	gap	
+ch	yang	chyang	gap	
+ch	yeng	chyeng	gap	
+ch	yeong	chyeong	gap	
+ch	yng	chyng	gap	
+ch	aay	chaay	attested	叉扠杈芆衩差訍釵靫瘥𠞊㳗
+ch	aey	chaey	gap	
+ch	ay	chay	attested	差茝搋㹗䞗
+ch	eoy	cheoy	gap	
+ch	ey	chey	gap	
+ch	uy	chuy	gap	
+ch	waay	chwaay	gap	
+ch	waey	chwaey	gap	
+ch	way	chway	attested	顡
+ch	wey	chwey	gap	
+ch	wy	chwy	gap	
+ch	y	chy	attested	杘哆垑恀差胵蚩郗痓笞脪廁
+ch	yay	chyay	gap	
+ch	aaw	chaaw	attested	仯抄煼嘮踔𤌉𦾱䰫
+ch	aew	chaew	attested	炒耖縐罺𦨖䫸𩱈
+ch	aw	chaw	attested	吵觘訬鈔趠謅䜈𩱦
+ch	eow	cheow	gap	
+ch	ew	chew	attested	𢁾超䫿𠰉
+ch	iaew	chiaew	gap	
+ch	iaw	chiaw	gap	
+ch	iew	chiew	gap	
+ch	iw	chiw	attested	怊欩朓巐
+ch	oew	choew	gap	
+ch	ow	chow	gap	
+ch	yeow	chyeow	gap	
+ch	aei	chaei	gap	
+ch	ai	chai	attested	慸蠆
+ch	i	chi	attested	佁妛侈卶姼祉恥㶴眙紕埴眵
+ch	uei	chuei	gap	
+ch	waei	chwaei	gap	
+ch	wai	chwai	attested	嘬𠽶𣤌䴝
+ch	wi	chwi	attested	夊出吹炊衰推揣蓷㪜㿷𥞃䶴
+ch	aak	chaak	attested	㿭𡍩𤖴𧼳𩎚𩑒
+ch	aek	chaek	attested	冊娕晫逴筴嫧憡皟齪齱㪬䃗
+ch	ak	chak	attested	拺柵娖笧策矠趠踔擉㥽𣆩𥭓
+ch	ek	chek	attested	𣤩𥛚
+ch	eok	cheok	gap	
+ch	iaak	chiaak	gap	
+ch	iak	chiak	gap	
+ch	iek	chiek	gap	
+ch	ik	chik	attested	彳赤恜蚇郝荲測滷慗遫趩瀷
+ch	iok	chiok	gap	
+ch	iuk	chiuk	gap	
+ch	oek	choek	attested	亍歜
+ch	ok	chok	attested	豖梀𥹵
+ch	uaak	chuaak	gap	
+ch	uek	chuek	gap	
+ch	uk	chuk	attested	尺斥侙勅栻畟敕淔烾惻飭𡍫
+ch	waak	chwaak	gap	
+ch	waek	chwaek	gap	
+ch	yeok	chyeok	gap	
+ch	yk	chyk	gap	
+ch	aach	chaach	attested	柵簎䜺
+ch	ach	chach	attested	㲋婥逴綽磭
+ch	aech	chaech	attested	辵婼繛蠚𤟭
+ch	och	choch	attested	㙇觕觸
+ch	oech	choech	attested	臅𢒔𧼙
+ch	uch	chuch	attested	柷苖俶敊埱珿荲傗琡滀鄐蓄
+ch	uech	chuech	gap	
+ch	aat	chaat	attested	察𣘤𥉻𩴳
+ch	aet	chaet	gap	
+ch	at	chat	attested	刹㔍𤁫䓭
+ch	eot	cheot	attested	屮聅𤿫
+ch	et	chet	attested	掣瘛
+ch	iat	chiat	gap	
+ch	iet	chiet	gap	
+ch	it	chit	attested	叱咥跮
+ch	oet	choet	gap	
+ch	ot	chot	gap	
+ch	t	cht	gap	
+ch	uet	chuet	gap	
+ch	ut	chut	attested	出怵欪𧺶䟣
+ch	waet	chwaet	gap	
+ch	wat	chwat	gap	
+ch	woet	chwoet	gap	
+ch	wot	chwot	gap	
+ch	yeot	chyeot	gap	
+ch	yt	chyt	attested	抶眣啜歠
+ch	aats	chaats	attested	詧䕓𪙻
+ch	aets	chaets	gap	
+ch	ats	chats	attested	獺䫄䵵
+ch	eots	cheots	attested	撤㔍䚢
+ch	ets	chets	attested	硩徹㓼𠞩䒆䜉𪘧
+ch	uts	chuts	attested	炪黜㤕𤝞
+ch	aap	chaap	gap	
+ch	aep	chaep	gap	
+ch	ap	chap	attested	𤜯笈喢
+ch	eop	cheop	gap	
+ch	ep	chep	attested	扱臿插疀㛼㷅
+ch	iep	chiep	gap	
+ch	ip	chip	attested	喢湁斟雴謵𡍪㞚𣠞䧪
+ch	oep	choep	gap	
+ch	op	chop	gap	
+ch	p	chp	gap	
+ch	yp	chyp	gap	
+ch	av	chav	attested	鍤𥃐
+ch	eov	cheov	gap	
+ch	ev	chev	attested	㤴煠锸䈎𥯥𩂻
+ch	iv	chiv	attested	㤴詀漐㚲𢕬㳧𦛖䙄
+ch	ov	chov	attested	𦑣
+ch	aenn	chaenn	gap	
+ch	ann	chann	attested	脠蕆儭嚫鏈櫬䞋𨩪
+ch	enn	chenn	attested	梴搌齔瀙襯㢟𣃘𧈪䩶
+ch	eonn	cheonn	attested	燀䵐
+ch	onn	chonn	gap	
+ch	aeyh	chaeyh	gap	
+ch	ah	chah	attested	斥車哆硨䞣撦奲㨋䰩
+ch	ayh	chayh	gap	
+ch	emh	chemh	attested	覘諂讇𡝫䀡
+ch	eomh	cheomh	gap	
+ch	ueh	chueh	gap	
+ch	uh	chuh	attested	初杵柠悇處楮絮楚筡摴褚儊
+ch	ar	char	gap	
+ch	er	cher	gap	
+ch	r	chr	gap	
+ch		ch	gap	
+ch	a	cha	attested	汊哆差䟕鎈𥘓䑡
+ch	aa	chaa	attested	叉杈靫艖𠞊䐤𧫗
+ch	aae	chaae	gap	
+ch	ae	chae	attested	奼岔侘詫㗬𤵾𧬮
+ch	ao	chao	gap	
+ch	au	chau	gap	
+ch	e	che	attested	掣揥傺𢜳䀸𥉻䚢𧼪䟷𨂰
+ch	eo	cheo	attested	跇痸銐慸瘛懘㑜𢘽𤢻𤸪
+ch	eou	cheou	gap	
+ch	eu	cheu	attested	弨怊眧楢麨𪍑
+ch	ia	chia	gap	
+ch	iaeu	chiaeu	gap	
+ch	iau	chiau	gap	
+ch	ie	chie	gap	
+ch	ieu	chieu	gap	
+ch	iou	chiou	gap	
+ch	iu	chiu	gap	
+ch	o	cho	gap	
+ch	oe	choe	gap	
+ch	oeu	choeu	gap	
+ch	ou	chou	attested	丑妯抽杻杽俞畜臭婤惆搊殠
+ch	u	chu	attested	芻袾樞貙𤠾䜴𩪍
+ch	ua	chua	gap	
+ch	uae	chuae	gap	
+ch	ue	chue	attested	毳竁𣃍㯔
+ch	ueo	chueo	gap	
+ch	uu	chuu	attested	姝菆犓𢨸䇬䐢䦌
+ch	wa	chwa	attested	䂳䊬
+ch	wae	chwae	gap	
+ch	yeo	chyeo	gap	
+ch	yeou	chyeou	gap	
+sh	aan	shaan	attested	山汕邖疝産嵼摌滻簅㦃㹌𥽽
+sh	aen	shaen	attested	柵訕𣧱
+sh	an	shan	attested	刪疝狦
+sh	en	shen	attested	埏扇挻傓脠㜣鯅㒄
+sh	eon	sheon	attested	煽羶䁴𥰢𦶋𧎥䘰
+sh	ian	shian	attested	阠伸矤哂紳𣢘
+sh	ien	shien	attested	弞呻胂神䰠㑗𣇗
+sh	in	shin	attested	申身抻柛矧娠眒晨訠訷頣𠲳
+sh	n	shn	gap	
+sh	oen	shoen	gap	
+sh	on	shon	gap	
+sh	uaen	shuaen	gap	
+sh	uan	shuan	gap	
+sh	uen	shuen	attested	栓舩船㝈𨏉
+sh	ueon	shueon	gap	
+sh	uin	shuin	gap	
+sh	un	shun	attested	吮盾紃眴脣揗舜順楯漘瞚蕣
+sh	uon	shuon	gap	
+sh	waan	shwaan	gap	
+sh	waen	shwaen	gap	
+sh	wan	shwan	attested	涮㝈𣠯
+sh	woen	shwoen	gap	
+sh	won	shwon	gap	
+sh	wyn	shwyn	gap	
+sh	yeon	shyeon	gap	
+sh	yn	shyn	gap	
+sh	aam	shaam	attested	彡㣌芟衫髟釤穇縿纔㨻㺑䀐
+sh	aem	shaem	gap	
+sh	am	sham	attested	㶒
+sh	em	shem	attested	杉檆醦櫼䀐𩃔𩌰
+sh	eom	sheom	attested	摻攕㺑𧀵𨏪𩁺
+sh	iem	shiem	gap	
+sh	im	shim	attested	沈穼苫宷痁閃掞深棽煔罧審
+sh	m	shm	gap	
+sh	oem	shoem	gap	
+sh	om	shom	gap	
+sh	ym	shym	attested	邥陝參淰森睒葚滲槮瘮曑瞫
+sh	yom	shyom	gap	
+sh	aang	shaang	attested	生狌牲珄省眚笙渻猩甥貹鉎
+sh	aeng	shaeng	gap	
+sh	ang	shang	attested	商湯塽慯漺蔏賞曏霜蟓觴雙
+sh	eng	sheng	attested	向珦爽塲樉瀧騻饟𢥠㦼𤳈𤵼
+sh	eong	sheong	attested	淙傷禓餉殤螪鸘㼽𦄍𨇯䵮䵼
+sh	iang	shiang	gap	
+sh	ieng	shieng	gap	
+sh	ing	shing	attested	升抍昇乗㱡陞剰勝椉塍塖媵
+sh	iong	shiong	gap	
+sh	iung	shiung	gap	
+sh	oeng	shoeng	gap	
+sh	ong	shong	attested	舂摏憃蹖𧐍𪄻
+sh	uaang	shuaang	gap	
+sh	ueng	shueng	gap	
+sh	ung	shung	gap	
+sh	waang	shwaang	gap	
+sh	waeng	shwaeng	gap	
+sh	wang	shwang	gap	
+sh	wueng	shwueng	gap	
+sh	wung	shwung	gap	
+sh	yang	shyang	gap	
+sh	yeng	shyeng	gap	
+sh	yeong	shyeong	gap	
+sh	yng	shyng	gap	
+sh	aay	shaay	attested	汛諰灑曬𨢦䵘
+sh	aey	shaey	attested	洒崽籭躧𩌦
+sh	ay	shay	attested	殺崽閷鎩𥳧𧜁
+sh	eoy	sheoy	gap	
+sh	ey	shey	gap	
+sh	uy	shuy	gap	
+sh	waay	shwaay	gap	
+sh	waey	shwaey	gap	
+sh	way	shway	gap	
+sh	wey	shwey	gap	
+sh	wy	shwy	gap	
+sh	y	shy	attested	示弛豕屍施師眎貤絁啻獅葹
+sh	yay	shyay	gap	
+sh	aaw	shaaw	gap	
+sh	aew	shaew	gap	
+sh	aw	shaw	attested	娋弰莦稍筲蛸鞘颵𡡏𦓴䘯𨛍
+sh	eow	sheow	attested	捎揱旓輎潲鮹
+sh	ew	shew	attested	梢綃䈰髾𢾐𣕇
+sh	iaew	shiaew	gap	
+sh	iaw	shiaw	gap	
+sh	iew	shiew	gap	
+sh	iw	shiw	gap	
+sh	oew	shoew	gap	
+sh	ow	show	gap	
+sh	yeow	shyeow	gap	
+sh	aei	shaei	gap	
+sh	ai	shai	attested	𠱡
+sh	i	shi	attested	尸史矢阤使卶呞始俟屎邿涘
+sh	uei	shuei	gap	
+sh	waei	shwaei	gap	
+sh	wai	shwai	gap	
+sh	wi	shwi	attested	水帥衰率榱㽷𤸬𥤼䪎䭨
+sh	aak	shaak	attested	溹𡩡𥻨
+sh	aek	shaek	gap	
+sh	ak	shak	attested	栜揱嗽愬槊數箾𦂗擌虩𢷾㮶
+sh	ek	shek	attested	拺索欶溹摵蒴㾊
+sh	eok	sheok	attested	朔矟𡩡㳻𦋞䨛
+sh	iaak	shiaak	gap	
+sh	iak	shiak	gap	
+sh	iek	shiek	gap	
+sh	ik	shik	attested	式拭食晹睗軾鉽嬙懎檡螫繬
+sh	iok	shiok	gap	
+sh	iuk	shiuk	gap	
+sh	oek	shoek	attested	射飾適濇轖䁺
+sh	ok	shok	attested	色烒郝奭薔穡釋𠢳𢂑𥼶𩍙
+sh	uaak	shuaak	gap	
+sh	uek	shuek	gap	
+sh	uk	shuk	attested	尗叔掓菽翛摵㩋樎謏蹜䎘𧐴
+sh	waak	shwaak	gap	
+sh	waek	shwaek	gap	
+sh	yeok	shyeok	gap	
+sh	yk	shyk	gap	
+sh	aach	shaach	attested	索䂹䞽
+sh	ach	shach	attested	獡㜰爍爚鑠䁻䟏
+sh	aech	shaech	gap	
+sh	och	shoch	attested	束贖㑛𩌮䴰
+sh	oech	shoech	attested	冟嗇蝕𡣪䉢
+sh	uch	shuch	attested	倐莤透摍縮謖鮛儵虪𢞣㶖𨁀
+sh	uech	shuech	gap	
+sh	aat	shaat	attested	帴殺鎩𣻑
+sh	aet	shaet	gap	
+sh	at	shat	attested	刷
+sh	eot	sheot	gap	
+sh	et	shet	attested	舌設蛥鞨
+sh	iat	shiat	gap	
+sh	iet	shiet	gap	
+sh	it	shit	attested	室實
+sh	oet	shoet	gap	
+sh	ot	shot	gap	
+sh	t	sht	gap	
+sh	uet	shuet	gap	
+sh	ut	shut	attested	术述秫袕蟀𧑐鱊𠌭𠞩𧍓𧗿
+sh	waet	shwaet	gap	
+sh	wat	shwat	gap	
+sh	woet	shwoet	gap	
+sh	wot	shwot	gap	
+sh	yeot	shyeot	gap	
+sh	yt	shyt	attested	失揲說蔎𩋡
+sh	aats	shaats	attested	煞榝蔱
+sh	aets	shaets	gap	
+sh	ats	shats	attested	刷蝨飋㕞𠴪
+sh	eots	sheots	gap	
+sh	ets	shets	attested	瑟摋璱蟋𠻜𦆄
+sh	uts	shuts	attested	沭咰帥率術噊潏驈𧜠䢦
+sh	aap	shaap	attested	啑翜㞚䬊
+sh	aep	shaep	attested	帹翣
+sh	ap	shap	attested	𧲌𧻵
+sh	eop	sheop	gap	
+sh	ep	shep	attested	喢萐歃箑䈉霎𧳛
+sh	iep	shiep	gap	
+sh	ip	ship	attested	弽雭翜葉歰澁濇澀韘攝
+sh	oep	shoep	gap	
+sh	op	shop	gap	
+sh	p	shp	gap	
+sh	yp	shyp	gap	
+sh	av	shav	gap	
+sh	eov	sheov	gap	
+sh	ev	shev	attested	喢萐歃㰼箑霎
+sh	iv	shiv	attested	鈒溼歙濕灄欇㒊𥍉䏉
+sh	ov	shov	gap	
+sh	aenn	shaenn	attested	潸䴮
+sh	ann	shann	attested	汕𦌔
+sh	enn	shenn	attested	扟姺籸甡莘駪㾕𦐹𨐔䯂
+sh	eonn	sheonn	attested	屾阠侁兟詵燊㜪𢓠㯜𩺵
+sh	onn	shonn	gap	
+sh	aeyh	shaeyh	gap	
+sh	ah	shah	attested	舍舎厙虵射奢捨涻荼蛇赦畲
+sh	ayh	shayh	gap	
+sh	emh	shemh	attested	襳
+sh	eomh	sheomh	gap	
+sh	ueh	shueh	attested	帨涗稅裞䬽
+sh	uh	shuh	attested	疋抒杼恕捒書紓庶梳暑舒黍
+sh	ar	shar	gap	
+sh	er	sher	gap	
+sh	r	shr	gap	
+sh		sh	gap	
+sh	a	sha	attested	沙砂嗄魦髿𦔯𩊮
+sh	aa	shaa	attested	紗硰灑㲚
+sh	aae	shaae	gap	
+sh	ae	shae	attested	桬裟鯊
+sh	ao	shao	gap	
+sh	au	shau	gap	
+sh	e	she	attested	丗貰勢
+sh	eo	sheo	attested	蔱鎩㡜
+sh	eou	sheou	gap	
+sh	eu	sheu	attested	少燒𤬖䒚𨙹
+sh	ia	shia	gap	
+sh	iaeu	shiaeu	gap	
+sh	iau	shiau	gap	
+sh	ie	shie	gap	
+sh	ieu	shieu	gap	
+sh	iou	shiou	gap	
+sh	iu	shiu	gap	
+sh	o	sho	attested	收捜瘦鏉䐹䗏䬒䮟
+sh	oe	shoe	attested	守漱𦺋𢯱𤸃𨜛𩜯
+sh	oeu	shoeu	gap	
+sh	ou	shou	attested	手狩首𩠐廋獀蒐犙獸𣸈𦣻𧼭
+sh	u	shu	attested	捒鄃毹腧數輸𧼯䩱
+sh	ua	shua	gap	
+sh	uae	shuae	gap	
+sh	ue	shue	attested	蛻說𠻜𢄢䭨
+sh	ueo	shueo	gap	
+sh	uu	shuu	attested	戍隃螋橾籔㡏㲓䠼
+sh	wa	shwa	attested	傻葰誜𧫝
+sh	wae	shwae	gap	
+sh	yeo	shyeo	gap	
+sh	yeou	shyeou	gap	
+nh	aan	nhaan	attested	嘫㬮
+nh	aen	nhaen	gap	
+nh	an	nhan	attested	赧𩈶
+nh	en	nhen	attested	碾𠬝
+nh	eon	nheon	gap	
+nh	ian	nhian	gap	
+nh	ien	nhien	gap	
+nh	in	nhin	attested	紉
+nh	n	nhn	gap	
+nh	oen	nhoen	gap	
+nh	on	nhon	gap	
+nh	uaen	nhuaen	gap	
+nh	uan	nhuan	gap	
+nh	uen	nhuen	gap	
+nh	ueon	nhueon	gap	
+nh	uin	nhuin	gap	
+nh	un	nhun	gap	
+nh	uon	nhuon	gap	
+nh	waan	nhwaan	gap	
+nh	waen	nhwaen	gap	
+nh	wan	nhwan	attested	奻
+nh	woen	nhwoen	gap	
+nh	won	nhwon	gap	
+nh	wyn	nhwyn	gap	
+nh	yeon	nhyeon	gap	
+nh	yn	nhyn	gap	
+nh	aam	nhaam	gap	
+nh	aem	nhaem	gap	
+nh	am	nham	gap	
+nh	em	nhem	attested	淰喃諵𦊔𦌫
+nh	eom	nheom	gap	
+nh	iem	nhiem	gap	
+nh	im	nhim	attested	拰賃䋻鵀䛘
+nh	m	nhm	gap	
+nh	oem	nhoem	gap	
+nh	om	nhom	gap	
+nh	ym	nhym	gap	
+nh	yom	nhyom	gap	
+nh	aang	nhaang	attested	獰檸鬤𠽽㲰𥣗𧂘
+nh	aeng	nhaeng	gap	
+nh	ang	nhang	attested	娘涳瓤鑏鬞釀鬡鑲𣰊𨑊𩟊䭢
+nh	eng	nheng	attested	儜噥薴孃𥽬䖆
+nh	eong	nheong	gap	
+nh	iang	nhiang	gap	
+nh	ieng	nhieng	gap	
+nh	ing	nhing	attested	嬣𧭈攮䁸𦗳𪆯
+nh	iong	nhiong	gap	
+nh	iung	nhiung	gap	
+nh	oeng	nhoeng	gap	
+nh	ong	nhong	attested	𢫨濃醲𨑊𪒬
+nh	uaang	nhuaang	gap	
+nh	ueng	nhueng	gap	
+nh	ung	nhung	attested	檂穠襛𨲳
+nh	waang	nhwaang	gap	
+nh	waeng	nhwaeng	gap	
+nh	wang	nhwang	gap	
+nh	wueng	nhwueng	gap	
+nh	wung	nhwung	gap	
+nh	yang	nhyang	gap	
+nh	yeng	nhyeng	gap	
+nh	yeong	nhyeong	gap	
+nh	yng	nhyng	gap	
+nh	aay	nhaay	attested	掜誽嬭㚷䍲
+nh	aey	nhaey	gap	
+nh	ay	nhay	attested	摨褹
+nh	eoy	nheoy	gap	
+nh	ey	nhey	gap	
+nh	uy	nhuy	gap	
+nh	waay	nhwaay	gap	
+nh	waey	nhwaey	gap	
+nh	way	nhway	gap	
+nh	wey	nhwey	gap	
+nh	wy	nhwy	gap	
+nh	y	nhy	attested	尼伱狔旎聻䁊䣵𩚯
+nh	yay	nhyay	gap	
+nh	aaw	nhaaw	gap	
+nh	aew	nhaew	gap	
+nh	aw	nhaw	attested	呶怓撓鐃獿㺒㺜𥗰
+nh	eow	nheow	gap	
+nh	ew	nhew	attested	淖閙橈譊𠆴𡽧𣳦䴃
+nh	iaew	nhiaew	gap	
+nh	iaw	nhiaw	gap	
+nh	iew	nhiew	gap	
+nh	iw	nhiw	gap	
+nh	oew	nhoew	gap	
+nh	ow	nhow	gap	
+nh	yeow	nhyeow	gap	
+nh	aei	nhaei	gap	
+nh	ai	nhai	gap	
+nh	i	nhi	attested	呢怩抳柅蚭跜膩𦡸䝚
+nh	uei	nhuei	gap	
+nh	waei	nhwaei	gap	
+nh	wai	nhwai	gap	
+nh	wi	nhwi	attested	諉㢻㨅
+nh	aak	nhaak	gap	
+nh	aek	nhaek	gap	
+nh	ak	nhak	attested	掉眲𧢺𧣺䭆
+nh	ek	nhek	attested	疒搙搦䚥
+nh	eok	nheok	gap	
+nh	iaak	nhiaak	gap	
+nh	iak	nhiak	gap	
+nh	iek	nhiek	gap	
+nh	ik	nhik	attested	恧匿㥾𧈟𧏾𩺱
+nh	iok	nhiok	gap	
+nh	iuk	nhiuk	gap	
+nh	oek	nhoek	gap	
+nh	ok	nhok	gap	
+nh	uaak	nhuaak	gap	
+nh	uek	nhuek	gap	
+nh	uk	nhuk	attested	恧衄䂇䖡
+nh	waak	nhwaak	attested	搦蹃
+nh	waek	nhwaek	gap	
+nh	yeok	nhyeok	gap	
+nh	yk	nhyk	gap	
+nh	aach	nhaach	gap	
+nh	ach	nhach	attested	逽蹃𨵫
+nh	aech	nhaech	gap	
+nh	och	nhoch	gap	
+nh	oech	nhoech	gap	
+nh	uch	nhuch	attested	忸沑肭𦗂
+nh	uech	nhuech	gap	
+nh	aat	nhaat	attested	肭豽𤷈𧞍
+nh	aet	nhaet	gap	
+nh	at	nhat	attested	袦𤬷
+nh	eot	nheot	gap	
+nh	et	nhet	attested	衵䘌
+nh	iat	nhiat	gap	
+nh	iet	nhiet	gap	
+nh	it	nhit	attested	昵暱䵒
+nh	oet	nhoet	gap	
+nh	ot	nhot	gap	
+nh	t	nht	gap	
+nh	uet	nhuet	gap	
+nh	ut	nhut	gap	
+nh	waet	nhwaet	gap	
+nh	wat	nhwat	gap	
+nh	woet	nhwoet	gap	
+nh	wot	nhwot	gap	
+nh	yeot	nhyeot	gap	
+nh	yt	nhyt	attested	㥾䵑
+nh	aats	nhaats	attested	痆貀㕯
+nh	aets	nhaets	gap	
+nh	ats	nhats	attested	妠
+nh	eots	nheots	gap	
+nh	ets	nhets	attested	呐
+nh	uts	nhuts	gap	
+nh	aap	nhaap	gap	
+nh	aep	nhaep	gap	
+nh	ap	nhap	gap	
+nh	eop	nheop	attested	帇聶𥬬
+nh	ep	nhep	attested	㑳㗙㘝𡤙
+nh	iep	nhiep	gap	
+nh	ip	nhip	attested	𣲷孨㘝
+nh	oep	nhoep	gap	
+nh	op	nhop	attested	䎎
+nh	p	nhp	gap	
+nh	yp	nhyp	gap	
+nh	av	nhav	gap	
+nh	eov	nheov	attested	睪㸎䌜䳖
+nh	ev	nhev	attested	踂籋𣀳躡鑷㚔𣌍𩣘
+nh	iv	nhiv	attested	㵫𦮾
+nh	ov	nhov	attested	𡷝𣹵
+nh	aenn	nhaenn	gap	
+nh	ann	nhann	attested	戁㫱
+nh	enn	nhenn	attested	趁輾𨋚
+nh	eonn	nheonn	gap	
+nh	onn	nhonn	gap	
+nh	aeyh	nhaeyh	gap	
+nh	ah	nhah	attested	挐笯詉䋈
+nh	ayh	nhayh	gap	
+nh	emh	nhemh	attested	粘黏䬯
+nh	eomh	nheomh	gap	
+nh	ueh	nhueh	gap	
+nh	uh	nhuh	gap	
+nh	ar	nhar	gap	
+nh	er	nher	gap	
+nh	r	nhr	gap	
+nh		nh	gap	
+nh	a	nha	attested	拏摣蒘𧘽𧦮
+nh	aa	nhaa	gap	
+nh	aae	nhaae	gap	
+nh	ae	nhae	gap	
+nh	ao	nhao	attested	狃杻䏔
+nh	au	nhau	attested	紐糅𠘯𩚖
+nh	e	nhe	gap	
+nh	eo	nheo	gap	
+nh	eou	nheou	gap	
+nh	eu	nheu	gap	
+nh	ia	nhia	gap	
+nh	iaeu	nhiaeu	gap	
+nh	iau	nhiau	gap	
+nh	ie	nhie	gap	
+nh	ieu	nhieu	gap	
+nh	iou	nhiou	gap	
+nh	iu	nhiu	gap	
+nh	o	nho	attested	絮𣭠
+nh	oe	nhoe	attested	帤袽
+nh	oeu	nhoeu	gap	
+nh	ou	nhou	attested	扭莥猱鈕腬𢔟𨙺
+nh	u	nhu	attested	女籹挐蒘𣖹
+nh	ua	nhua	gap	
+nh	uae	nhuae	gap	
+nh	ue	nhue	gap	
+nh	ueo	nhueo	gap	
+nh	uu	nhuu	gap	
+nh	wa	nhwa	gap	
+nh	wae	nhwae	gap	
+nh	yeo	nhyeo	gap	
+nh	yeou	nhyeou	gap	
+b	aan	baan	attested	扮斒虨
+b	aen	baen	attested	釆阪辨𥌊
+b	an	ban	attested	昄瓪班般斑斒頒蝂鯿䰉
+b	en	ben	gap	
+b	eon	beon	gap	
+b	ian	bian	attested	揙辡箯褊變䁵
+b	ien	bien	attested	編鴘鞭覸鯾鯿㦚
+b	in	bin	attested	汃份邠攽玢扁砏匾彬徧惼斌
+b	n	bn	gap	
+b	oen	boen	gap	
+b	on	bon	gap	
+b	uaen	buaen	gap	
+b	uan	buan	gap	
+b	uen	buen	gap	
+b	ueon	bueon	gap	
+b	uin	buin	gap	
+b	un	bun	gap	
+b	uon	buon	gap	
+b	waan	bwaan	gap	
+b	waen	bwaen	gap	
+b	wan	bwan	gap	
+b	woen	bwoen	gap	
+b	won	bwon	gap	
+b	wyn	bwyn	gap	
+b	yeon	byeon	attested	卞平弁匥忭抃汴拚便扁昪笲
+b	yn	byn	attested	牝玭扁胼貧猵琕楄賆跰軿艑
+b	aam	baam	gap	
+b	aem	baem	attested	埿湴𨂝
+b	am	bam	gap	
+b	em	bem	gap	
+b	eom	beom	gap	
+b	iem	biem	attested	砭窆貶𥑁𦥘
+b	im	bim	attested	稟
+b	m	bm	gap	
+b	oem	boem	gap	
+b	om	bom	gap	
+b	ym	bym	gap	
+b	yom	byom	gap	
+b	aang	baang	attested	丙兵怲秉邴昞柄炳祊苪浜窉
+b	aeng	baeng	attested	庄彷房玤蚌傍棒棓棚徬蒡蜯
+b	ang	bang	attested	拼捠浜絣搒蒡螃幫謗𢆸㨍𣮧
+b	eng	beng	attested	邦垹舫迸牓縍𨢐
+b	eong	beong	attested	梆榜繃鞤䑫䰃
+b	iang	biang	gap	
+b	ieng	bieng	attested	鞞
+b	ing	bing	attested	冫冰并併屏栟掤摒鉼餅箳䴵
+b	iong	biong	gap	
+b	iung	biung	gap	
+b	oeng	boeng	attested	夆奉俸捀唪逢漨縫㡝𥎌𥛝䩼
+b	ong	bong	attested	封覂崶犎葑𡉚𢇫
+b	uaang	buaang	gap	
+b	ueng	bueng	attested	芃朋倗唪埲堋棚菶蜂蓬韸篷
+b	ung	bung	attested	俸堋崩琫菶𥦜𦂌
+b	waang	bwaang	gap	
+b	waeng	bwaeng	gap	
+b	wang	bwang	gap	
+b	wueng	bwueng	gap	
+b	wung	bwung	gap	
+b	yang	byang	attested	㭋逄彭舽澎膨騯𢗒䅭䎧䠙𩶁
+b	yeng	byeng	attested	旁胮弸趽搒榜膀螃鮩髈蠯𠊧
+b	yeong	byeong	attested	並併屏洴畊郱竝荓瓶缾萍蛢
+b	yng	byng	gap	
+b	aay	baay	attested	庍捭擺㠔
+b	aey	baey	attested	杷俳倍排猈郫棑牌菩稗粺蓓
+b	ay	bay	attested	扒拜𢷎
+b	eoy	beoy	gap	
+b	ey	bey	gap	
+b	uy	buy	gap	
+b	waay	bwaay	gap	
+b	waey	bwaey	gap	
+b	way	bway	gap	
+b	wey	bwey	gap	
+b	wy	bwy	gap	
+b	y	by	attested	比皮仳圮牝否坒沘阰岯枇肶
+b	yay	byay	gap	
+b	aaw	baaw	attested	勽庖抱狍炮炰掊袌菢鉋靤骲
+b	aew	baew	attested	尥咆泡捊瓟皰匏袍跑軳鞄颮
+b	aw	baw	attested	勹包枹堡報葆緥褒鴇賲襃爆
+b	eow	beow	attested	珤豹駂褓寶𡥀𢖔𩝰
+b	ew	bew	attested	保胞苞宲堢飽䎂𧭤
+b	iaew	biaew	gap	
+b	iaw	biaw	attested	俵裱瀌臕𦔩𩽁
+b	iew	biew	attested	表儦藨鑣䔸𧘝𧞧
+b	iw	biw	gap	
+b	oew	boew	attested	抔捊培婄掊部犃瓿裒箁蔀篰
+b	ow	bow	attested	掊㨐
+b	yeow	byeow	attested	殍莩藨𠬪㰶㹾𦳤𧴎
+b	aei	baei	attested	唄旆敗軷贁䟺䢙
+b	ai	bai	attested	伂沛貝芾狽茷敗鋇𢂏𣬪㸬𥄔
+b	i	bi	attested	匕比朼佊妣庇沘疕卑彼枇泌
+b	uei	buei	gap	
+b	waei	bwaei	gap	
+b	wai	bwai	gap	
+b	wi	bwi	gap	
+b	aak	baak	attested	百敀迫㼟
+b	aek	baek	attested	白瓝窇舶雹䈏豰懪㩧𦢊欂𢷏
+b	ak	bak	attested	肑駁檗薜爆㿺髉𤖟𥭖𩐟
+b	ek	bek	attested	皀湢楅逼璧躄𣦢𨐨
+b	eok	beok	gap	
+b	iaak	biaak	gap	
+b	iak	biak	gap	
+b	iek	biek	attested	綼壁廦繴鼊𧲜
+b	ik	bik	attested	㘠偪幅皕辟襞鐴䫾䮠
+b	iok	biok	gap	
+b	iuk	biuk	gap	
+b	oek	boek	attested	僕䴆
+b	ok	bok	attested	襮䪁
+b	uaak	buaak	gap	
+b	uek	buek	attested	幞轐
+b	uk	buk	attested	卜北幅菐楅葍蝠輹襆蹼轐纀
+b	waak	bwaak	gap	
+b	waek	bwaek	gap	
+b	yeok	byeok	attested	椑甓鷿㱸
+b	yk	byk	attested	愎椑萆腷辟擗踾馥躃鶝闢㱸
+b	aach	baach	attested	伯柏湐𦯉
+b	ach	bach	attested	剥趵駮擘嚗糪𦢊䑈𪇰
+b	aech	baech	attested	帛瓟㼎跑骲鮊謈犦繴𣝍𥭓䌟
+b	och	boch	attested	犦𪇰
+b	oech	boech	attested	瞨鏷
+b	uch	buch	attested	偪腹鳪福獛複樸踾輻濮鍑鶝
+b	uech	buech	attested	襆䗱
+b	aat	baat	attested	八朳捌㺴𩡩
+b	aet	baet	attested	拔𥎱
+b	at	bat	attested	捌
+b	eot	beot	attested	咇柲彃饆蹕𥛘
+b	et	bet	attested	畢篳韠𡠚𡻞㢼
+b	iat	biat	attested	扒鄨鷩鼈虌𧧸
+b	iet	biet	attested	别莂憋𡐞䇷䳤
+b	it	bit	attested	必泌閉鉍滭蓽罼觱鮅䌘鏎鷝
+b	oet	boet	attested	孛勃悖挬浡郣㪍桲㶿脖艴渤
+b	ot	bot	gap	
+b	t	bt	gap	
+b	uet	buet	gap	
+b	ut	but	gap	
+b	waet	bwaet	gap	
+b	wat	bwat	gap	
+b	woet	bwoet	gap	
+b	wot	bwot	gap	
+b	yeot	byeot	attested	别𡷘
+b	yt	byt	attested	比佖吡坒咇妼怭泌邲柲胇䏟
+b	aats	baats	attested	扒玐哵釟䤢
+b	aets	baets	attested	菝
+b	ats	bats	attested	㭭
+b	eots	beots	attested	㭭潷㻫𡘴𩋇
+b	ets	bets	attested	珌筆熚縪㔡
+b	uts	buts	gap	
+b	aap	baap	gap	
+b	aep	baep	gap	
+b	ap	bap	gap	
+b	eop	beop	gap	
+b	ep	bep	gap	
+b	iep	biep	gap	
+b	ip	bip	attested	鵖
+b	oep	boep	gap	
+b	op	bop	gap	
+b	p	bp	gap	
+b	yp	byp	attested	𩾳
+b	av	bav	gap	
+b	eov	beov	gap	
+b	ev	bev	gap	
+b	iv	biv	attested	皀
+b	ov	bov	gap	
+b	aenn	baenn	attested	昄魬辦瓣
+b	ann	bann	attested	扳朌板版鈑鳻螌辬𠔯
+b	enn	benn	gap	
+b	eonn	beonn	gap	
+b	onn	bonn	gap	
+b	aeyh	baeyh	gap	
+b	ah	bah	attested	吧芭笆蚆鈀霸欛㿬
+b	ayh	bayh	gap	
+b	emh	bemh	gap	
+b	eomh	beomh	gap	
+b	ueh	bueh	gap	
+b	uh	buh	gap	
+b	ar	bar	gap	
+b	er	ber	gap	
+b	r	br	gap	
+b		b	gap	
+b	a	ba	attested	巴弝把垻豝靶灞𧟶
+b	aa	baa	attested	杷琶𤝡䇑𩹏
+b	aae	baae	gap	
+b	ae	bae	attested	爬笆跁𥝧𦫙
+b	ao	bao	gap	
+b	au	bau	gap	
+b	e	be	gap	
+b	eo	beo	gap	
+b	eou	beou	gap	
+b	eu	beu	gap	
+b	ia	bia	gap	
+b	iaeu	biaeu	gap	
+b	iau	biau	attested	杓蔈褾贆飊𣄠𦠎𧢄𧽤
+b	ie	bie	attested	彆蔽鄨鷩
+b	ieu	bieu	attested	髟猋幖標熛瘭驫㟽㠒
+b	iou	biou	gap	
+b	iu	biu	gap	
+b	o	bo	attested	布佈抪圃峬庯陠晡逋秿補誧
+b	oe	boe	attested	步匍哺捕荹部菩蜅蒱蒲酺餔
+b	oeu	boeu	attested	伏芣阜𨸏枹罘負哹浮偩婦掊
+b	ou	bou	attested	不缶否哹紑缹富殕痞鴀輻鍑
+b	u	bu	attested	髟彪驫
+b	ua	bua	gap	
+b	uae	buae	gap	
+b	ue	bue	attested	淲瀌𩖛
+b	ueo	bueo	gap	
+b	uu	buu	gap	
+b	wa	bwa	gap	
+b	wae	bwae	gap	
+b	yeo	byeo	attested	敝幣獘斃㡀
+b	yeou	byeou	attested	剽慓摽膘瓢螵薸顠飄驃鰾𢹰
+c	aan	caan	gap	
+c	aen	caen	attested	痊詮銓縓𠛮
+c	an	can	attested	㛑餐璨薒䉔
+c	en	cen	attested	淺櫏韆䉦𨝍
+c	eon	ceon	gap	
+c	ian	cian	attested	茜綪蒨輤䍎䛹
+c	ien	cien	attested	仟圱迁笉瀙𢂺䑶
+c	in	cin	attested	千汘阡杄芊倩谸棈篟親儭寴
+c	n	cn	gap	
+c	oen	coen	gap	
+c	on	con	attested	忖村䍎
+c	uaen	cuaen	gap	
+c	uan	cuan	gap	
+c	uen	cuen	attested	佺峑拴悛荃硂諯謜譔𠥙𥆊
+c	ueon	cueon	gap	
+c	uin	cuin	gap	
+c	un	cun	attested	夋捘逡皴竣踆㕙墫竴𠣟
+c	uon	cuon	gap	
+c	waan	cwaan	gap	
+c	waen	cwaen	gap	
+c	wan	cwan	attested	鋑殩竄攛鑹爨䂎
+c	woen	cwoen	gap	
+c	won	cwon	gap	
+c	wyn	cwyn	gap	
+c	yeon	cyeon	gap	
+c	yn	cyn	gap	
+c	aam	caam	attested	朁慘噆䫩
+c	aem	caem	attested	傪黲㜗䟃
+c	am	cam	attested	參憯謲驂㽩
+c	em	cem	gap	
+c	eom	ceom	gap	
+c	iem	ciem	gap	
+c	im	cim	attested	吣沁侵浸梫寑僉綅塹寢憯槧
+c	m	cm	gap	
+c	oem	coem	gap	
+c	om	com	gap	
+c	ym	cym	gap	
+c	yom	cyom	gap	
+c	aang	caang	attested	凔搶牄蒼蹡𨄚𨶆
+c	aeng	caeng	attested	倉嶈瑲鏘鶬𥏻
+c	ang	cang	attested	斨滄摤槍蹌𠥐𩀞
+c	eng	ceng	attested	靑掅蜻靘鯖鶄
+c	eong	ceong	gap	
+c	iang	ciang	gap	
+c	ieng	cieng	gap	
+c	ing	cing	attested	倩凊圊清睛請
+c	iong	ciong	gap	
+c	iung	ciung	gap	
+c	oeng	coeng	attested	摐暰樅鏦䐫𨑪
+c	ong	cong	attested	從瑽鬆𥡬䗥𧺣
+c	uaang	cuaang	gap	
+c	ueng	cueng	gap	
+c	ung	cung	attested	囪忩怱愡楤㷓𤧚葱聦趥鍯繱
+c	waang	cwaang	gap	
+c	waeng	cwaeng	gap	
+c	wang	cwang	gap	
+c	wueng	cwueng	gap	
+c	wung	cwung	gap	
+c	yang	cyang	gap	
+c	yeng	cyeng	gap	
+c	yeong	cyeong	gap	
+c	yng	cyng	gap	
+c	aay	caay	attested	偲採棌菜䰂
+c	aey	caey	attested	埰寀猜㥒䞗
+c	ay	cay	attested	采彩睵綵䐆
+c	eoy	ceoy	gap	
+c	ey	cey	gap	
+c	uy	cuy	gap	
+c	waay	cwaay	gap	
+c	waey	cwaey	gap	
+c	way	cway	gap	
+c	wey	cwey	gap	
+c	wy	cwy	attested	倅啐崔淬焠催漼璀皠縗鏙𢕘
+c	y	cy	attested	次刺刾庛砌凄玼淒絘莿萋跐
+c	yay	cyay	gap	
+c	aaw	caaw	gap	
+c	aew	caew	gap	
+c	aw	caw	attested	造愺艁幧懆操騲𠹊𢻥
+c	eow	ceow	gap	
+c	ew	cew	attested	艸草慅慥鄵糙㡟㿷
+c	iaew	ciaew	gap	
+c	iaw	ciaw	gap	
+c	iew	ciew	gap	
+c	iw	ciw	gap	
+c	oew	coew	attested	棷嗾蔟趣輳𧱪
+c	ow	cow	attested	取湊楱腠䜅𪉮
+c	yeow	cyeow	gap	
+c	aei	caei	attested	𣞖
+c	ai	cai	attested	蔡𪇭
+c	i	ci	attested	切朿此佌佽妻姕泚蚝悽皉郪
+c	uei	cuei	gap	
+c	waei	cwaei	gap	
+c	wai	cwai	attested	啐襊𥨒𦦣𨅎
+c	wi	cwi	attested	翠趡踓濢臎𨿐
+c	aak	caak	attested	㹱
+c	aek	caek	attested	䱜
+c	ak	cak	attested	剒厝莡逪縒錯䱜
+c	ek	cek	attested	戚慽鼜𦸗𧒕𧠪
+c	eok	ceok	attested	慼磩鏚𧐶𪒑
+c	iaak	ciaak	gap	
+c	iak	ciak	gap	
+c	iek	ciek	gap	
+c	ik	cik	attested	刺洓皵嫧磧𢔠𥄎𧙞𧻕䟄
+c	iok	ciok	gap	
+c	iuk	ciuk	gap	
+c	oek	coek	gap	
+c	ok	cok	attested	趗𤗁𦠁
+c	uaak	cuaak	gap	
+c	uek	cuek	gap	
+c	uk	cuk	attested	梀墄趗蔟瘯簇䃚
+c	waak	cwaak	gap	
+c	waek	cwaek	gap	
+c	yeok	cyeok	gap	
+c	yk	cyk	gap	
+c	aach	caach	attested	舄皵
+c	ach	cach	attested	芍趞踖䇎
+c	aech	caech	attested	碏鵲
+c	och	coch	attested	促誎㹱
+c	oech	coech	gap	
+c	uch	cuch	attested	殧鼀蹴
+c	uech	cuech	gap	
+c	aat	caat	gap	
+c	aet	caet	gap	
+c	at	cat	attested	攃礤
+c	eot	ceot	gap	
+c	et	cet	attested	敠膬
+c	iat	ciat	gap	
+c	iet	ciet	gap	
+c	it	cit	attested	切沏桼詧竊㗫𣛺䣛𪄭
+c	oet	coet	gap	
+c	ot	cot	gap	
+c	t	ct	gap	
+c	uet	cuet	gap	
+c	ut	cut	attested	焌
+c	waet	cwaet	gap	
+c	wat	cwat	attested	撮襊
+c	woet	cwoet	gap	
+c	wot	cwot	attested	卒猝𢪃𣨛𥾛
+c	yeot	cyeot	gap	
+c	yt	cyt	attested	七柒柣漆㯃𦸓䟙𪙇
+c	aats	caats	gap	
+c	aets	caets	gap	
+c	ats	cats	attested	䌨
+c	eots	ceots	gap	
+c	ets	cets	attested	絟𥕹
+c	uts	cuts	gap	
+c	aap	caap	gap	
+c	aep	caep	gap	
+c	ap	cap	attested	囃𥗭䵽
+c	eop	ceop	gap	
+c	ep	cep	attested	咠葺緁䌌
+c	iep	ciep	gap	
+c	ip	cip	attested	妾鏶𧚨𪔪
+c	oep	coep	gap	
+c	op	cop	gap	
+c	p	cp	gap	
+c	yp	cyp	gap	
+c	av	cav	attested	㜗䟃
+c	eov	ceov	gap	
+c	ev	cev	attested	緝鯜𣠺𠟪
+c	iv	civ	attested	淁踥諿穕
+c	ov	cov	gap	
+c	aenn	caenn	attested	恮筌絟駩鐉
+c	ann	cann	attested	湌粲燦𪆶
+c	enn	cenn	attested	遷𠨧㿊𨙙
+c	eonn	ceonn	gap	
+c	onn	conn	attested	寸刌𢩭
+c	aeyh	caeyh	gap	
+c	ah	cah	attested	沮苴疽砠趄蒩覰𤿚䁦䏣
+c	ayh	cayh	gap	
+c	emh	cemh	gap	
+c	eomh	ceomh	gap	
+c	ueh	cueh	attested	帨膬㓹𣃍㯔𧑎
+c	uh	cuh	attested	伹刞坥岨狙蛆雎蜡𡳆𣻐䢸
+c	ar	car	gap	
+c	er	cer	gap	
+c	r	cr	gap	
+c		c	gap	
+c	a	ca	attested	且笪䞣
+c	aa	caa	attested	傞硰搓蹉𪘓
+c	aae	caae	gap	
+c	ae	cae	attested	溠瑳磋䰈
+c	ao	cao	attested	峭釥鍫𣟼
+c	au	cau	attested	哨帩陗𪑊
+c	e	ce	gap	
+c	eo	ceo	gap	
+c	eou	ceou	gap	
+c	eu	ceu	attested	俏悄愀篍幧鐰㡑𣖄㴥
+c	ia	cia	gap	
+c	iaeu	ciaeu	gap	
+c	iau	ciau	gap	
+c	ie	cie	gap	
+c	ieu	cieu	gap	
+c	iou	ciou	gap	
+c	iu	ciu	gap	
+c	o	co	attested	厝措觕麤㳻𥼡
+c	oe	coe	attested	麁蔖醋錯𤿚𧆓
+c	oeu	coeu	gap	
+c	ou	cou	attested	秋秌湫楸萩篍緧趥䨂蟗鞦鞧
+c	u	cu	attested	取娶趍趣趨鯫
+c	ua	cua	attested	脞㛗
+c	uae	cuae	gap	
+c	ue	cue	attested	脃脆毳竁韢𤂳
+c	ueo	cueo	gap	
+c	uu	cuu	gap	
+c	wa	cwa	attested	剉脞莝磋諎遳銼𢯽䂳
+c	wae	cwae	gap	
+c	yeo	cyeo	gap	
+c	yeou	cyeou	gap	
+d	aan	daan	attested	聅袒觛彈撣潬誕壇澶癉繵驙
+d	aen	daen	attested	但僤儃檀膻繟䩥
+d	an	dan	attested	笪單鄲鴠㠆𤺺
+d	en	den	attested	担癉𢘇
+d	eon	deon	attested	旦匰襌
+d	ian	dian	gap	
+d	ien	dien	gap	
+d	in	din	attested	典唸傎厧殿滇槙瘨蕇錪蹎顚
+d	n	dn	gap	
+d	oen	doen	gap	
+d	on	don	attested	囤坉芚盾惇豘飩遁鶨𩔂
+d	uaen	duaen	gap	
+d	uan	duan	gap	
+d	uen	duen	gap	
+d	ueon	dueon	gap	
+d	uin	duin	gap	
+d	un	dun	attested	庉忳邨啍弴豚敦鈍頓墩遯燉
+d	uon	duon	gap	
+d	waan	dwaan	attested	敦椴慱鄟篿斷鷒𧐕𩅂
+d	waen	dwaen	attested	段窀剸團摶漙緞毈𩋦𪆃
+d	wan	dwan	attested	耑𢭃偳剬短瑖腶碫端褍竱踹
+d	woen	dwoen	gap	
+d	won	dwon	gap	
+d	wyn	dwyn	gap	
+d	yeon	dyeon	gap	
+d	yn	dyn	attested	田佃甸沺殄畇畋涏淀奠跈嗔
+d	aam	daam	attested	啖惔萏覃痰窞噉談憺橝澹瞫
+d	aem	daem	attested	眈倓啗淡郯腅髧嘾潭曇燂蕁
+d	am	dam	attested	丼妉抌瓭眈紞耽衴酖媅湛䪴
+d	em	dem	attested	沾唸埝䍄𦒻𦕒
+d	eom	deom	attested	玷詀㓠𩅀𩬑
+d	iem	diem	gap	
+d	im	dim	attested	佔坫店敁痁墊點㝪㡇䀡𧚊
+d	m	dm	gap	
+d	oem	doem	gap	
+d	om	dom	gap	
+d	ym	dym	attested	恬扂甜湉菾橝磹簟驔𠂼㶘㼭
+d	yom	dyom	gap	
+d	aang	daang	attested	打
+d	aeng	daeng	attested	坣宕唐堂傏啺婸崵愓棠塘嵣
+d	ang	dang	attested	瓽當儅擋檔璫簹蟷襠譡黨鐺
+d	eng	deng	attested	丁仃叮奵打玎矴定耵虰訂酊
+d	eong	deong	attested	町定亭庭挺掟梃渟綎聤鋌錠
+d	iang	diang	gap	
+d	ieng	dieng	gap	
+d	ing	ding	attested	廷訂娗涏停莛楟筳艇葶蜓誔
+d	iong	diong	gap	
+d	iung	diung	gap	
+d	oeng	doeng	attested	佟彤炵浵疼痋赨鉖鉵鼕爞𠩁
+d	ong	dong	attested	冬苳笗湩𩂓𠔙𧲴䳉
+d	uaang	duaang	gap	
+d	ueng	dueng	attested	仝同侗哃姛峒恫挏洞戙桐烔
+d	ung	dung	attested	東倲凍埬崠涷棟湩登等菄董
+d	waang	dwaang	gap	
+d	waeng	dwaeng	gap	
+d	wang	dwang	gap	
+d	wueng	dwueng	gap	
+d	wung	dwung	gap	
+d	yang	dyang	gap	
+d	yeng	dyeng	gap	
+d	yeong	dyeong	gap	
+d	yng	dyng	gap	
+d	aay	daay	attested	岱苔埭袋菭跆瑇䈚駘儓嬯黛
+d	aey	daey	attested	代帒甙待怠殆炱迨紿詒軩逮
+d	ay	day	attested	等跢摕戴蹛㿃
+d	eoy	deoy	gap	
+d	ey	dey	attested	帶懛艜𢄔𪒴
+d	uy	duy	gap	
+d	waay	dwaay	gap	
+d	waey	dwaey	attested	陮隊墤尵憞隤憝錞頽濧薱魋
+d	way	dway	attested	敦塠䇏對𦞙磓頧鎚轛𡏩𡑈𡭊
+d	wey	dwey	attested	堆嵟搥碓謉鴭𠂤𠏮𠩰𣝉𩈜䭔
+d	wy	dwy	gap	
+d	y	dy	attested	地弟折杕厗娣悌桋荑軑第釱
+d	yay	dyay	gap	
+d	aaw	daaw	attested	掏陶盜綯鞀導鞉儔衟駣濤蹈
+d	aew	daew	attested	匋咷桃逃啕悼萄道翢蜪裪稻
+d	aw	daw	attested	刀忉朷到裯壔擣𤓾㿒𩕯䮻
+d	eow	deow	attested	菿搗禂魛㠀
+d	ew	dew	attested	舠倒懤檮禱𧛔
+d	iaew	diaew	gap	
+d	iaw	diaw	gap	
+d	iew	diew	gap	
+d	iw	diw	gap	
+d	oew	doew	attested	坄投豆浢郖梪毭脰荳逗酘揄
+d	ow	dow	attested	斗吺抖阧枓侸剅蚪郖陡鬥兠
+d	yeow	dyeow	gap	
+d	aei	daei	attested	大㐲汏釱
+d	ai	dai	attested	忕軑䲦𪐝
+d	i	di	attested	氐低坻奃岻底弤抵邸帝柢牴
+d	uei	duei	gap	
+d	waei	dwaei	attested	兊綐銳㟋𩊭
+d	wai	dwai	attested	祋
+d	wi	dwi	gap	
+d	aak	daak	attested	喥踱𢜬𨍏
+d	aek	daek	attested	度㤞𧩧𩍜
+d	ak	dak	gap	
+d	ek	dek	attested	弔扚杓玓肑芍的啇靮馰嫡滴
+d	eok	deok	attested	狄籴邮苖迪梑笛荻滌滷翟頔
+d	iaak	diaak	gap	
+d	iak	diak	gap	
+d	iek	diek	gap	
+d	ik	dik	gap	
+d	iok	diok	gap	
+d	iuk	diuk	gap	
+d	oek	doek	attested	毒蝳纛𡹆
+d	ok	dok	attested	𡰪督篤𤬂𧛔𧞶
+d	uaak	duaak	gap	
+d	uek	duek	attested	特罜貣碡匵瀆殰牘讀豄贕韣
+d	uk	duk	attested	𡰪竺得𢽴䐁𠮊㥁𣫔𨁽
+d	waak	dwaak	gap	
+d	waek	dwaek	gap	
+d	yeok	dyeok	gap	
+d	yk	dyk	gap	
+d	aach	daach	attested	剫凙襗
+d	ach	dach	gap	
+d	aech	daech	attested	仛鐸䐾𩑒
+d	och	doch	attested	竺裻錖𥓍𧝴
+d	oech	doech	attested	瑇碡𢃶𦺇
+d	uch	duch	attested	剢啄淂惪德𣌏𧞐䙷
+d	uech	duech	attested	棏樴獨螣鴏儥嬻櫝犢瓄襡皾
+d	aat	daat	gap	
+d	aet	daet	gap	
+d	at	dat	attested	狚炟笪靼䵣
+d	eot	deot	gap	
+d	et	det	attested	呾妲𢛁
+d	iat	diat	gap	
+d	iet	diet	gap	
+d	it	dit	attested	咥窒蛭㗧𡇓𥉺𨴗
+d	oet	doet	gap	
+d	ot	dot	attested	咄柮突堗鍎鼵𣔻𦩤𩢎
+d	t	dt	gap	
+d	uet	duet	gap	
+d	ut	dut	attested	凸揬葖鈯𦔅
+d	waet	dwaet	attested	挩敚脫莌痥奪鮵𡙜
+d	wat	dwat	attested	咄祋剟掇敠腏裰鵽
+d	woet	dwoet	gap	
+d	wot	dwot	gap	
+d	yeot	dyeot	gap	
+d	yt	dyt	attested	凸泆咥垤姪恎昳胅苵迭瓞眣
+d	aats	daats	gap	
+d	aets	daets	gap	
+d	ats	dats	attested	達薘
+d	eots	deots	gap	
+d	ets	dets	attested	怛𦬹
+d	uts	duts	attested	腯鶟𡿮𩨳
+d	aap	daap	attested	沓眔涾闒譫譶躢龖𠉤㧺𣝋𤒻
+d	aep	daep	attested	㭼䂿遝誻蹋蹹䈳𦂀𦑲𦾽䜚𧮑
+d	ap	dap	attested	荅答𢴄㾑䓠𨅞
+d	eop	deop	attested	褡𠞈㩉
+d	ep	dep	attested	嗒㜓䪚
+d	iep	diep	gap	
+d	ip	dip	attested	涉笘聑𧚊𨓊䩞
+d	oep	doep	gap	
+d	op	dop	gap	
+d	p	dp	gap	
+d	yp	dyp	attested	喋堞惵揲牃牒墊慴蝶褋諜蹀
+d	av	dav	attested	耷畣笚撘㿴
+d	eov	deov	attested	㯚𤝰
+d	ev	dev	attested	矺㿯𩝣
+d	iv	div	attested	喋跕㑙𠲷㝪𢬴
+d	ov	dov	gap	
+d	aenn	daenn	attested	胆唌蜑憚襢貚驒
+d	ann	dann	attested	丹狚嬗簞䐷
+d	enn	denn	attested	疸觛亶
+d	eonn	deonn	attested	殫㡺
+d	onn	donn	attested	屯扽沌窀軘㡒𤫭𥴫𩪡𪎶
+d	aeyh	daeyh	gap	
+d	ah	dah	gap	
+d	ayh	dayh	gap	
+d	emh	demh	gap	
+d	eomh	deomh	gap	
+d	ueh	dueh	gap	
+d	uh	duh	gap	
+d	ar	dar	gap	
+d	er	der	gap	
+d	r	dr	gap	
+d		d	gap	
+d	a	da	attested	池拕沱陀哆柁紽袉詑跎䭾駞
+d	aa	daa	attested	多痑跢癉嚲
+d	aae	daae	gap	
+d	ae	dae	attested	大佗迱陊爹舵酡駝鮀鼧鼉䍫
+d	ao	dao	gap	
+d	au	dau	gap	
+d	e	de	gap	
+d	eo	deo	gap	
+d	eou	deou	gap	
+d	eu	deu	gap	
+d	ia	dia	gap	
+d	iaeu	diaeu	attested	芀佻岧挑苕迢掉條窕莜誂趒
+d	iau	diau	attested	刁弔伄奝鳥琱貂瞗窵鯛鵰𠚥
+d	ie	die	gap	
+d	ieu	dieu	attested	扚凋釕弴彫蛁釣蔦瘹雕𠄏㚋
+d	iou	diou	gap	
+d	iu	diu	attested	丟
+d	o	do	attested	帾秺都楮睹賭螙醏闍殬蠹㓃
+d	oe	doe	attested	土度捈涂啚屠途㭸渡菟嵞䣝
+d	oeu	doeu	gap	
+d	ou	dou	attested	杜肚峹徒梌荰荼靯塗瘏筡圖
+d	u	du	attested	妒肚覩斁㕆𥀁𥳉
+d	ua	dua	gap	
+d	uae	duae	gap	
+d	ue	due	gap	
+d	ueo	dueo	gap	
+d	uu	duu	attested	奼妬秅堵暏𤴱䩲
+d	wa	dwa	attested	朵朶刴挅挆桗埵揣綞䤪褍鍺
+d	wae	dwae	attested	垛堶媠惰碢墮嫷嶞憜鬌㸰𤬾
+d	yeo	dyeo	gap	
+d	yeou	dyeou	gap	
+f	aan	faan	attested	伴拌叛柈畔笲軬幋煩盤璠䈲
+f	aen	faen	attested	般袢番飯閞搫槃墦樊瘢縏薠
+f	an	fan	attested	反坢泮粄嬔橎䈲蕃旛翻藩籓
+f	en	fen	attested	半冸坂汳沜返販䡊頖幡繙𠠵
+f	eon	feon	gap	
+f	ian	fian	gap	
+f	ien	fien	gap	
+f	in	fin	gap	
+f	n	fn	gap	
+f	oen	foen	attested	体坌盆笨湓葐獖㨧𣴞𪂽
+f	on	fon	attested	本苯湓犇賁噴濆㡷
+f	uaen	fuaen	gap	
+f	uan	fuan	gap	
+f	uen	fuen	attested	分坋妢弅扮汾朌枌氛秎羒蚡
+f	ueon	fueon	gap	
+f	uin	fuin	gap	
+f	un	fun	attested	分扮忿拚氛芬砏粉紛衯棻湓
+f	uon	fuon	gap	
+f	waan	fwaan	gap	
+f	waen	fwaen	gap	
+f	wan	fwan	gap	
+f	woen	fwoen	gap	
+f	won	fwon	gap	
+f	wyn	fwyn	gap	
+f	yeon	fyeon	gap	
+f	yn	fyn	gap	
+f	aam	faam	gap	
+f	aem	faem	gap	
+f	am	fam	gap	
+f	em	fem	gap	
+f	eom	feom	gap	
+f	iem	fiem	gap	
+f	im	fim	gap	
+f	m	fm	gap	
+f	oem	foem	attested	凡𠆩氾犯帆柉范軓梵笵範颿
+f	om	fom	attested	𠆩氾汎姂泛䀀釩𣢲𥁔𦜒䒦
+f	ym	fym	gap	
+f	yom	fyom	gap	
+f	aang	faang	attested	坊房魴𩦠
+f	aeng	faeng	attested	方防肪鴋
+f	ang	fang	attested	匚方仿坊妨彷汸邡放昉枋牥
+f	eng	feng	gap	
+f	eong	feong	gap	
+f	iang	fiang	gap	
+f	ieng	fieng	gap	
+f	ing	fing	gap	
+f	iong	fiong	gap	
+f	iung	fiung	gap	
+f	oeng	foeng	gap	
+f	ong	fong	gap	
+f	uaang	fuaang	gap	
+f	ueng	fueng	attested	汎芃梵堸渢馮鳳𠤈𨝭
+f	ung	fung	attested	風偑猦楓諷檒飌𧆉
+f	waang	fwaang	gap	
+f	waeng	fwaeng	gap	
+f	wang	fwang	gap	
+f	wueng	fwueng	gap	
+f	wung	fwung	gap	
+f	yang	fyang	gap	
+f	yeng	fyeng	gap	
+f	yeong	fyeong	gap	
+f	yng	fyng	attested	凭淜馮憑靐㵗
+f	aay	faay	attested	妃吠杯邶盃背胐苝砩偝培桮
+f	aey	faey	attested	孛佩背悖珮茷婄徘棓毰琲誖
+f	ay	fay	attested	抔坯杮肧肺衃配袚誖廢㤄𤼺
+f	eoy	feoy	attested	怫狒肥屝淝陫腓菲萉費賁痱
+f	ey	fey	attested	妃沸芾非昲朏茀飛匪疿奜婓
+f	uy	fuy	gap	
+f	waay	fwaay	gap	
+f	waey	fwaey	gap	
+f	way	fway	gap	
+f	wey	fwey	gap	
+f	wy	fwy	gap	
+f	y	fy	gap	
+f	yay	fyay	gap	
+f	aaw	faaw	gap	
+f	aew	faew	gap	
+f	aw	faw	gap	
+f	eow	feow	gap	
+f	ew	few	gap	
+f	iaew	fiaew	gap	
+f	iaw	fiaw	gap	
+f	iew	fiew	gap	
+f	iw	fiw	gap	
+f	oew	foew	gap	
+f	ow	fow	gap	
+f	yeow	fyeow	gap	
+f	aei	faei	gap	
+f	ai	fai	gap	
+f	i	fi	gap	
+f	uei	fuei	gap	
+f	waei	fwaei	gap	
+f	wai	fwai	gap	
+f	wi	fwi	gap	
+f	aak	faak	attested	泊亳𩽛
+f	aek	faek	attested	縛薄礴
+f	ak	fak	attested	胉博奤搏溥猼蒪䗚䙏濼簙鎛
+f	ek	fek	gap	
+f	eok	feok	gap	
+f	iaak	fiaak	gap	
+f	iak	fiak	gap	
+f	iek	fiek	gap	
+f	ik	fik	attested	碧
+f	iok	fiok	gap	
+f	iuk	fiuk	gap	
+f	oek	foek	gap	
+f	ok	fok	gap	
+f	uaak	fuaak	gap	
+f	uek	fuek	attested	仆伏服垘复洑棴菐菩椱蔔踣
+f	uk	fuk	gap	
+f	waak	fwaak	gap	
+f	waek	fwaek	gap	
+f	yeok	fyeok	gap	
+f	yk	fyk	gap	
+f	aach	faach	attested	箔踄䭦
+f	ach	fach	attested	粕膊餺爆髆欂襮鑮㗘𦐦𦢸𦿍
+f	aech	faech	attested	簿鑮𩍿
+f	och	foch	gap	
+f	oech	foech	gap	
+f	uch	fuch	gap	
+f	uech	fuech	attested	畐栿茯匐虙復絥菔僕僰箙暴
+f	aat	faat	attested	伐坺妭茷罰魃䟛䣹䯋
+f	aet	faet	attested	拔炦胈茇栰筏鈸𢇷䑔䚨
+f	at	fat	attested	冹發筏襏𠷑𣸍䍨𩠖䳊
+f	eot	feot	attested	鉢驋𥄱䣪
+f	et	fet	attested	帗怖㧊𦫔𨡩
+f	iat	fiat	gap	
+f	iet	fiet	gap	
+f	it	fit	gap	
+f	oet	foet	gap	
+f	ot	fot	attested	不昢哱馞㛘䪬
+f	t	ft	gap	
+f	uet	fuet	attested	佛刜咈坲怫炥𡶒𣀣䞞
+f	ut	fut	attested	乀不巿甶冹帗拂紱紼綍髴黻
+f	waet	fwaet	gap	
+f	wat	fwat	gap	
+f	woet	fwoet	gap	
+f	wot	fwot	gap	
+f	yeot	fyeot	gap	
+f	yt	fyt	gap	
+f	aats	faats	attested	犮菝跋瞂颰馛橃藅𩃶
+f	aets	faets	attested	垡癹軷閥𧺡𧺺䣮䮂䳊
+f	ats	fats	attested	癶茇盋撥鏺𧘟𨂩䢌𩑛
+f	eots	feots	attested	袚㤄𦪑𩯌
+f	ets	fets	attested	颰髮鱍𢯸
+f	uts	futs	attested	弗刜彿芾柫茀祓笰翇艴韍嶏
+f	aap	faap	gap	
+f	aep	faep	gap	
+f	ap	fap	gap	
+f	eop	feop	gap	
+f	ep	fep	gap	
+f	iep	fiep	gap	
+f	ip	fip	gap	
+f	oep	foep	attested	乏姂泛
+f	op	fop	attested	法灋
+f	p	fp	gap	
+f	yp	fyp	gap	
+f	av	fav	gap	
+f	eov	feov	gap	
+f	ev	fev	gap	
+f	iv	fiv	gap	
+f	ov	fov	attested	𥎰
+f	aenn	faenn	attested	棥媻緐磐燔磻繁藩鐇鷭㶗𥈼
+f	ann	fann	attested	拌昄牉瓪娩眫般番轓㢖𤳖㽹
+f	enn	fenn	attested	判阪姅畈絆靽潘鐇飜鱕㤆𣀔
+f	eonn	feonn	gap	
+f	onn	fonn	attested	奔畚笨翉歕𤲙䴅
+f	aeyh	faeyh	gap	
+f	ah	fah	attested	波玻紴番跛嶓駊皤譒㝿
+f	ayh	fayh	gap	
+f	emh	femh	gap	
+f	eomh	feomh	gap	
+f	ueh	fueh	attested	父扶枎玸胕苻蚥釜符蚹跗鳧
+f	uh	fuh	gap	
+f	ar	far	gap	
+f	er	fer	gap	
+f	r	fr	gap	
+f		f	gap	
+f	a	fa	attested	叵坡破碆頗播簸𡽠𢿥𨸭
+f	aa	faa	attested	媻蔢鄱縛繁
+f	aae	faae	gap	
+f	ae	fae	attested	爸婆碆搫皤𩕏
+f	ao	fao	gap	
+f	au	fau	gap	
+f	e	fe	gap	
+f	eo	feo	gap	
+f	eou	feou	gap	
+f	eu	feu	gap	
+f	ia	fia	gap	
+f	iaeu	fiaeu	gap	
+f	iau	fiau	gap	
+f	ie	fie	gap	
+f	ieu	fieu	gap	
+f	iou	fiou	gap	
+f	iu	fiu	gap	
+f	o	fo	gap	
+f	oe	foe	gap	
+f	oeu	foeu	gap	
+f	ou	fou	gap	
+f	u	fu	attested	夫父㠸扶肤俘怤訃赴俯剖尃
+f	ua	fua	gap	
+f	uae	fuae	gap	
+f	ue	fue	attested	夫㕮坿泭芙附枹蚨袝秿滏瓿
+f	ueo	fueo	gap	
+f	uu	fuu	attested	仆付㕮妋孚甫邞姇府弣拊斧
+f	wa	fwa	gap	
+f	wae	fwae	gap	
+f	yeo	fyeo	gap	
+f	yeou	fyeou	gap	
+g	aan	gaan	attested	柬揀閒間靬暕僴蕑艱簡襇覸
+g	aen	gaen	attested	忓邗杆玕肝秆姦笴稈菅幹葌
+g	an	gan	attested	干仠奸汗旰迀皯盰矸竿衦倝
+g	en	gen	attested	甄薽籈
+g	eon	geon	attested	乾犍榩騝鰬鑳
+g	ian	gian	attested	巾幵胗鳽麉𢹕𢺃䌑䶬
+g	ien	gien	attested	肩筧絸緊鋻𡘸𢆞𦜌𧱚
+g	in	gin	attested	見垷挸堅猏豜菺趼繭鵳蠒鑒
+g	n	gn	gap	
+g	oen	goen	gap	
+g	on	gon	attested	艮根詪䫀
+g	uaen	guaen	attested	卷圈菌𧯦
+g	uan	guan	attested	絭卛
+g	uen	guen	attested	卷芹近帣弮宭帬桊狷郡埢捲
+g	ueon	gueon	attested	卷狋倦拳圈婘捲淃犈萒蜎觠
+g	uin	guin	attested	𡿨汮汱畎埍涓狷焆莙瓹睊罥
+g	un	gun	attested	斤劤君呁均汮巹軍宭捃袀堇
+g	uon	guon	gap	
+g	waan	gwaan	attested	綸鰥䤽
+g	waen	gwaen	attested	𡰝
+g	wan	gwan	attested	毌丱串官冠倌𠴨婠悺涫脘莞
+g	woen	gwoen	gap	
+g	won	gwon	attested	丨昆衮崐惃晜猑琨琯菎睔睴
+g	wyn	gwyn	attested	㖥莙窘䐃菌僒箘蜠蔨㻒
+g	yeon	gyeon	gap	
+g	yn	gyn	attested	堇僅墐廑㨷歏殣瑾瘽魿覲饉
+g	aam	gaam	attested	監礛鑑鑒㔋𥌈
+g	aem	gaem	attested	泔弇柑淦媣敢蜬䌠贑贛鱤灨
+g	am	gam	attested	甘苷紺感澉橄灝㔶𠭖𢽤䇞𥸡
+g	em	gem	attested	玪減尲瑊緘䌠鹻黬鹼𥳒䫡𪉦
+g	eom	geom	attested	拑芡鈐雂鉆鉗箝儉羬鳹黔鍼
+g	iem	giem	gap	
+g	im	gim	attested	今金兼衿禁蒹僸趝縑錦黅㯲
+g	m	gm	gap	
+g	oem	goem	gap	
+g	om	gom	gap	
+g	ym	gym	attested	庈㪁芩笒紟耹唫捦琴鈙雂禽
+g	yom	gyom	gap	
+g	aang	gaang	attested	更京庚秔哽埂挭浭郠梗竟景
+g	aeng	gaeng	attested	弜狂俇倞剠勍弶強軖勥葝誆
+g	ang	gang	attested	亢扛江杠玒肛岡牨矼苀迋迒
+g	eng	geng	attested	冋炅俓剄扃徑桱烴逕經駫𠖷
+g	eong	geong	attested	巠坰炯涇絅煛熲駉頸𠲮𣕄㯋
+g	iang	giang	gap	
+g	ieng	gieng	gap	
+g	ing	ging	attested	勁矜兢頸
+g	iong	giong	gap	
+g	iung	giung	gap	
+g	oeng	goeng	attested	共邛桏䅃筇舼蛩蛬輁𠌖𤤶䂬
+g	ong	gong	attested	孓廾共巩攻供拱䢼恭拲㧬栱
+g	uaang	guaang	attested	囧煚憬暻璟臩
+g	ueng	gueng	attested	窮藭𥨪
+g	ung	gung	attested	工弓公功亘攻玒疘羾虹宮蚣
+g	waang	gwaang	attested	侊觥獷觵礦穬鑛𣘯䍔𨥥𩃙䵃
+g	waeng	gwaeng	gap	
+g	wang	gwang	attested	光灮侊垙恍洸桄胱茪輄僙廣
+g	wueng	gwueng	gap	
+g	wung	gwung	attested	肱𩉦
+g	yang	gyang	gap	
+g	yeng	gyeng	gap	
+g	yeong	gyeong	gap	
+g	yng	gyng	attested	涇殑赹惸焭痙煢睘葝嬛憌璚
+g	aay	gaay	attested	佳街解廨懈檞薢繲㾏
+g	aey	gaey	attested	拐戤箉
+g	ay	gay	attested	丯价尬㠹屆玠垓姟界砎悈胲
+g	eoy	geoy	attested	刏圻岓俟祈旂蚚崎幾碕頎畿
+g	ey	gey	attested	旡刏旣幾蔇僟漑嘰曁機璣磯
+g	uy	guy	attested	介戒改侅芥峐疥皆郂陔晐荄
+g	waay	gwaay	attested	卦挂枴罣腡騧𠁥𡐠
+g	waey	gwaey	attested	掛媧歄詿緺蝸𧬭
+g	way	gway	attested	刏乖怪㧔恠傀幗慖瑰憒䈐䐴
+g	wey	gwey	attested	鬼貴瞶歸騩𠐽㱕
+g	wy	gwy	attested	艽臾悸頄馗揆湀猤逵鄈戣楑
+g	y	gy	attested	示伎弜𨙸妓岐忌忯技汥其歧
+g	yay	gyay	gap	
+g	aaw	gaaw	attested	佼杲倃校烄珓茭菒蛟嘐膏稾
+g	aew	gaew	attested	芁告咎郊羔摎鉸膠縞鮫鼛鷱
+g	aw	gaw	attested	夰交咬姣狡皋郜敎教髙窖筊
+g	eow	geow	attested	喬僑嬌㝯嶠橋蕎䀉蟜趫蹻轎
+g	ew	gew	attested	喬嬌憍撟敽蕎矯穚簥蟜譑蹻
+g	iaew	giaew	gap	
+g	iaw	giaw	gap	
+g	iew	giew	gap	
+g	iw	giw	attested	丩九久勼朻灸玖究疚韭救猶
+g	oew	goew	attested	岣狗敂枸苟茩夠軥鉤雊篝褠
+g	ow	gow	attested	句怐垢姤玽耇冓笱豿媾搆溝
+g	yeow	gyeow	gap	
+g	aei	gaei	attested	蓋𧜅
+g	ai	gai	attested	丐匃犗
+g	i	gi	attested	几己卟妀机肌妓庋其居枅虮
+g	uei	guei	gap	
+g	waei	gwaei	gap	
+g	wai	gwai	attested	巜夬會儈劊䐴廥澮獪鄶檜膾
+g	wi	gwi	attested	宄氿圭朹庋佹季昋炅炔垝姽
+g	aak	gaak	attested	挌格茖蛒觡鉻骼鵅𢓜㦴𢼛𩹺
+g	aek	gaek	attested	𧾛
+g	ak	gak	attested	各角珏革捔格胳鬲埻崞桷梏
+g	ek	gek	attested	湨郹敫犑擊鶪鸄𦼷
+g	eok	geok	attested	狊墼激獥轚鼳𠋬𡫀
+g	iaak	giaak	gap	
+g	iak	giak	gap	
+g	iek	giek	gap	
+g	ik	gik	attested	亟苟悈棘殛蕀襋𡕮㥛㻷𧩦
+g	iok	giok	gap	
+g	iuk	giuk	gap	
+g	oek	goek	attested	侷跼
+g	ok	gok	attested	告郜梏牿祰䅵䶜䧊䧼
+g	uaak	guaak	gap	
+g	uek	guek	attested	趜踘驧𠤄𩣽𪁁
+g	uk	guk	attested	谷唂國裓榖瑴穀糓濲轂孂𢧧
+g	waak	gwaak	attested	唬虢𢼛㶁𧭣
+g	waek	gwaek	gap	
+g	yeok	gyeok	gap	
+g	yk	gyk	attested	極
+g	aach	gaach	attested	丮谻戟撠𢜭𤜾𦺩𩯋
+g	ach	gach	attested	卻脚腳屩蹻矍彏攫玃貜躩钁
+g	aech	gaech	attested	谷屐劇噱臄蹻醵戄貜𠊬𠶸㘌
+g	och	goch	attested	𦥑拲挶梮絭輂鋦㮂䋰𦅽𧤑䡞
+g	oech	goech	attested	局駶䎤
+g	uch	guch	attested	臼匊㘲泦掬椈菊諊趜踘閰鞠
+g	uech	guech	attested	毱鞠鵴䗇䜯䱡
+g	aat	gaat	attested	圿忦扴砎戛秸袺楔㮖劀嘎稭
+g	aet	gaet	attested	猰葛趏䈓獦鴰䄆𨞛𩮁
+g	at	gat	attested	匃刮割劀擖輵㵧𥢸𩢛𪈟
+g	eot	geot	attested	狤郆觖訣趹鈌魝憰潏潔譎𧾢
+g	et	get	attested	吉抉疦絜趌駃鴂曁𡔣𣚃䏐𧝃
+g	iat	giat	gap	
+g	iet	giet	gap	
+g	it	git	attested	決㭈玦芵拮洁桔蚗赽結袺鍥
+g	oet	goet	gap	
+g	ot	got	gap	
+g	t	gt	gap	
+g	uet	guet	attested	倔䞘堀崛掘𡲬𡲗𢇓䘿𧱝䠇
+g	ut	gut	attested	孒吃訖厥趉繘鶌𠀔𠜾𦙮𧾣䠇
+g	waet	gwaet	gap	
+g	wat	gwat	attested	佸括活栝䒷适筈聒萿葀銛劊
+g	woet	gwoet	gap	
+g	wot	gwot	attested	扢汩骨啒淈䓛尳愲滑榾蓇縎
+g	yeot	gyeot	gap	
+g	yt	gyt	attested	佶姞狤趌鮚
+g	aats	gaats	attested	𠄌孒訐厥瘚羯蕨鍻蟩鱖𠢤𧼨
+g	aets	gaets	attested	亅赶掘揭楬碣竭撅憠橜蹷鷢
+g	ats	gats	attested	氒欮揭劂撅橜蟨蹶𢶆𥕲𧼞𧽸
+g	eots	geots	attested	杰桀偈傑揭渴嵥搩楬滐榤碣
+g	ets	gets	attested	孑訐揭罬趌蹶䅥𧣸𧱝䞵𨥂
+g	uts	guts	attested	扢屈曁橘𣎛𦁐𦺖𧱝𧽻䤎䰴
+g	aap	gaap	attested	甲玾胛𠩘𨒇
+g	aep	gaep	attested	押梜鉀𥑐𩌍
+g	ap	gap	attested	合佮郃㪉嗑鉀閘閤韐頜鮯㧁
+g	eop	geop	attested	袷筴跲鵊𢂷㿓䀫
+g	ep	gep	attested	夾郟裌餄鞈韐䩡䶢
+g	iep	giep	gap	
+g	ip	gip	attested	伋皀芨急給鋏頰㽺𦳌𩾳
+g	oep	goep	gap	
+g	op	gop	gap	
+g	p	gp	gap	
+g	yp	gyp	attested	及苙笈㧀𦶍𨕤䲯
+g	av	gav	attested	㠷匌㭘浩砝蛤蓋鉿鞈鴿𢂷䗘
+g	eov	geov	attested	极昅㭘笈衱跲𩾳
+g	ev	gev	attested	劫砝衱袷蜐跲鉣鵖䀷𦀖
+g	iv	giv	attested	彶汲唊級梜莢筴蛺𥞵𩠣
+g	ov	gov	gap	
+g	aenn	gaenn	attested	赶健寋楗腱鍵𠐻𥴤
+g	ann	gann	attested	建揵湕靬旔犍腱蹇鞬騝㓺㔓
+g	enn	genn	attested	搴謇蹇藆𠐻𡾰𢵈𢷘𦂇䙭𩽜
+g	eonn	geonn	attested	件虔揵鍵𡾰𨜻
+g	onn	gonn	attested	珢茛跟𣥦
+g	aeyh	gaeyh	attested	𤜂
+g	ah	gah	attested	迦
+g	ayh	gayh	gap	
+g	emh	gemh	attested	劔檢瞼
+g	eomh	geomh	gap	
+g	ueh	gueh	attested	巨拒虯歫炬苣觓秬淭粔渠腒
+g	uh	guh	attested	朻車居弆糾柜赳倨崌据涺莒
+g	ar	gar	gap	
+g	er	ger	gap	
+g	r	gr	gap	
+g		g	gap	
+g	a	ga	attested	加叚架枷珈茄迦家痂假笳袈
+g	aa	gaa	attested	个妿戕柯牁個哥哿笴舸菏滒
+g	aae	gaae	gap	
+g	ae	gae	attested	伽枷茄
+g	ao	gao	gap	
+g	au	gau	attested	叫訆釗皎敫嘂噭憿獥蟂邀皦
+g	e	ge	attested	彐訐猘罽瀱蘮𣯅𦇧
+g	eo	geo	attested	偈
+g	eou	geou	attested	荍嘺翹䎗𧄍𤖻
+g	eu	geu	attested	恔晈梟儌澆徼激璬繳譥驍㿟
+g	ia	gia	gap	
+g	iaeu	giaeu	gap	
+g	iau	giau	gap	
+g	ie	gie	gap	
+g	ieu	gieu	attested	肍咎䊵俅柩倃捄釚梂毬球脙
+g	iou	giou	gap	
+g	iu	giu	attested	仇厹叴扏犰朹臼艽求訄訅㭝
+g	o	go	attested	古估呱姑股牯胍𦙶苽凅罛蛄
+g	oe	goe	attested	夃固孤沽泒故柧罟羖菰詁軱
+g	oeu	goeu	gap	
+g	ou	gou	gap	
+g	u	gu	attested	句拘邭痀眗絇榘蒟聥䈮踽鮈
+g	ua	gua	gap	
+g	uae	guae	attested	瘸
+g	ue	gue	attested	句劬具姁斪眗埧絇翑蚼軥葋
+g	ueo	gueo	gap	
+g	uu	guu	attested	岣怐枸俱捄矩椇跔楀萭駒屨
+g	wa	gwa	attested	戈瓜冎划坬果剮婐惈猓堝媧
+g	wae	gwae	gap	
+g	yeo	gyeo	gap	
+g	yeou	gyeou	gap	
+h	aan	haan	attested	羴
+h	aen	haen	attested	扞汗旱矸虷限捍㪋釬皔閑粯
+h	an	han	attested	焊漢熯蔊𤳉灘𤅩
+h	en	hen	attested	屳嫣
+h	eon	heon	gap	
+h	ian	hian	attested	掀蓒幰攇瀗獻鶱
+h	ien	hien	attested	軒憲䘆䜢䞿𧾨䡣
+h	in	hin	attested	抮祆脪衅訮蜆舋韅顯釁𣊡㾙
+h	n	hn	gap	
+h	oen	hoen	attested	很恨拫紇淈痕麧鞎齕㯊𥝖䓳
+h	on	hon	attested	婚惛棔閽
+h	uaen	huaen	attested	丸幻汍肒芄宦洹狟紈郇院梡
+h	uan	huan	attested	吅咺烜喛喧愃愋塤暄暅楥楦
+h	uen	huen	attested	弲儇頨嬛翾蠉譞𥌭𧾎𧾣
+h	ueon	hueon	gap	
+h	uin	huin	attested	㧦㘣梋眴絃絢夐鋗駽矎讂𧾣
+h	un	hun	attested	庍忻邤昕欣炘訓焄脪訢勛焮
+h	uon	huon	gap	
+h	waan	hwaan	gap	
+h	waen	hwaen	attested	完峘垸捖桓浣荁患晥寏嵈棵
+h	wan	hwan	attested	犿奐喚喛渙煥貆鴅嚾懽獾酄
+h	woen	hwoen	attested	忶沄俒倱圂掍混堚棍渾焜楎
+h	won	hwon	gap	
+h	wyn	hwyn	attested	玄泫姰炫玹盷胘訇埍玆眩迿
+h	yeon	hyeon	gap	
+h	yn	hyn	attested	伭見弦臤俔胘哯垷峴涀痃婱
+h	aam	haam	attested	譀豃闞㒈㺖
+h	aem	haem	attested	含肣炶唅涵琀莟欿菡筨蜭銜
+h	am	ham	attested	唅蚶喊谽嬜憨馠嚂歛蘫𡒓𡪶
+h	em	hem	attested	妗欦喊闞㰹𧍧𧮰䩂
+h	eom	heom	attested	函臽咸陷喊㮀減椷甉稴諴輱
+h	iem	hiem	attested	杴姭脅嶮憸獫險譣蘞玁㛍㿌
+h	im	him	attested	妗欦歆廞嬜䌠馦䵌㽎㽐㾾
+h	m	hm	gap	
+h	oem	hoem	attested	函邯圅浛梒淊酣煔甝䈄蜬鋡
+h	om	hom	gap	
+h	ym	hym	attested	嫌稴鼸㺌
+h	yom	hyom	gap	
+h	aang	haang	attested	亨悙脝䛭
+h	aeng	haeng	attested	夅行吭抗杏沆邟幸杭肮苀迒
+h	ang	hang	attested	忼汻肛㰠炕舡酐啌傋䐠谾𢞡
+h	eng	heng	attested	蛵馨𠷓
+h	eong	heong	attested	刑形邢侀型娙陘婞桯涬硎脛
+h	iang	hiang	attested	向亨皀亯香珦鄉萫曏膷薌嚮
+h	ieng	hieng	gap	
+h	ing	hing	attested	詗敻興醟嬹矎臖𣢝𧵣𨞾𩈡𩜁
+h	iong	hiong	attested	凶兇匈恟洶胷訩詾銎𣧑𧧗
+h	iung	hiung	attested	𧽒䠗
+h	oeng	hoeng	attested	洚㗢䃔𩘎
+h	ong	hong	gap	
+h	uaang	huaang	attested	兄𦬺
+h	ueng	hueng	attested	仜汞哄峘恒洚洪䉺紅虹烘訌
+h	ung	hung	attested	叿烘嗊魟谾𩐠戇𢦅𩗄
+h	waang	hwaang	attested	喤諻謍嚝䎕
+h	waeng	hwaeng	attested	卝吰宏宖皇竑晃浤紘翃耾偟
+h	wang	hwang	attested	巟㠵肓衁訇荒揈渹慌㬻輷鍧
+h	wueng	hwueng	attested	弘苰鞃
+h	wung	hwung	attested	薨𠐿𤃫𩖉𩙛
+h	yang	hyang	attested	况怳況貺𣍦𧧢
+h	yeng	hyeng	attested	詗
+h	yeong	hyeong	attested	冋泂炯迥滎熒螢褮䁝𦳖𧵣
+h	yng	hyng	gap	
+h	aay	haay	attested	謑㗨㰨
+h	aey	haey	attested	亥侅劾咳孩㧡衸械湝絯瑎解
+h	ay	hay	attested	咍海欸儗噧橀醢譮齂㖑𡘌㞒
+h	eoy	heoy	gap	
+h	ey	hey	attested	希忥俙唏悕氣晞桸欷莃塈摡
+h	uy	huy	gap	
+h	waay	hwaay	attested	扮諣竵𡁑𦶎𩝨
+h	waey	hwaey	attested	回佪徊洄烠茴蚘蚚迴淮罣畫
+h	way	hway	attested	灰咶秏虺悔豗晦痗蛕詯賄誨
+h	wey	hwey	attested	卉虫泋芔虺揮暉楎煇幑翬褘
+h	wy	hwy	attested	畦眭窐惠携慧憓潓橞蕙繐蟪
+h	y	hy	attested	兮妎系盻郋奚胿傒嵇徯慀榽
+h	yay	hyay	attested	喙餯顪𣨶𤸁䂕𧾣
+h	aaw	haaw	attested	昊浩晧毫滈鄗暭獋薃顥鰝灝
+h	aew	haew	attested	号夰昦崤號噑豪壕濠鎬𠢕𡠖
+h	aw	haw	attested	好茠蒿薧藃𧯌
+h	eow	heow	gap	
+h	ew	hew	attested	秏撓薅𡚽𣐾
+h	iaew	hiaew	attested	爻佼効肴姣洨䂚俲倄效校笅
+h	iaw	hiaw	attested	灱孝哮庨涍虓猇窙嗃詨嘐穘
+h	iew	hiew	attested	呺枵歊獢藃嚻毊虈𤣠𩱴
+h	iw	hiw	gap	
+h	oew	hoew	attested	后侯厚垕後矦郈逅喉堠帿猴
+h	ow	how	attested	佝吼吽呴怐㰯蚼訽豞詬蔻齁
+h	yeow	hyeow	gap	
+h	aei	haei	attested	夆妎害㕢𢞐
+h	ai	hai	attested	餀𦤦㺔𤵽𦤬䜕𩹄
+h	i	hi	attested	匸忚忾呬咦屎娭屓涀桸焁羛
+h	uei	huei	gap	
+h	waei	hwaei	attested	會話禬繪䢈𨘇
+h	wai	hwai	attested	咶渙噦濊翽鐬𧬨
+h	wi	hwi	attested	侐倠烜婎眭噅毀毁睢隓嘒睳
+h	aak	haak	attested	赫爀𢅰
+h	aek	haek	attested	佫咟核涸貈䞦劃㗲嫿㿥學擭
+h	ak	hak	attested	㕰郝剨豿滈劃翯繣攉藿癨蠚
+h	ek	hek	attested	狊砉㤸殈赥焱瞁䈪䦧㦦𣣉𤄎
+h	eok	heok	attested	椺覡獥檄薂鸄䚫𪕯
+h	iaak	hiaak	attested	虩
+h	iak	hiak	attested	謔矆彏戄䂄
+h	iek	hiek	gap	
+h	ik	hik	attested	侐洫淢赩瞁緎閾𠷾𢤋㰲𤷇䀌
+h	iok	hiok	attested	旭勗頊𩔴𩪉
+h	iuk	hiuk	attested	畜荲慉鄐蓄稸蓫㜅𤲸𥈆
+h	oek	hoek	attested	隺㿥頶鵠
+h	ok	hok	attested	嚛臛
+h	uaak	huaak	gap	
+h	uek	huek	attested	劾或焀槲觳礐䶜𡿿𣹬䰥
+h	uk	huk	attested	黑潶嚛㷤𥇙𦞦
+h	waak	hwaak	attested	砉硅湱漷諕謋𢝇𦒧
+h	waek	hwaek	attested	嚄𡄴
+h	yeok	hyeok	gap	
+h	yk	hyk	gap	
+h	aach	haach	attested	嚇𥋿
+h	ach	hach	attested	捇掝焃湱嗀嗃鄗㕡熇彉劐霍
+h	aech	haech	attested	垎狢畫确楁滆貉蒚嶨翮翯濩
+h	och	hoch	attested	歊熇
+h	oech	hoech	attested	𤌍翯礐𨴬
+h	uch	huch	attested	嗀熇豰𢃤㱄𧹲
+h	uech	huech	attested	斛惑蜮蔛縠螜𣫈㽇䈸𧂔
+h	aat	haat	attested	傄
+h	aet	haet	attested	咶姡砎敌毼舝骱蝎褐螖轄鶡
+h	at	hat	attested	喝㿣𩡔
+h	eot	heot	gap	
+h	et	het	attested	㔠瞎𪗾
+h	iat	hiat	attested	泧狘猲歇蠍㞽𤢔䎀𦪬䟠䬂
+h	iet	hiet	attested	吷娎烕焎𣧡𥄎𦐋𩖶
+h	it	hit	attested	血決坹泬肸咭恄欪疦欯褉瞲
+h	oet	hoet	gap	
+h	ot	hot	gap	
+h	t	ht	gap	
+h	uet	huet	gap	
+h	ut	hut	attested	汔迄怴烼欻㗵䎉䒗𦱧䬍
+h	waet	hwaet	attested	佸姡活秳越鬠𣽅䄆
+h	wat	hwat	attested	泧眓奯濊豁𣁳𤃴𧯆
+h	woet	hwoet	attested	扢抇尳搰滑鶻𡰅㨡𣝗𦗣
+h	wot	hwot	attested	忽昒曶匫笏啒惚寣𢑢㦌𣓗㾁
+h	yeot	hyeot	gap	
+h	yt	hyt	attested	穴坹籺紇頁奊袕絜翓頡擷齕
+h	aats	haats	attested	䀨
+h	aets	haets	attested	舌曷滑猾磆頢縖餲鎋鞨黠䱻
+h	ats	hats	attested	暍𦤦䫘
+h	eots	heots	gap	
+h	ets	hets	attested	猲𠿒𩮂
+h	uts	huts	attested	仡忔肸莔釳獝𥄵䛥䬂𩘐
+h	aap	haap	attested	呷譀𣢗䛅
+h	aep	haep	attested	合匣狎柙炠郃㭘盍盒笚翈耠
+h	ap	hap	attested	𣣹㾑𩵢
+h	eop	heop	attested	洽峽烚祫𤲍䨐𪘘
+h	ep	hep	attested	欱䶎
+h	iep	hiep	attested	拹脅嗋愶熁㢵𣢩𣣲𣹩
+h	ip	hip	attested	吸翕噏潝闟㛍𧬈𨝫
+h	oep	hoep	gap	
+h	op	hop	gap	
+h	p	hp	gap	
+h	yp	hyp	attested	叶劦協俠挾綊勰𠗉𢂐𤙒
+h	av	hav	attested	欱㽺
+h	eov	heov	attested	狹珨陜硤陿𢈙䞩
+h	ev	hev	attested	敮㰰
+h	iv	hiv	attested	偞弽翖嬆歙熻䁋𪅲
+h	ov	hov	gap	
+h	aenn	haenn	attested	忓邗邯垾娨悍豻硍莧閈寒蛝
+h	ann	hann	attested	厂頇暵鼾𡅽䍐䎯
+h	enn	henn	attested	嘕𦒜
+h	eonn	heonn	gap	
+h	onn	honn	attested	昏殙𣣏𦃕
+h	aeyh	haeyh	gap	
+h	ah	hah	attested	襾谺颬嚇罅㗿㙤
+h	ayh	hayh	gap	
+h	emh	hemh	gap	
+h	eomh	heomh	gap	
+h	ueh	hueh	gap	
+h	uh	huh	gap	
+h	ar	har	gap	
+h	er	her	gap	
+h	r	hr	gap	
+h		h	gap	
+h	a	ha	attested	呀岈疨唬煆閜謑𧫒
+h	aa	haa	attested	呵抲㪃㪋訶㗿㰤㱒𩑸
+h	aae	haae	gap	
+h	ae	hae	attested	丅下何芐河苛夏荷蚵袔菏賀
+h	ao	hao	gap	
+h	au	hau	gap	
+h	e	he	gap	
+h	eo	heo	gap	
+h	eou	heou	attested	朽庥珛殠髤鵂齅㵻㹯𦜵
+h	eu	heu	attested	噓鄦歔飍𥛳
+h	ia	hia	gap	
+h	iaeu	hiaeu	attested	芍皛𠄔㵿𦯪
+h	iau	hiau	attested	嘵憢曉㚠𢿿𦟞䥵
+h	ie	hie	gap	
+h	ieu	hieu	attested	娎嬈膮皢䎄䫞
+h	iou	hiou	attested	休咻脙貅嘼㱙㽲㾋𩢮䰍
+h	iu	hiu	attested	烋虚許驉魖
+h	o	ho	attested	虍呼戽虎恗苸虖琥萀軤葫嘑
+h	oe	hoe	attested	互乎冱帍芐岵狐瓳𠴱婟扈瓠
+h	oeu	hoeu	gap	
+h	ou	hou	attested	戸弧怙戽昈枑洿胡祜虖壺湖
+h	u	hu	attested	吁扜旴姁盱欨珝荂祤虖酗喣
+h	ua	hua	attested	靴㗾鞾𢪎
+h	uae	huae	gap	
+h	ue	hue	gap	
+h	ueo	hueo	gap	
+h	uu	huu	attested	呴咻昫栩訏雩煦𠌶𠳲𢖳㰭𥈈
+h	wa	hwa	attested	匕化火邩杹花貨華諣譁𧪮𩲏
+h	wae	hwae	attested	禾划㕦咊和俰盉崋釫華稞觟
+h	yeo	hyeo	gap	
+h	yeou	hyeou	gap	
+j	aan	jaan	gap	
+j	aen	jaen	gap	
+j	an	jan	gap	
+j	en	jen	gap	
+j	eon	jeon	gap	
+j	ian	jian	gap	
+j	ien	jien	gap	
+j	in	jin	attested	秦盡螓濜𤚩
+j	n	jn	gap	
+j	oen	joen	gap	
+j	on	jon	gap	
+j	uaen	juaen	gap	
+j	uan	juan	gap	
+j	uen	juen	gap	
+j	ueon	jueon	gap	
+j	uin	juin	gap	
+j	un	jun	gap	
+j	uon	juon	gap	
+j	waan	jwaan	gap	
+j	waen	jwaen	gap	
+j	wan	jwan	gap	
+j	woen	jwoen	gap	
+j	won	jwon	gap	
+j	wyn	jwyn	gap	
+j	yeon	jyeon	gap	
+j	yn	jyn	gap	
+j	aam	jaam	gap	
+j	aem	jaem	gap	
+j	am	jam	gap	
+j	em	jem	gap	
+j	eom	jeom	gap	
+j	iem	jiem	gap	
+j	im	jim	gap	
+j	m	jm	gap	
+j	oem	joem	gap	
+j	om	jom	gap	
+j	ym	jym	attested	沈朕鈂霃鴆螣𤘣䒞
+j	yom	jyom	gap	
+j	aang	jaang	attested	丈仗朾虰瓺萇瑒幢憕鋥橙橦
+j	aeng	jaeng	attested	玎長帳掌彰箏樟餦䆸𧯫䟓𩌬
+j	ang	jang	attested	爭埩裝漳獐綪障樁諍麞𠑅𤓯
+j	eng	jeng	attested	珵𨜓酲憕澂澄鄭懲𣵹
+j	eong	jeong	attested	佂怔脀禎徵撜整𦚦𨋬𨟃
+j	iang	jiang	gap	
+j	ieng	jieng	gap	
+j	ing	jing	attested	井氏婧旌旍晶菁睛箐精聙蜻
+j	iong	jiong	gap	
+j	iung	jiung	gap	
+j	oeng	joeng	attested	抍征𨜓蒸䕄篜證𣃘𧘿
+j	ong	jong	attested	泈衆潨鴤螽𧑄
+j	uaang	juaang	gap	
+j	ueng	jueng	gap	
+j	ung	jung	attested	忠柊終蔠䝦䶱
+j	waang	jwaang	gap	
+j	waeng	jwaeng	gap	
+j	wang	jwang	gap	
+j	wueng	jwueng	gap	
+j	wung	jwung	gap	
+j	yang	jyang	gap	
+j	yeng	jyeng	gap	
+j	yeong	jyeong	gap	
+j	yng	jyng	gap	
+j	aay	jaay	gap	
+j	aey	jaey	gap	
+j	ay	jay	gap	
+j	eoy	jeoy	gap	
+j	ey	jey	gap	
+j	uy	juy	gap	
+j	waay	jwaay	gap	
+j	waey	jwaey	gap	
+j	way	jway	gap	
+j	wey	jwey	gap	
+j	wy	jwy	gap	
+j	y	jy	attested	杝豸泜阺峙持洔陊歭荎秲莉
+j	yay	jyay	gap	
+j	aaw	jaaw	gap	
+j	aew	jaew	gap	
+j	aw	jaw	gap	
+j	eow	jeow	attested	召兆狣晁肁駣鮡𪓙
+j	ew	jew	gap	
+j	iaew	jiaew	gap	
+j	iaw	jiaw	gap	
+j	iew	jiew	gap	
+j	iw	jiw	gap	
+j	oew	joew	gap	
+j	ow	jow	gap	
+j	yeow	jyeow	gap	
+j	aei	jaei	gap	
+j	ai	jai	gap	
+j	i	ji	attested	夂止氏氐至伿址巵帋扺汦阯
+j	uei	juei	gap	
+j	waei	jwaei	gap	
+j	wai	jwai	gap	
+j	wi	jwi	attested	沝隹娷捶腄諈騅㩾㮅𦥻𦦇𪋇
+j	aak	jaak	attested	迮蚱馲嘖磔𥧮𩑒𪄱𪐏
+j	aek	jaek	attested	擇濁擢檡蠌襗鵫鸀鸐㡯𢢗㪬
+j	ak	jak	gap	
+j	ek	jek	gap	
+j	eok	jeok	gap	
+j	iaak	jiaak	gap	
+j	iak	jiak	gap	
+j	iek	jiek	gap	
+j	ik	jik	attested	炙陟隻側稄跖萴適蟙𠨮𡮞𢯩
+j	iok	jiok	gap	
+j	iuk	jiuk	gap	
+j	oek	joek	gap	
+j	ok	jok	gap	
+j	uaak	juaak	gap	
+j	uek	juek	gap	
+j	uk	juk	gap	
+j	waak	jwaak	gap	
+j	waek	jwaek	gap	
+j	yeok	jyeok	gap	
+j	yk	jyk	gap	
+j	aach	jaach	gap	
+j	ach	jach	gap	
+j	aech	jaech	gap	
+j	och	joch	gap	
+j	oech	joech	gap	
+j	uch	juch	gap	
+j	uech	juech	gap	
+j	aat	jaat	gap	
+j	aet	jaet	gap	
+j	at	jat	gap	
+j	eot	jeot	gap	
+j	et	jet	gap	
+j	iat	jiat	gap	
+j	iet	jiet	gap	
+j	it	jit	attested	庢郅晊窒銍質懫櫍𡂒㲳𥎹𦤻
+j	oet	joet	gap	
+j	ot	jot	gap	
+j	t	jt	gap	
+j	uet	juet	gap	
+j	ut	jut	gap	
+j	waet	jwaet	gap	
+j	wat	jwat	gap	
+j	woet	jwoet	gap	
+j	wot	jwot	gap	
+j	yeot	jyeot	gap	
+j	yt	jyt	gap	
+j	aats	jaats	gap	
+j	aets	jaets	gap	
+j	ats	jats	gap	
+j	eots	jeots	gap	
+j	ets	jets	gap	
+j	uts	juts	gap	
+j	aap	jaap	gap	
+j	aep	jaep	gap	
+j	ap	jap	gap	
+j	eop	jeop	gap	
+j	ep	jep	gap	
+j	iep	jiep	gap	
+j	ip	jip	gap	
+j	oep	joep	gap	
+j	op	jop	gap	
+j	p	jp	gap	
+j	yp	jyp	gap	
+j	av	jav	gap	
+j	eov	jeov	gap	
+j	ev	jev	gap	
+j	iv	jiv	gap	
+j	ov	jov	gap	
+j	aenn	jaenn	gap	
+j	ann	jann	gap	
+j	enn	jenn	gap	
+j	eonn	jeonn	gap	
+j	onn	jonn	gap	
+j	aeyh	jaeyh	gap	
+j	ah	jah	gap	
+j	ayh	jayh	gap	
+j	emh	jemh	gap	
+j	eomh	jeomh	gap	
+j	ueh	jueh	attested	杼眝竚屠羜著滁儲藸躇㾻
+j	uh	juh	attested	沮阻渚菹詛貯箸翥諸藷𡪄𡻠
+j	ar	jar	gap	
+j	er	jer	gap	
+j	r	jr	gap	
+j		j	gap	
+j	a	ja	gap	
+j	aa	jaa	attested	吒抯奓詐榨𢕮𤶠䋾䐒𦳏
+j	aae	jaae	gap	
+j	ae	jae	gap	
+j	ao	jao	gap	
+j	au	jau	gap	
+j	e	je	gap	
+j	eo	jeo	gap	
+j	eou	jeou	gap	
+j	eu	jeu	gap	
+j	ia	jia	gap	
+j	iaeu	jiaeu	gap	
+j	iau	jiau	gap	
+j	ie	jie	gap	
+j	ieu	jieu	gap	
+j	iou	jiou	gap	
+j	iu	jiu	attested	呪祝掫晝矪喌搊縐盩鄹譸𥎻
+j	o	jo	gap	
+j	oe	joe	gap	
+j	oeu	joeu	gap	
+j	ou	jou	gap	
+j	u	ju	gap	
+j	ua	jua	gap	
+j	uae	juae	gap	
+j	ue	jue	attested	卂柱逗腏跓畷趎綴輟錣贅𠭥
+j	ueo	jueo	gap	
+j	uu	juu	attested	列宔咮株罜蛀註搊跦馵麈鑄
+j	wa	jwa	gap	
+j	wae	jwae	gap	
+j	yeo	jyeo	gap	
+j	yeou	jyeou	gap	
+k	aan	kaan	attested	羥顅齦𧢞𩋆
+k	aen	kaen	attested	臤慳
+k	an	kan	attested	刊侃臤看衎栞豻偘靬馯鬜𣓁
+k	en	ken	attested	晵遣繾𥳐𨺫𩝡
+k	eon	keon	attested	譴𠳋㹂䪈䭤
+k	ian	kian	gap	
+k	ien	kien	gap	
+k	in	kin	attested	岍汧臤俔郉涀牽掔菣蚈雃蜆
+k	n	kn	gap	
+k	oen	koen	gap	
+k	on	kon	attested	懇齦
+k	uaen	kuaen	gap	
+k	uan	kuan	attested	劵絭綣裷韏勸虇䅚䊎𪐂
+k	uen	kuen	attested	弮棬飬鬈𨟠㒽𥛁䠣
+k	ueon	kueon	gap	
+k	uin	kuin	attested	犬囷峮箘箟輑𡈋𧋕
+k	un	kun	attested	赾𦃢𦄐𧼐
+k	uon	kuon	gap	
+k	waan	kwaan	gap	
+k	waen	kwaen	gap	
+k	wan	kwan	attested	梡欵棵款歀寬窾髖䥗䲌
+k	woen	kwoen	gap	
+k	won	kwon	attested	巛困坤悃涃梱硱稇壼裍豤髡
+k	wyn	kwyn	gap	
+k	yeon	kyeon	gap	
+k	yn	kyn	gap	
+k	aam	kaam	attested	嵌䫡
+k	aem	kaem	attested	坎坩臽嵁戡輡嚂瞰顑轗𠪚𢦟
+k	am	kam	attested	㪁勘埳惂堪歁撖磡錎竷闞龕
+k	em	kem	attested	歉厱撖𢜩𢽣𣓅
+k	eom	keom	attested	嵁槏鵮𠔺㦿䫡
+k	iem	kiem	gap	
+k	im	kim	attested	坅衾脥傔欽菳嗛慊搇歉膁嶔
+k	m	km	gap	
+k	oem	koem	gap	
+k	om	kom	attested	凵㧄
+k	ym	kym	gap	
+k	yom	kyom	gap	
+k	aang	kaang	attested	劥坑阬砊卿硎慶𥉸
+k	aeng	kaeng	attested	亢伉犺羌洭蚢唴控牼猐眶椌
+k	ang	kang	attested	匡忼抗邟阬劻炕恇砊邼框䒰
+k	eng	keng	attested	烓殸絅褧罄顈𨆪
+k	eong	keong	attested	苘磬檾謦鑋𥥻𪊑
+k	iang	kiang	gap	
+k	ieng	kieng	gap	
+k	ing	king	attested	苘頃硱傾輕頔䔛檾鑋㩩𨆪
+k	iong	kiong	gap	
+k	iung	kiung	gap	
+k	oeng	koeng	gap	
+k	ong	kong	attested	恐銎𢖶𥳎𦶐
+k	uaang	kuaang	gap	
+k	ueng	kueng	gap	
+k	ung	kung	attested	孔肎芎穹空肯倥埪崆悾控涳
+k	waang	kwaang	attested	𥉁
+k	waeng	kwaeng	gap	
+k	wang	kwang	attested	䡉壙懬曠爌矌纊䯑
+k	wueng	kwueng	gap	
+k	wung	kwung	gap	
+k	yang	kyang	gap	
+k	yeng	kyeng	gap	
+k	yeong	kyeong	gap	
+k	yng	kyng	gap	
+k	aay	kaay	attested	𡢖𨛖
+k	aey	kaey	attested	侅欬慨揩塏愾楷輆闓𠢲㚊㱾
+k	ay	kay	attested	劾奒烗凱開愷嘅暟鍇鎧颽𢔡
+k	eoy	keoy	gap	
+k	ey	key	attested	气炁盵氣豈䀈䔇
+k	uy	kuy	gap	
+k	waay	kwaay	attested	咼喎絓䓙𦹬䦱
+k	waey	kwaey	gap	
+k	way	kway	attested	凷恢悝堁盔傀喟㷇匯塊詼蒯
+k	wey	kwey	attested	蘬𥽂𧝷𧢦
+k	wy	kwy	gap	
+k	y	ky	attested	邔杞芑抾栔唭啓娸崎攲棄欺
+k	yay	kyay	gap	
+k	aaw	kaaw	attested	尻攷跤鄗靠磽燺㤍䂭䲾
+k	aew	kaew	attested	丂巧洘訄槁膠薧礉䯪
+k	aw	kaw	attested	考栲祰敲犒墝稾頝骹𩝝
+k	eow	keow	gap	
+k	ew	kew	attested	橇譑趫趬㚁
+k	iaew	kiaew	gap	
+k	iaw	kiaw	gap	
+k	iew	kiew	gap	
+k	iw	kiw	attested	憍鞽𠿕㢗
+k	oew	koew	attested	叩𤘘夠釦剾詬瞉簆韝𡠆䍍𨙫
+k	ow	kow	attested	口扣怐竘彄摳滱䁱鷇𡨥𢂁㸸
+k	yeow	kyeow	gap	
+k	aei	kaei	attested	愒磕𥎆䳚
+k	ai	kai	attested	溘轄㪡𨜴𩫀
+k	i	ki	attested	卟企屺启吱弃玘亟契蚑起婍
+k	uei	kuei	gap	
+k	waei	kwaei	gap	
+k	wai	kwai	attested	快駃噲璯𥢶
+k	wi	kwi	attested	刲奎尯茥觖喟湀腃䖯楏跪跬
+k	aak	kaak	attested	客喀揢礊
+k	aek	kaek	attested	恪塙搉愨毃噋𡇱㲉
+k	ak	kak	attested	埆硞愙廓確碻緙諽礐罊鞹籗
+k	ek	kek	attested	燩闃𠿊𢞒𣪠䍊
+k	eok	keok	attested	喫𢿣𢶡𥍰䠐
+k	iaak	kiaak	gap	
+k	iak	kiak	gap	
+k	iek	kiek	gap	
+k	ik	kik	attested	䩯
+k	iok	kiok	gap	
+k	iuk	kiuk	gap	
+k	oek	koek	gap	
+k	ok	kok	attested	焅硞酷嚳𡷥𥞴
+k	uaak	kuaak	gap	
+k	uek	kuek	gap	
+k	uk	kuk	attested	克刻剋勀哭𡞢㲄㲉𣫓䍍䧊𪍠
+k	waak	kwaak	attested	𠠎𧍕
+k	waek	kwaek	gap	
+k	yeok	kyeok	gap	
+k	yk	kyk	gap	
+k	aach	kaach	attested	郤綌隙𠊬𠶸𡭴𧯈
+k	ach	kach	attested	却卻𨟠躩𢖦𤷽
+k	aech	kaech	attested	漷嶨燩觳礊𠠎䙐𩱝
+k	och	koch	attested	曲匤䒼䱡
+k	oech	koech	gap	
+k	uch	kuch	attested	鞠麴𠤄𥶶𩍔
+k	uech	kuech	gap	
+k	aat	kaat	attested	㓤咭擖䂒
+k	aet	kaet	attested	硈鬝𩮁
+k	at	kat	attested	嵑渴楬趏磍磕骹㵣𤸎䅥𥴭䳚
+k	eot	keot	gap	
+k	et	ket	attested	缺
+k	iat	kiat	gap	
+k	iet	kiet	gap	
+k	it	kit	attested	缺湀蛣鍥闋𡔣㼤𨴒䫔
+k	oet	koet	gap	
+k	ot	kot	gap	
+k	t	kt	gap	
+k	uet	kuet	gap	
+k	ut	kut	attested	乞屈䒗
+k	waet	kwaet	gap	
+k	wat	kwat	attested	适筈蛞闊𤫵䟯
+k	woet	kwoet	gap	
+k	wot	kwot	attested	圣泏矻胐堀㧾窟顝𡑣𡑧𡼿㩿
+k	yeot	kyeot	gap	
+k	yt	kyt	attested	契挈栔猰蛪詰趌蒛𩢴
+k	aats	kaats	attested	劼𦸉䯇
+k	aets	kaets	attested	𠛉𢼣𤫶
+k	ats	kats	attested	㵐闕𦁐
+k	eots	keots	gap	
+k	ets	kets	attested	愒揭朅𡐤藒
+k	uts	kuts	attested	契詘𧌑
+k	aap	kaap	attested	歁溘榼𠩧
+k	aep	kaep	attested	𣩄𧛾𨍰䶀
+k	ap	kap	attested	匌磕䆟
+k	eop	keop	attested	帢掐䁍
+k	ep	kep	attested	恰𠕣㓣㡊䶢
+k	iep	kiep	gap	
+k	ip	kip	attested	泣湆篋㬤㾜𤷾
+k	oep	koep	gap	
+k	op	kop	attested	猲
+k	p	kp	gap	
+k	yp	kyp	gap	
+k	av	kav	attested	㕎㧁
+k	eov	keov	attested	𢂿𣁴
+k	ev	kev	attested	呿怯抾胠魥𠩂㹤𤴼㾀
+k	iv	kiv	attested	匧悏㤲愜㥦㛍
+k	ov	kov	attested	姂
+k	aenn	kaenn	attested	掔鬝
+k	ann	kann	attested	攑𧥛䞿
+k	enn	kenn	attested	愆騫𠎝㗔𧽐
+k	eonn	keonn	attested	諐褰攐䇂䙭
+k	onn	konn	attested	豤墾
+k	aeyh	kaeyh	gap	
+k	ah	kah	attested	佉呿㰦𠋧
+k	ayh	kayh	attested	𥏙
+k	emh	kemh	attested	欠㪁欦嵰𢜩𩒥
+k	eomh	keomh	attested	㐸厱𤬯䇜𨦄𩑳
+k	ueh	kueh	gap	
+k	uh	kuh	attested	去呿弆阹㭕㰦胠虚𧉧袪椐墟
+k	ar	kar	gap	
+k	er	ker	gap	
+k	r	kr	gap	
+k		k	gap	
+k	a	ka	attested	跒髂𠳌𣘟㰤𩩱
+k	aa	kaa	attested	可坷岢珂蚵軻艐𠳊䯊
+k	aae	kaae	gap	
+k	ae	kae	attested	疴𡤫㤉𧩶䶗
+k	ao	kao	attested	鄡𢿣𢵿䂪
+k	au	kau	attested	郻墽磽竅𡩇
+k	e	ke	attested	愒揭甈憩𡳅䔾
+k	eo	keo	gap	
+k	eou	keou	attested	趬蹻䫞
+k	eu	keu	attested	繑蹺㚠
+k	ia	kia	gap	
+k	iaeu	kiaeu	gap	
+k	iau	kiau	gap	
+k	ie	kie	gap	
+k	ieu	kieu	gap	
+k	iou	kiou	gap	
+k	iu	kiu	gap	
+k	o	ko	attested	挎苦袴跍軲跨㢪㱠𥯶䔯
+k	oe	koe	attested	扝刳枯郀庫胯絝橭鮬
+k	oeu	koeu	gap	
+k	ou	kou	attested	丘丠邱恘訄惆蚯蓲糗㲃𪖛
+k	u	ku	attested	區摳驅鰸𤛐䧢
+k	ua	kua	attested	𩨭𩨷
+k	uae	kuae	gap	
+k	ue	kue	gap	
+k	ueo	kueo	gap	
+k	uu	kuu	attested	竘嶇敺踽軀齲
+k	wa	kwa	attested	夸姱科胯堁敤犐稞窠萪誇跨
+k	wae	kwae	gap	
+k	yeo	kyeo	gap	
+k	yeou	kyeou	gap	
+l	aan	laan	attested	潾斕𡰠𢛓𢿻
+l	aen	laen	attested	懶爛蘭欒灓籣圞𢒞𥻂䜌
+l	an	lan	attested	亂嬾欄躝臠鑾鸞㱍𤼙𨷻
+l	en	len	attested	令連摙漣膦翴鏈㶌㺦𤹨䃛𪚁
+l	eon	leon	gap	
+l	ian	lian	gap	
+l	ien	lien	gap	
+l	in	lin	attested	吝怜悋浰堜揀湅粦僆楝萰零
+l	n	ln	gap	
+l	oen	loen	gap	
+l	on	lon	attested	崘掄菕溣睔
+l	uaen	luaen	gap	
+l	uan	luan	gap	
+l	uen	luen	attested	脟孌戀攣灓臠𡡗𤼙䜌
+l	ueon	lueon	gap	
+l	uin	luin	gap	
+l	un	lun	attested	侖倫惀掄淪陯棆䈁綸耣蜦論
+l	uon	luon	gap	
+l	waan	lwaan	gap	
+l	waen	lwaen	gap	
+l	wan	lwan	gap	
+l	woen	lwoen	gap	
+l	won	lwon	gap	
+l	wyn	lwyn	gap	
+l	yeon	lyeon	gap	
+l	yn	lyn	gap	
+l	aam	laam	gap	
+l	aem	laem	attested	浨啉惏嵐葻漤儖壈嚂懢濫燷
+l	am	lam	attested	婪僋罱醂㩜燣擥藍籃襤蘫覽
+l	em	lem	attested	臉醶
+l	eom	leom	gap	
+l	iem	liem	gap	
+l	im	lim	attested	帘林淋菻溓廩懍濓霖斂㯬薟
+l	m	lm	gap	
+l	oem	loem	gap	
+l	om	lom	gap	
+l	ym	lym	attested	㐭琳廉痳熑箖覝凜匳稴嬚撿
+l	yom	lyom	gap	
+l	aang	laang	attested	冷
+l	aeng	laeng	attested	埌朗欴狼桹稂榔筤蜋蒗踉躴
+l	ang	lang	attested	俍郎哴崀浪朖琅莨廊硠瑯艆
+l	eng	leng	attested	令另伶冷刢灵呤囹姈岭彾怜
+l	eong	leong	attested	龍蘢躘鸗㙙𦪽𪚝
+l	iang	liang	attested	良兩哴悢掠涼脼粮粱蜋蜽諒
+l	ieng	lieng	attested	㒳亮凉梁椋量綡緉踉輬糧㔝
+l	ing	ling	attested	令夌阾柃凌崚㥄掕淩袊陵菱
+l	iong	liong	attested	儱壠隴籠贚驡𪚠
+l	iung	liung	attested	隆癃窿霳㚅𪔳
+l	oeng	loeng	gap	
+l	ong	long	attested	𣫣䃧䥢
+l	uaang	luaang	gap	
+l	ueng	lueng	gap	
+l	ung	lung	attested	屸弄倰哢梇棱楞祾稜踜輘儱
+l	waang	lwaang	gap	
+l	waeng	lwaeng	gap	
+l	wang	lwang	gap	
+l	wueng	lwueng	gap	
+l	wung	lwung	gap	
+l	yang	lyang	gap	
+l	yeng	lyeng	gap	
+l	yeong	lyeong	gap	
+l	yng	lyng	gap	
+l	aay	laay	attested	勑唻崍睞雷䋱銇誺賚儡攂㵽
+l	aey	laey	attested	耒庲淶郲逨犛畾頛磥蕾癗騋
+l	ay	lay	attested	來徠猍棶萊酹磊錑鶆麳礧𦌵
+l	eoy	leoy	gap	
+l	ey	ley	attested	吏丽利沴俚峛㑦娌秜唳犁棃
+l	uy	luy	gap	
+l	waay	lwaay	gap	
+l	waey	lwaey	gap	
+l	way	lway	gap	
+l	wey	lwey	gap	
+l	wy	lwy	gap	
+l	y	ly	attested	刕李悝栛梨理痢䓞詈漓蜊嫠
+l	yay	lyay	gap	
+l	aaw	laaw	gap	
+l	aew	laew	gap	
+l	aw	law	attested	老牢恅僗嫪潦獠蟧醪轑髝𡂕
+l	eow	leow	attested	撈憥𤩂癆㗦㟉䕩䜮𩔇
+l	ew	lew	attested	窂哰栳勞澇橑簝簩𦗖䵏
+l	iaew	liaew	gap	
+l	iaw	liaw	attested	窌賿顟𠐋
+l	iew	liew	gap	
+l	iw	liw	gap	
+l	oew	loew	attested	婁屚嶁廔摟漊漏膢蔄瘻瞜謱
+l	ow	low	attested	剅陋僂嘍塿慺樓蔞遱𤬏甊簍
+l	yeow	lyeow	gap	
+l	aei	laei	attested	酹瀨藾糲㲕䄤𨇆䬽䲚
+l	ai	lai	attested	頪賴𡂖鵣犡㸊癩籟㱻䓶
+l	i	li	attested	礼里戾倈涖狸珕荔悷捩梩离
+l	uei	luei	attested	耒猚累絫誄樏䉂壘藟纍轠蘽
+l	waei	lwaei	gap	
+l	wai	lwai	gap	
+l	wi	lwi	attested	厽垒淚蜼櫐瓃羸類讄儽蘱欙
+l	aak	laak	attested	挌洛硦袼𨏒
+l	aek	laek	attested	硌酪馲樂濼躒𣛗𤽼𩊚𪇱
+l	ak	lak	attested	落雒礐䃕䶅
+l	ek	lek	attested	秝鬲厤寥蒚蝷曆歷磿擽濼鎘
+l	eok	leok	attested	娽渌菉趢醁録㪖䟿
+l	iaak	liaak	gap	
+l	iak	liak	attested	略擽䀩𧎾䛚
+l	iek	liek	attested	掠䂮㗉䌎
+l	ik	lik	attested	力仂屴朸鳨𠢠𡯄𣲒𧲡
+l	iok	liok	attested	逯碌綠騄籙㫽䚄𧨹䱚
+l	iuk	liuk	attested	六淕僇稑蓼踛穋鯥鵱𥚊𧌉
+l	oek	loek	attested	㔹勒盝碌廘趢簏轆㪖㯟䍡𦪇
+l	ok	lok	attested	濼
+l	uaak	luaak	gap	
+l	uek	luek	attested	坴勠戮磟𦸐䡜
+l	uk	luk	attested	朸角彔泐琭禄漉鄜𤨕磟觻龣
+l	waak	lwaak	gap	
+l	waek	lwaek	gap	
+l	yeok	lyeok	gap	
+l	yk	lyk	gap	
+l	aach	laach	attested	鉻鵅轢𤻲𥖪
+l	ach	lach	attested	烙絡𧭥㓢𩂣
+l	aech	laech	attested	珞笿犖駱鮥𡁆𣧳𤽥䀩𩧐
+l	och	loch	gap	
+l	oech	loech	attested	仂扐阞艻竻渌鹿睩螰簶麓㼾
+l	uch	luch	attested	玏肋谷娽摝箓蔍濼鏕䮽𤽺𥂖
+l	uech	luech	attested	陸剹𩣱𡴆𦾷
+l	aat	laat	gap	
+l	aet	laet	attested	捋㭩揧轢㸹
+l	at	lat	attested	剌瘌𠜖𢈠㻝䶛
+l	eot	leot	gap	
+l	et	let	attested	列姴洌㤠茢㭩蛚裂蛶鋝鮤𡊻
+l	iat	liat	attested	唳凓麜𠞉㟳𨍫
+l	iet	liet	attested	夨塛慄溧㮚𥃎䬆
+l	it	lit	attested	戾栗捩搮瑮綟篥鷅㗚𣡷𥸸𦃊
+l	oet	loet	gap	
+l	ot	lot	attested	硉㪐𢂤𥓎𨁸
+l	t	lt	gap	
+l	uet	luet	gap	
+l	ut	lut	attested	寽律膟𥭐
+l	waet	lwaet	gap	
+l	wat	lwat	gap	
+l	woet	lwoet	gap	
+l	wot	lwot	gap	
+l	yeot	lyeot	gap	
+l	yt	lyt	gap	
+l	aats	laats	gap	
+l	aets	laets	attested	楋蛶糲𥈙䓶
+l	ats	lats	attested	辢蝲攋癩𢃴
+l	eots	leots	gap	
+l	ets	lets	attested	劣冽挒哷埒栵浖烈迾脟颲鴷
+l	uts	luts	attested	𠷈葎繂䔞
+l	aap	laap	attested	摺臘㩉𣤊𤛊𦅶𦒆𪇹
+l	aep	laep	attested	磖臈邋𥀰𦒦䗶𪙷
+l	ap	lap	attested	拉菈搚蠟
+l	eop	leop	attested	笠䜲
+l	ep	lep	attested	岦苙獵䃳𪑧
+l	iep	liep	attested	巤儠鬣䁽
+l	ip	lip	attested	立砬犣䇐䉭䶘
+l	oep	loep	gap	
+l	op	lop	gap	
+l	p	lp	gap	
+l	yp	lyp	attested	粒獦擸躐㲱㼲
+l	av	lav	attested	擸鑞㕇䶘
+l	eov	leov	attested	𣋲䪉
+l	ev	lev	attested	鴗鱲𥪂𦖩
+l	iv	liv	attested	邋𠠗𡂏𡂩㯿
+l	ov	lov	gap	
+l	aenn	laenn	attested	卵闌幱巒曫鑭糷𤔔𧄶
+l	ann	lann	attested	攔瀾羉讕爤灤㘓𢿢𥽭䪍
+l	enn	lenn	attested	僆槤璉蓮輦聮鄻鰱㦁𤒤𪍦
+l	eonn	leonn	gap	
+l	onn	lonn	attested	㤻惀碖論
+l	aeyh	laeyh	gap	
+l	ah	lah	attested	腡蓏裸躶瘰蠡騾𠏢㱻𤼠𥡜𥢵
+l	ayh	layh	gap	
+l	emh	lemh	gap	
+l	eomh	leomh	gap	
+l	ueh	lueh	attested	㭚膂蟉鏐䮉
+l	uh	luh	gap	
+l	ar	lar	gap	
+l	er	ler	gap	
+l	r	lr	gap	
+l		l	gap	
+l	a	la	attested	卵摞螺藞蠃臝覼驘鸁𡰠𢺑𣜄
+l	aa	laa	attested	剆羅儸曪邏𧟌籮鑼𣂞𩝢
+l	aae	laae	gap	
+l	ae	lae	attested	砢㰁囉欏蘿饠𠻡㦬𤄷㿚
+l	ao	lao	gap	
+l	au	lau	gap	
+l	e	le	gap	
+l	eo	leo	gap	
+l	eou	leou	attested	柳珋留硫僇勠塯廖瑠綹瘤疁
+l	eu	leu	attested	侣旅絽閭㠠櫖櫚爈䕡穭鑢驢
+l	ia	lia	gap	
+l	iaeu	liaeu	attested	尥炓料僚憀摷膋憭撩熮獠膫
+l	iau	liau	attested	了寥漻寮敹橑璙遼簝蟟蟧豂
+l	ie	lie	attested	例洌砅栵厲勵鮤巁濿癘櫔犡
+l	ieu	lieu	attested	僚嫽憭熮燎璙膫療繚爒髎鷯
+l	iou	liou	attested	畂流茆窌翏裗嵧廇旒溜憀摎
+l	iu	liu	attested	郘祣慮儢廬璷臚蘆𡾅𢈚
+l	o	lo	attested	㭔㭩賂路輅樐璐嚧爐瓐纑鑪
+l	oe	loe	attested	玈鹵虜蓾擄盧壚攎櫓瀘獹簵
+l	oeu	loeu	attested	婁嶁慺氀瞜鏤鷜㺏𨻻
+l	ou	lou	attested	摟膢蔞瘻簍䝏𡀿𦳭䣚𪈜
+l	u	lu	attested	僂㜢屢漊縷褸謱㟺𤗬䱾
+l	ua	lua	attested	𦣛
+l	uae	luae	gap	
+l	ue	lue	attested	吕梠勴藘𥰠
+l	ueo	lueo	gap	
+l	uu	luu	attested	滷魯潞簬艣轤虂顱𢐸㿖𦌕𧀦
+l	wa	lwa	gap	
+l	wae	lwae	gap	
+l	yeo	lyeo	attested	翏聊廖鄝嘹嫽嶚蓼瞭竂繚爒
+l	yeou	lyeou	gap	
+m	aan	maan	attested	蔄𥇅
+m	aen	maen	attested	墁滿漫瞞鞔蟃謾蹣矕𥲈𦔔𦺖
+m	an	man	attested	万㝃㒼曼嫚幔慲縵鏋鬘鰻蠻
+m	en	men	attested	面湎櫋矊𣏜𧉄𩕰
+m	eon	meon	gap	
+m	ian	mian	attested	宀汅偭棉黽綿緜臱蝒謾矏𢣔
+m	ien	mien	attested	免俛勉娩㝃冕絻鮸
+m	in	min	attested	丏民刡汶芇岷忞怋旻旼泯敃
+m	n	mn	gap	
+m	oen	moen	attested	怋門捫樠亹䊟䟂
+m	on	mon	attested	悶虋𣯩𪈿
+m	uaen	muaen	gap	
+m	uan	muan	gap	
+m	uen	muen	gap	
+m	ueon	mueon	gap	
+m	uin	muin	gap	
+m	un	mun	attested	勽文伆刎吻彣抆汶娩紊紋蚊
+m	uon	muon	gap	
+m	waan	mwaan	gap	
+m	waen	mwaen	gap	
+m	wan	mwan	gap	
+m	woen	mwoen	gap	
+m	won	mwon	gap	
+m	wyn	mwyn	gap	
+m	yeon	myeon	gap	
+m	yn	myn	gap	
+m	aam	maam	gap	
+m	aem	maem	gap	
+m	am	mam	attested	姏㛧𩛎
+m	em	mem	gap	
+m	eom	meom	gap	
+m	iem	miem	gap	
+m	im	mim	attested	厸𡕢
+m	m	mm	gap	
+m	oem	moem	gap	
+m	om	mom	gap	
+m	ym	mym	gap	
+m	yom	myom	attested	錽𡕢𢨔𦲯
+m	aang	maang	attested	孟盲朚猛莔盟䁅艋蜢蝱鄳鱦
+m	aeng	maeng	attested	吂汒氓厖哤茫朚牻莽痝茻嫇
+m	ang	mang	attested	忙邙尨杗芒甿娏恾浝狵萌蛖
+m	eng	meng	attested	冥嫇溟暝銘瀴䒌
+m	eong	meong	gap	
+m	iang	miang	attested	姳茗眳鄍酩覭𧱴
+m	ieng	mieng	attested	猽榠蓂瞑螟䫤𥹆
+m	ing	ming	attested	名洺眳慏詺
+m	iong	miong	gap	
+m	iung	miung	gap	
+m	oeng	moeng	attested	冡蒙髳瞢懜朦檬䑃霥矇饛鸏
+m	ong	mong	attested	雺䏵𪁪
+m	uaang	muaang	gap	
+m	ueng	mueng	gap	
+m	ung	mung	attested	罞䀄雺夢蕄幪曚濛鄸霚懵艨
+m	waang	mwaang	gap	
+m	waeng	mwaeng	gap	
+m	wang	mwang	gap	
+m	wueng	mwueng	gap	
+m	wung	mwung	gap	
+m	yang	myang	gap	
+m	yeng	myeng	gap	
+m	yeong	myeong	attested	皿命𥁰𥥊
+m	yng	myng	attested	明盟鳴䳟
+m	aay	maay	attested	買嘪賣蕒鷶㵋䁲𩍃
+m	aey	maey	attested	妹枚痗塺鋂霾㦟䀛𧱘
+m	ay	may	attested	每昧埋浼脄腜韎𢮇䜸
+m	eoy	meoy	gap	
+m	ey	mey	attested	未尾味沬娓浘菋微㵟鮇薇癓
+m	uy	muy	attested	玫挴眛梅脢莓媒煤瑁禖潣燘
+m	waay	mwaay	gap	
+m	waey	mwaey	gap	
+m	way	mway	gap	
+m	wey	mwey	gap	
+m	wy	mwy	gap	
+m	y	my	attested	米侎冞眉敉眯寐渳楣瑂葞葿
+m	yay	myay	gap	
+m	aaw	maaw	attested	枆帽楙䓮
+m	aew	maew	attested	氂𥈆䋃
+m	aw	maw	attested	毛眊耄覒堥𤣽𦹾
+m	eow	meow	attested	冃旄酕媢髦蓩𢯾
+m	ew	mew	attested	芼冒瑁𣔺㲝𣹪𩿂
+m	iaew	miaew	attested	卯媌貌緢蝥貓鶜𢂹𢅉䡚
+m	iaw	miaw	attested	戼皃泖昴茅茆罞描犛䫉
+m	iew	miew	attested	庿描廟貓
+m	iw	miw	attested	苗猫緢
+m	oew	moew	attested	戊母牡茂畮貿雺踇懋𠭇𤝕𤵝
+m	ow	mow	attested	呣姆拇某胟苺畞莽袤𧿹愗楙
+m	yeow	myeow	gap	
+m	aei	maei	attested	枺勱䜕
+m	ai	mai	attested	佅沬昧邁
+m	i	mi	attested	芈弭洣美娓迷媄媚媢嵋渼湄
+m	uei	muei	gap	
+m	waei	mwaei	gap	
+m	wai	mwai	gap	
+m	wi	mwi	gap	
+m	aak	maak	attested	陌貊銆㹮𧻙
+m	aek	maek	attested	佰嗼㱳驀𡠜
+m	ak	mak	attested	眊莫覛嗼塻寞摸漠瞀瘼邈霢
+m	ek	mek	attested	冂汨塓覛濗𧐎
+m	eok	meok	gap	
+m	iaak	miaak	gap	
+m	iak	miak	attested	蓂覭羃㵋䈿𧜀
+m	iek	miek	attested	覓幎漞𧱻䮭𪒄
+m	ik	mik	attested	糸鼏幦䁇䌐䖑
+m	iok	miok	gap	
+m	iuk	miuk	gap	
+m	oek	moek	attested	万楘萺穆鞪㣎
+m	ok	mok	attested	媢瑁𣔺
+m	uaak	muaak	gap	
+m	uek	muek	gap	
+m	uk	muk	attested	目沐牧毣艒默鶩纆䘃㡔䁇䁿
+m	waak	mwaak	gap	
+m	waek	mwaek	gap	
+m	yeok	myeok	gap	
+m	yk	myk	gap	
+m	aach	maach	attested	帞𢫦袹貉
+m	ach	mach	attested	皃脉毣眽麥衇幕鄚瞐膜瞙藐
+m	aech	maech	attested	洦蛨貘𩢷
+m	och	moch	attested	萺艒
+m	oech	moech	attested	朷冒苜蓩㾇𨍎
+m	uch	much	attested	木蚞睦霂墨繆㙁𡣫𢄏𤲰𦱒
+m	uech	muech	gap	
+m	aat	maat	attested	睰齂䀣䯦
+m	aet	maet	attested	帕昩秣粖韎瀎𥽘𨣱
+m	at	mat	attested	末眜袜䀛䔾𩑷䱅𩿣
+m	eot	meot	attested	搣榓衊
+m	et	met	attested	滅瀎㩢
+m	iat	miat	attested	襪韈韤㒝𥄎
+m	iet	miet	attested	沕宓淧粖蜜蔤幭懱𥄃𧂝
+m	it	mit	attested	密覕樒蔑鴓篾謐鱴㒝𤊾𥁑𥉴
+m	oet	moet	attested	殁莈𠬛
+m	ot	mot	attested	没𤣻𩑦
+m	t	mt	gap	
+m	uet	muet	gap	
+m	ut	mut	attested	岉昒物芴𨑥
+m	waet	mwaet	gap	
+m	wat	mwat	gap	
+m	woet	mwoet	gap	
+m	wot	mwot	gap	
+m	yeot	myeot	gap	
+m	yt	myt	gap	
+m	aats	maats	attested	礣㑻𪒜
+m	aets	maets	attested	妺帓沫靺𢗿𥗥𩱷䴲
+m	ats	mats	attested	抹苜𠇱𡊉㩢𥬎𦫕䬴
+m	eots	meots	attested	滵𥸴𩱷
+m	ets	mets	attested	蠛𡶇𥉓
+m	uts	muts	attested	勿伆沕𣃦
+m	aap	maap	gap	
+m	aep	maep	gap	
+m	ap	map	gap	
+m	eop	meop	gap	
+m	ep	mep	gap	
+m	iep	miep	gap	
+m	ip	mip	gap	
+m	oep	moep	gap	
+m	op	mop	gap	
+m	p	mp	gap	
+m	yp	myp	gap	
+m	av	mav	gap	
+m	eov	meov	gap	
+m	ev	mev	gap	
+m	iv	miv	gap	
+m	ov	mov	gap	
+m	aenn	maenn	attested	悗脕萬絻慢槾樠蔓懣鏝贎𢿜
+m	ann	mann	attested	芇娩挽晚獌輓䅼饅顢鬗𢟮䊡
+m	enn	menn	attested	沔芇勔愐緬𢃮𣡠
+m	eonn	meonn	gap	
+m	onn	monn	attested	璊懣𤅣䫒
+m	aeyh	maeyh	gap	
+m	ah	mah	gap	
+m	ayh	mayh	gap	
+m	emh	memh	gap	
+m	eomh	meomh	gap	
+m	ueh	mueh	gap	
+m	uh	muh	gap	
+m	ar	mar	gap	
+m	er	mer	gap	
+m	r	mr	gap	
+m		m	gap	
+m	a	ma	attested	麻痲犘碼懡蟆𣋟㾺𩔶䭩
+m	aa	maa	attested	麼摩罵鰢𥧓𧪨䧞𩞁𪓹
+m	aae	maae	gap	
+m	ae	mae	attested	榪禡鬕魔䃺㦄𥂓𦣆䣕
+m	ao	mao	gap	
+m	au	mau	gap	
+m	e	me	attested	傌塺磨鷌䯢
+m	eo	meo	attested	馬劘𡡉𦟟
+m	eou	meou	gap	
+m	eu	meu	gap	
+m	ia	mia	attested	乜
+m	iaeu	miaeu	attested	杪玅渺篎
+m	iau	miau	attested	秒訬淼𪃦
+m	ie	mie	attested	袂
+m	ieu	mieu	attested	妙蜱篻藐䖢
+m	iou	miou	gap	
+m	iu	miu	attested	吵眇㠺𦳥
+m	o	mo	attested	无姥峔莽媽墓慔墲慕謨𢜮䥈
+m	oe	moe	attested	募嫫摸暮模膜橅𠻚㡔𥰻䉑𨡭
+m	oeu	moeu	attested	牟劺莓堥蛑雺蝥繆蟊鞪𩭾䱕
+m	ou	mou	attested	矛侔恈眸謀鍪鴾麰鷚𢦵䋷𦭷
+m	u	mu	attested	侮敄務婺無碔舞誣墲廡憮膴
+m	ua	mua	gap	
+m	uae	muae	gap	
+m	ue	mue	gap	
+m	ueo	mueo	gap	
+m	uu	muu	attested	无毋巫武娬莁嵍珷嫵潕蝥儛
+m	wa	mwa	gap	
+m	wae	mwae	gap	
+m	yeo	myeo	gap	
+m	yeou	myeou	gap	
+n	aan	naan	attested	攤𢅼𦍀
+n	aen	naen	attested	愞濡
+n	an	nan	attested	渜暖煗餪
+n	en	nen	attested	偄㬉灘𪋐
+n	eon	neon	gap	
+n	ian	nian	attested	跈㬗㲽
+n	ien	nien	attested	秊涊㜣蹨
+n	in	nin	attested	年晛撚𨛲
+n	n	nn	gap	
+n	oen	noen	attested	媆腝
+n	on	non	attested	抐嫩
+n	uaen	nuaen	gap	
+n	uan	nuan	gap	
+n	uen	nuen	gap	
+n	ueon	nueon	gap	
+n	uin	nuin	gap	
+n	un	nun	gap	
+n	uon	nuon	gap	
+n	waan	nwaan	gap	
+n	waen	nwaen	gap	
+n	wan	nwan	gap	
+n	woen	nwoen	gap	
+n	won	nwon	gap	
+n	wyn	nwyn	gap	
+n	yeon	nyeon	gap	
+n	yn	nyn	gap	
+n	aam	naam	attested	男抩揇湳腩萳䈒
+n	aem	naem	attested	姌㜤
+n	am	nam	attested	妠南柟楠𤱣𦐃䶲
+n	em	nem	attested	拈𨸱
+n	eom	neom	gap	
+n	iem	niem	attested	鮎䬯
+n	im	nim	attested	念淰𦁇
+n	m	nm	gap	
+n	oem	noem	gap	
+n	om	nom	gap	
+n	ym	nym	gap	
+n	yom	nyom	gap	
+n	aang	naang	attested	曩儾灢
+n	aeng	naeng	gap	
+n	ang	nang	attested	囊蠰㚂
+n	eng	neng	attested	寗寧嚀聹鸋䗿𧕝𩕳
+n	eong	neong	gap	
+n	iang	niang	gap	
+n	ieng	nieng	gap	
+n	ing	ning	attested	佞寍濘𣍆䆨䔭𨛲
+n	iong	niong	gap	
+n	iung	niung	gap	
+n	oeng	noeng	attested	農噥憹㺜𧗕𨑋
+n	ong	nong	attested	儂辳膿䢉𩅽𩟊
+n	uaang	nuaang	gap	
+n	ueng	nueng	gap	
+n	ung	nung	attested	能癑齈𨑊
+n	waang	nwaang	gap	
+n	waeng	nwaeng	gap	
+n	wang	nwang	gap	
+n	wueng	nwueng	gap	
+n	wung	nwung	gap	
+n	yang	nyang	gap	
+n	yeng	nyeng	gap	
+n	yeong	nyeong	gap	
+n	yng	nyng	gap	
+n	aay	naay	attested	奈柰渿㲡𩹟
+n	aey	naey	attested	乃娞浽脮餒
+n	ay	nay	attested	耏能鼐螚𣉘𩗔
+n	eoy	neoy	attested	耐迺捼餧𨡌
+n	ey	ney	attested	内佴鮾𢅼㼏㾍
+n	uy	nuy	gap	
+n	waay	nwaay	gap	
+n	waey	nwaey	gap	
+n	way	nway	gap	
+n	wey	nwey	gap	
+n	wy	nwy	gap	
+n	y	ny	attested	坭屔埿檷禰瀰臡𢤇𦰫𩯨
+n	yay	nyay	gap	
+n	aaw	naaw	attested	碯𠜶
+n	aew	naew	attested	峱堖
+n	aw	naw	attested	惱㺁𤣜𧳦𨱵
+n	eow	neow	attested	猱腝巎㺜
+n	ew	new	attested	腦嶩獿㛴𤫕
+n	iaew	niaew	gap	
+n	iaw	niaw	gap	
+n	iew	niew	attested	陾搙鎒䨲
+n	iw	niw	attested	擩獳羺㝅
+n	oew	noew	attested	譳𡝦㳶䰰
+n	ow	now	attested	啂耨𡭾𣫌
+n	yeow	nyeow	gap	
+n	aei	naei	gap	
+n	ai	nai	gap	
+n	i	ni	attested	泥苨迡嬭濘薾鑈䦵𩋪𩍦
+n	uei	nuei	gap	
+n	waei	nwaei	gap	
+n	wai	nwai	gap	
+n	wi	nwi	gap	
+n	aak	naak	gap	
+n	aek	naek	gap	
+n	ak	nak	attested	諾
+n	ek	nek	attested	溺𧗂
+n	eok	neok	gap	
+n	iaak	niaak	gap	
+n	iak	niak	gap	
+n	iek	niek	gap	
+n	ik	nik	attested	惄愵
+n	iok	niok	gap	
+n	iuk	niuk	gap	
+n	oek	noek	attested	耨
+n	ok	nok	attested	褥
+n	uaak	nuaak	gap	
+n	uek	nuek	gap	
+n	uk	nuk	attested	𣉘䎪
+n	waak	nwaak	gap	
+n	waek	nwaek	gap	
+n	yeok	nyeok	gap	
+n	yk	nyk	gap	
+n	aach	naach	gap	
+n	ach	nach	gap	
+n	aech	naech	gap	
+n	och	noch	attested	搙
+n	oech	noech	attested	傉
+n	uch	nuch	attested	䘅
+n	uech	nuech	gap	
+n	aat	naat	gap	
+n	aet	naet	gap	
+n	at	nat	attested	捺䖧
+n	eot	neot	gap	
+n	et	net	attested	菍𥔄
+n	iat	niat	gap	
+n	iet	niet	attested	圼捏㖏𦛠
+n	it	nit	attested	苶涅篞𡍤
+n	oet	noet	attested	抐肭
+n	ot	not	attested	訥㕯𣧍
+n	t	nt	gap	
+n	uet	nuet	gap	
+n	ut	nut	gap	
+n	waet	nwaet	gap	
+n	wat	nwat	gap	
+n	woet	nwoet	gap	
+n	wot	nwot	gap	
+n	yeot	nyeot	gap	
+n	yt	nyt	gap	
+n	aats	naats	gap	
+n	aets	naets	gap	
+n	ats	nats	attested	𤷈
+n	eots	neots	gap	
+n	ets	nets	attested	𤶚𦵐
+n	uts	nuts	gap	
+n	aap	naap	attested	㨥
+n	aep	naep	attested	䪏
+n	ap	nap	attested	衲魶
+n	eop	neop	attested	笝
+n	ep	nep	attested	納軜
+n	iep	niep	attested	苶惗捻鑈𩐭
+n	ip	nip	attested	敜暬攝
+n	oep	noep	gap	
+n	op	nop	gap	
+n	p	np	gap	
+n	yp	nyp	attested	埝慹籋㘨𩋏
+n	av	nav	attested	妠
+n	eov	neov	attested	蒳
+n	ev	nev	attested	𩚛
+n	iv	niv	attested	菍錜
+n	ov	nov	gap	
+n	aenn	naenn	attested	煖
+n	ann	nann	attested	難𩁘𪇠
+n	enn	nenn	attested	稬㬮𩁣
+n	eonn	neonn	gap	
+n	onn	nonn	attested	黁㶧
+n	aeyh	naeyh	gap	
+n	ah	nah	attested	堧稬㛂𢫷䎠
+n	ayh	nayh	gap	
+n	emh	nemh	gap	
+n	eomh	neomh	gap	
+n	ueh	nueh	gap	
+n	uh	nuh	gap	
+n	ar	nar	gap	
+n	er	ner	gap	
+n	r	nr	gap	
+n		n	gap	
+n	a	na	attested	捼愞絮𤲬䏧
+n	aa	naa	attested	娜挪臡𡖔㡅𤘟㔮
+n	aae	naae	gap	
+n	ae	nae	attested	那奈袲橠儺𠹈𢄴𩴓
+n	ao	nao	gap	
+n	au	nau	gap	
+n	e	ne	gap	
+n	eo	neo	gap	
+n	eou	neou	gap	
+n	eu	neu	gap	
+n	ia	nia	gap	
+n	iaeu	niaeu	gap	
+n	iau	niau	attested	尿嫋嬈褭嬲㜵㒟㞙𢴶䃵𨲂
+n	ie	nie	gap	
+n	ieu	nieu	gap	
+n	iou	niou	gap	
+n	iu	niu	gap	
+n	o	no	attested	努帑㚢
+n	oe	noe	attested	怒駑𧉭
+n	oeu	noeu	gap	
+n	ou	nou	gap	
+n	u	nu	attested	奴笯
+n	ua	nua	gap	
+n	uae	nuae	gap	
+n	ue	nue	attested	孥
+n	ueo	nueo	gap	
+n	uu	nuu	attested	弩砮
+n	wa	nwa	gap	
+n	wae	nwae	gap	
+n	yeo	nyeo	gap	
+n	yeou	nyeou	gap	
+p	aan	paan	attested	盻𥌊
+p	aen	paen	attested	扳
+p	an	pan	attested	攀
+p	en	pen	attested	篇騗㾫
+p	eon	peon	gap	
+p	ian	pian	attested	偏媥翩鴘
+p	ien	pien	attested	虨繽𢣐䎙𨷚𩴱
+p	in	pin	attested	片砏𣎵㸤䏒䚔𩰝
+p	n	pn	gap	
+p	oen	poen	gap	
+p	on	pon	gap	
+p	uaen	puaen	gap	
+p	uan	puan	gap	
+p	uen	puen	gap	
+p	ueon	pueon	gap	
+p	uin	puin	gap	
+p	un	pun	gap	
+p	uon	puon	gap	
+p	waan	pwaan	gap	
+p	waen	pwaen	gap	
+p	wan	pwan	gap	
+p	woen	pwoen	gap	
+p	won	pwon	gap	
+p	wyn	pwyn	gap	
+p	yeon	pyeon	gap	
+p	yn	pyn	gap	
+p	aam	paam	gap	
+p	aem	paem	gap	
+p	am	pam	gap	
+p	em	pem	gap	
+p	eom	peom	gap	
+p	iem	piem	gap	
+p	im	pim	attested	品
+p	m	pm	gap	
+p	oem	poem	gap	
+p	om	pom	gap	
+p	ym	pym	gap	
+p	yom	pyom	gap	
+p	aang	paang	attested	亨恲澎磅
+p	aeng	paeng	attested	伻匉㛁抨肨砰雱滂䨦霶𤘾𤵸
+p	ang	pang	attested	怦姘胮弸皏閛磅鎊髈𣂆䍬𩐨
+p	eng	peng	attested	甹俜姘艵竮頩覮𢖊
+p	eong	peong	attested	剻漰豐㒥㠦酆
+p	iang	piang	gap	
+p	ieng	pieng	gap	
+p	ing	ping	attested	平坪泙俜庰枰胓苹娉病砯偋
+p	iong	piong	gap	
+p	iung	piung	gap	
+p	oeng	poeng	attested	桻烽㸼莑蜂鋒𢓱㷭
+p	ong	pong	attested	丰仹妦峯捧蘴蠭𡴀𧒒
+p	uaang	puaang	gap	
+p	ueng	pueng	gap	
+p	ung	pung	attested	倗堋賵寷灃蘴麷
+p	waang	pwaang	gap	
+p	waeng	pwaeng	gap	
+p	wang	pwang	gap	
+p	wueng	pwueng	gap	
+p	wung	pwung	gap	
+p	yang	pyang	gap	
+p	yeng	pyeng	gap	
+p	yeong	pyeong	gap	
+p	yng	pyng	gap	
+p	aay	paay	attested	派𣎵㵺𥿯
+p	aey	paey	attested	俖㭛湃𠂢𡜊𣏕
+p	ay	pay	attested	朏浿啡
+p	eoy	peoy	gap	
+p	ey	pey	gap	
+p	uy	puy	gap	
+p	waay	pwaay	gap	
+p	waey	pwaey	gap	
+p	way	pway	gap	
+p	wey	pwey	gap	
+p	wy	pwy	gap	
+p	y	py	attested	伾帔怌披狓𠜱悂紕旇淠耚豾
+p	yay	pyay	gap	
+p	aaw	paaw	attested	泡胞窌㲏䍖𦫶
+p	aew	paew	attested	拋皰礮𠐋㯱𨚔
+p	aw	paw	attested	抛奅炮脬藨𢿏䫽
+p	eow	peow	gap	
+p	ew	pew	attested	麃
+p	iaew	piaew	gap	
+p	iaw	piaw	attested	膘縹翲犥𩙒
+p	iew	piew	attested	僄瞟爂鏢顠
+p	iw	piw	attested	杓勡彯漂𦠎
+p	oew	poew	attested	剖婄踣㰴䯽
+p	ow	pow	attested	仆豧蔀䞳䳝
+p	yeow	pyeow	gap	
+p	aei	paei	attested	霈𥄔
+p	ai	pai	attested	沛浿㤄
+p	i	pi	attested	丕庀仳㔻吡屁批疕秛秠渒紴
+p	uei	puei	gap	
+p	waei	pwaei	gap	
+p	wai	pwai	gap	
+p	wi	pwi	gap	
+p	aak	paak	attested	怕敀𠓗
+p	aek	paek	attested	拍𤖼𧻙
+p	ak	pak	attested	颮墣樸璞謈糪𤆝㹒𧴤
+p	ek	pek	attested	劈憵癖
+p	eok	peok	gap	
+p	iaak	piaak	attested	澼霹
+p	iak	piak	attested	僻䤨
+p	iek	piek	attested	堛揊辟廦踾癖𢾇㽬
+p	ik	pik	attested	畐副愊稫僻疈𤗚䦼𩜰
+p	iok	piok	gap	
+p	iuk	piuk	gap	
+p	oek	poek	attested	撲蕧䔰𧕡
+p	ok	pok	attested	扑濼𥣜𪔿
+p	uaak	puaak	gap	
+p	uek	puek	gap	
+p	uk	puk	attested	攴副𠣾㙏
+p	waak	pwaak	gap	
+p	waek	pwaek	gap	
+p	yeok	pyeok	gap	
+p	yk	pyk	gap	
+p	aach	paach	attested	皛魄
+p	ach	pach	attested	攴圤朴㺪鞄㩧𢶉𥛟
+p	aech	paech	attested	洦珀
+p	och	poch	attested	墣蝮𥨍
+p	oech	poech	attested	醭𩯅䴆
+p	uch	puch	attested	骲覆𪐙
+p	uech	puech	gap	
+p	aat	paat	attested	汃
+p	aet	paet	attested	𪗔
+p	at	pat	attested	𥐙
+p	eot	peot	gap	
+p	et	pet	attested	瞥
+p	iat	piat	attested	潎憋
+p	iet	piet	attested	丿嫳撆瞥𠯔䏘䭱
+p	it	pit	attested	匹暼鐅鷝𢠳䋢䫾
+p	oet	poet	gap	
+p	ot	pot	gap	
+p	t	pt	gap	
+p	uet	puet	gap	
+p	ut	put	gap	
+p	waet	pwaet	gap	
+p	wat	pwat	gap	
+p	woet	pwoet	gap	
+p	wot	pwot	gap	
+p	yeot	pyeot	gap	
+p	yt	pyt	gap	
+p	aats	paats	attested	𨋐
+p	aets	paets	gap	
+p	ats	pats	gap	
+p	eots	peots	gap	
+p	ets	pets	attested	癟
+p	uts	puts	gap	
+p	aap	paap	gap	
+p	aep	paep	gap	
+p	ap	pap	gap	
+p	eop	peop	gap	
+p	ep	pep	gap	
+p	iep	piep	gap	
+p	ip	pip	gap	
+p	oep	poep	gap	
+p	op	pop	gap	
+p	p	pp	gap	
+p	yp	pyp	gap	
+p	av	pav	gap	
+p	eov	peov	gap	
+p	ev	pev	gap	
+p	iv	piv	gap	
+p	ov	pov	gap	
+p	aenn	paenn	attested	眅
+p	ann	pann	attested	襻
+p	enn	penn	attested	扁萹
+p	eonn	peonn	gap	
+p	onn	ponn	gap	
+p	aeyh	paeyh	gap	
+p	ah	pah	gap	
+p	ayh	payh	gap	
+p	emh	pemh	gap	
+p	eomh	peomh	gap	
+p	ueh	pueh	gap	
+p	uh	puh	gap	
+p	ar	par	gap	
+p	er	per	gap	
+p	r	pr	gap	
+p		p	gap	
+p	a	pa	attested	吧妑鈀
+p	aa	paa	attested	帊怕蚆
+p	aae	paae	gap	
+p	ae	pae	attested	舥葩𧣃
+p	ao	pao	gap	
+p	au	pau	gap	
+p	e	pe	attested	潎
+p	eo	peo	gap	
+p	eou	peou	gap	
+p	eu	peu	attested	摽螵皫飄
+p	ia	pia	gap	
+p	iaeu	piaeu	gap	
+p	iau	piau	attested	嫖篻醥𧽤
+p	ie	pie	gap	
+p	ieu	pieu	attested	剽慓㬓旚
+p	iou	piou	gap	
+p	iu	piu	attested	嘌䏇𨄏𪅃
+p	o	po	attested	陠普痡誧𢼹
+p	oe	poe	attested	浦豧𥠵𨁏䮒
+p	oeu	poeu	attested	秠衃副覆𤸑䬌𩯅
+p	ou	pou	attested	仆肧㤱紑福醅𡫺𩂆
+p	u	pu	attested	怖悑烳鯆𩹲
+p	ua	pua	gap	
+p	uae	puae	gap	
+p	ue	pue	gap	
+p	ueo	pueo	gap	
+p	uu	puu	attested	溥墲鋪𤸵
+p	wa	pwa	gap	
+p	wae	pwae	gap	
+p	yeo	pyeo	gap	
+p	yeou	pyeou	gap	
+r	aan	raan	attested	肰戁㒄
+r	aen	raen	attested	蹨𤓉
+r	an	ran	attested	燃𥳚
+r	en	ren	attested	然熯
+r	eon	reon	attested	仁杒軔
+r	ian	rian	gap	
+r	ien	rien	gap	
+r	in	rin	attested	人刃訒荵𢂻䀼
+r	n	rn	gap	
+r	oen	roen	attested	犉瞤𣯍𩀋
+r	on	ron	gap	
+r	uaen	ruaen	gap	
+r	uan	ruan	gap	
+r	uen	ruen	attested	耎偄軟堧愞㮕瑌腝䓴碝撋緛
+r	ueon	rueon	gap	
+r	uin	ruin	gap	
+r	un	run	attested	眴䏰閠潤蝡
+r	uon	ruon	gap	
+r	waan	rwaan	gap	
+r	waen	rwaen	gap	
+r	wan	rwan	gap	
+r	woen	rwoen	gap	
+r	won	rwon	gap	
+r	wyn	rwyn	gap	
+r	yeon	ryeon	gap	
+r	yn	ryn	attested	仞朲忍牣肕韌
+r	aam	raam	gap	
+r	aem	raem	gap	
+r	am	ram	gap	
+r	em	rem	attested	染紝衽蛅𢆉𩃵
+r	eom	reom	attested	壬栠䇮鵀𧦦
+r	iem	riem	attested	冉呥姌苒䎃舑稔餁䏕䣸
+r	im	rim	attested	任柟荏袡棯腍袵飪銋髯𡜉
+r	m	rm	gap	
+r	oem	roem	gap	
+r	om	rom	gap	
+r	ym	rym	attested	妊恁蚺絍㾆𥬕䛘𩓾䭃䶲
+r	yom	ryom	gap	
+r	aang	raang	attested	儴勷孃攘瀼穰䉴讓鑲鬤𥗝䖆
+r	aeng	raeng	attested	壤懹欀禳𣀮䑋𩆶
+r	ang	rang	attested	獽蘘瓤蠰躟𨟚
+r	eng	reng	attested	扔㭁辸認
+r	eong	reong	gap	
+r	iang	riang	gap	
+r	ieng	rieng	gap	
+r	ing	ring	attested	仍艿礽芿䚮
+r	iong	riong	gap	
+r	iung	riung	gap	
+r	oeng	roeng	attested	𢫨茸軵搑榵穁襛𣭲䢇䩸𩼅
+r	ong	rong	attested	宂䇯氄髶穠𡦼𤘺𥎂𨍷𩉪𪕎
+r	uaang	ruaang	gap	
+r	ueng	rueng	attested	戎㭜駥𠈋𥬪
+r	ung	rung	attested	狨茙絨𢦦
+r	waang	rwaang	gap	
+r	waeng	rwaeng	gap	
+r	wang	rwang	gap	
+r	wueng	rwueng	gap	
+r	wung	rwung	gap	
+r	yang	ryang	gap	
+r	yeng	ryeng	gap	
+r	yeong	ryeong	gap	
+r	yng	ryng	gap	
+r	aay	raay	gap	
+r	aey	raey	gap	
+r	ay	ray	attested	疓
+r	eoy	reoy	gap	
+r	ey	rey	gap	
+r	uy	ruy	gap	
+r	waay	rwaay	gap	
+r	waey	rwaey	gap	
+r	way	rway	gap	
+r	wey	rwey	gap	
+r	wy	rwy	gap	
+r	y	ry	gap	
+r	yay	ryay	gap	
+r	aaw	raaw	gap	
+r	aew	raew	gap	
+r	aw	raw	gap	
+r	eow	reow	gap	
+r	ew	rew	gap	
+r	iaew	riaew	gap	
+r	iaw	riaw	gap	
+r	iew	riew	gap	
+r	iw	riw	gap	
+r	oew	roew	gap	
+r	ow	row	gap	
+r	yeow	ryeow	gap	
+r	aei	raei	gap	
+r	ai	rai	gap	
+r	i	ri	gap	
+r	uei	ruei	attested	捼甤痿緌擩繠
+r	waei	rwaei	gap	
+r	wai	rwai	gap	
+r	wi	rwi	attested	䄲桵蕊蕤䬐蘂䅑
+r	aak	raak	attested	叒弱蒻
+r	aek	raek	attested	若
+r	ak	rak	attested	惹
+r	ek	rek	attested	箬䐞
+r	eok	reok	gap	
+r	iaak	riaak	gap	
+r	iak	riak	gap	
+r	iek	riek	gap	
+r	ik	rik	gap	
+r	iok	riok	gap	
+r	iuk	riuk	gap	
+r	oek	roek	attested	辱蓐𩱜
+r	ok	rok	attested	褥㦺𪑾
+r	uaak	ruaak	gap	
+r	uek	ruek	attested	肉
+r	uk	ruk	attested	衄
+r	waak	rwaak	gap	
+r	waek	rwaek	gap	
+r	yeok	ryeok	gap	
+r	yk	ryk	gap	
+r	aach	raach	attested	鄀溺
+r	ach	rach	attested	楉
+r	aech	raech	attested	𨀝
+r	och	roch	attested	嗕溽
+r	oech	roech	attested	媷鄏縟
+r	uch	ruch	gap	
+r	uech	ruech	attested	鮞
+r	aat	raat	gap	
+r	aet	raet	gap	
+r	at	rat	attested	𩭿
+r	eot	reot	gap	
+r	et	ret	attested	焫熱爇㕯
+r	iat	riat	gap	
+r	iet	riet	gap	
+r	it	rit	attested	日衵臸
+r	oet	roet	gap	
+r	ot	rot	gap	
+r	t	rt	gap	
+r	uet	ruet	gap	
+r	ut	rut	gap	
+r	waet	rwaet	gap	
+r	wat	rwat	gap	
+r	woet	rwoet	gap	
+r	wot	rwot	gap	
+r	yeot	ryeot	gap	
+r	yt	ryt	attested	㠴馹
+r	aats	raats	gap	
+r	aets	raets	gap	
+r	ats	rats	gap	
+r	eots	reots	gap	
+r	ets	rets	attested	苶蜹㨎
+r	uts	ruts	gap	
+r	aap	raap	gap	
+r	aep	raep	gap	
+r	ap	rap	gap	
+r	eop	reop	gap	
+r	ep	rep	gap	
+r	iep	riep	gap	
+r	ip	rip	attested	入囁讘𦣀
+r	oep	roep	gap	
+r	op	rop	gap	
+r	p	rp	gap	
+r	yp	ryp	gap	
+r	av	rav	gap	
+r	eov	reov	gap	
+r	ev	rev	gap	
+r	iv	riv	attested	廿喦顳
+r	ov	rov	gap	
+r	aenn	raenn	attested	橪
+r	ann	rann	attested	繎𤡮
+r	enn	renn	attested	㜣䕼
+r	eonn	reonn	attested	涊認
+r	onn	ronn	gap	
+r	aeyh	raeyh	gap	
+r	ah	rah	gap	
+r	ayh	rayh	gap	
+r	emh	remh	gap	
+r	eomh	reomh	gap	
+r	ueh	rueh	attested	汝汭枘芮蒘蜹鴽𡫽𨚴
+r	uh	ruh	gap	
+r	ar	rar	gap	
+r	er	rer	gap	
+r	r	rr	gap	
+r		r	gap	
+r	a	ra	attested	惹𠰒
+r	aa	raa	attested	偌渃
+r	aae	raae	gap	
+r	ae	rae	attested	若婼𧧏
+r	ao	rao	attested	嬈蟯襓𤛾
+r	au	rau	attested	橈蕘遶𢹎
+r	e	re	gap	
+r	eo	reo	gap	
+r	eou	reou	attested	擾繞饒㹛𧳨
+r	eu	reu	attested	鞣𠘯㽥䰆
+r	ia	ria	gap	
+r	iaeu	riaeu	gap	
+r	iau	riau	gap	
+r	ie	rie	gap	
+r	ieu	rieu	attested	沑揉蝚𥠊
+r	iou	riou	gap	
+r	iu	riu	attested	瑈葇騥𨛶
+r	o	ro	gap	
+r	oe	roe	gap	
+r	oeu	roeu	attested	柔楺腬䐓韖鶔
+r	ou	rou	attested	粈煣蹂輮鍒鰇
+r	u	ru	attested	乳嚅嬬懦擩獳臑繻𡦗㼱䞕
+r	ua	rua	gap	
+r	uae	ruae	gap	
+r	ue	rue	attested	如肗洳笍茹鈉㼋𨾵𪏮
+r	ueo	rueo	gap	
+r	uu	ruu	attested	儒孺濡襦醹顬鱬㹘䰰𪋯
+r	wa	rwa	gap	
+r	wae	rwae	gap	
+r	yeo	ryeo	gap	
+r	yeou	ryeou	gap	
+s	aan	saan	attested	孱棧僝嶘潺輚虥轏𠊩𡎻㟞䡲
+s	aen	saen	attested	傘棧跚䈀糤繖𢄻𢽳𢿱𣀧䉈𧮺
+s	an	san	attested	姍珊帴散輚虥鏾饊𢿨𦙽䗃𪘪
+s	en	sen	attested	秈苮惗善單僊尟僤墠嬋線嬗
+s	eon	seon	attested	仙硟尠僐綫儃墡撣鄯澶膳鋋
+s	ian	sian	attested	篅諯踹譔饌籑𤂳𤩄䠣𩔊𩕖
+s	ien	sien	attested	椯歂腨僝撰膞選㩊𤂿𦌔𦌻𦠆
+s	in	sin	attested	卂先囟汛臣阠辛辰迅信姺昚
+s	n	sn	gap	
+s	oen	soen	attested	姰恂畇郇埈峻珣荀陙隼晙淳
+s	on	son	attested	巽損搎蓀遜𠹀䐣𩕧
+s	uaen	suaen	gap	
+s	uan	suan	attested	叀圌揎渲鄟輲襈𡭐𥶷䍻𩻝䳦
+s	uen	suen	attested	宣愃瑄輇遄僎𩓧繏𠨎𡈣𢮛𦺲
+s	ueon	sueon	gap	
+s	uin	suin	gap	
+s	un	sun	attested	迅峋洵浚笋純迿陖奞焞筍槆
+s	uon	suon	gap	
+s	waan	swaan	attested	祘笇蒜酸篹䝜𩆑
+s	waen	swaen	gap	
+s	wan	swan	attested	狻痠筭算撰匴饌
+s	woen	swoen	gap	
+s	won	swon	gap	
+s	wyn	swyn	gap	
+s	yeon	syeon	gap	
+s	yn	syn	gap	
+s	aam	saam	attested	嶃毚嚵艬讒鑱
+s	aem	saem	attested	獑巉酁欃䪌䳻
+s	am	sam	attested	三弎俕參閐槮毿犙糂蔘糝糣
+s	em	sem	attested	獑儳攙酁欃讒㺥䪌𪗂
+s	eom	seom	gap	
+s	iem	siem	attested	嵁嶃毚鏨瀺饞𢽝𨼮𪖎
+s	im	sim	attested	彡心忱侺枮涔梣訦愖棎煁綅
+s	m	sm	gap	
+s	oem	soem	gap	
+s	om	som	gap	
+s	ym	sym	attested	伈岑杺甚剡笒憸暹韱蟾孅䃸
+s	yom	syom	gap	
+s	aang	saang	attested	崢傖鬇䚘𩫿
+s	aeng	saeng	attested	丄尚牀桒埩崢常廂想甞葙嘗
+s	ang	sang	attested	上疒床狀相桑崝徜淙喪湘裳
+s	eng	seng	attested	星腥鉎箵篂醒鯹
+s	eong	seong	attested	胜惺猩睲鮏曐𥠀
+s	iang	siang	gap	
+s	ieng	sieng	attested	性垶晟珹盛筬磳
+s	ing	sing	attested	成姓城省郕宬惺渻觪騂𢦩㮐
+s	iong	siong	gap	
+s	iung	siung	gap	
+s	oeng	soeng	attested	倯凇傱慵蜙慫聳鬆𢔋㩳𦄼䙕
+s	ong	song	attested	宋悚淞尰竦愯瘇駷鱅𢡹𩌨䯳
+s	uaang	suaang	gap	
+s	ueng	sueng	attested	娀崇崧嵩硹憽鬆㓽𡬙𧊕𩞉𪀚
+s	ung	sung	attested	凇送崈㪌菘僧㬝檧䒏鬙㣝𥳺
+s	waang	swaang	gap	
+s	waeng	swaeng	gap	
+s	wang	swang	gap	
+s	wueng	swueng	gap	
+s	wung	swung	gap	
+s	yang	syang	gap	
+s	yeng	syeng	gap	
+s	yeong	syeong	gap	
+s	yng	syng	attested	丞承誠墭睲𢜫𨋬
+s	aay	saay	attested	㧘査柴茈祡
+s	aey	saey	attested	眦㾹𨌅𪗶
+s	ay	say	attested	毢儕賽顋鰓麡𡺵𪃄
+s	eoy	seoy	gap	
+s	ey	sey	attested	豺愢揌粞塞䚡簺𢞝
+s	uy	suy	attested	垂倕祟眭荽荾陲菙篅靃𡍮𢢝
+s	waay	swaay	attested	啐毸繀䪎
+s	waey	swaey	gap	
+s	way	sway	attested	蓑膗𤗯𤭢
+s	wey	swey	gap	
+s	wy	swy	attested	挼碎嗺誶𢶀
+s	y	sy	attested	西卤些𠧧洒洗屖栖細壻棲犀
+s	yay	syay	gap	
+s	aaw	saaw	gap	
+s	aew	saew	gap	
+s	aw	saw	attested	埽巢掃勦樔噪𦺋臊轈颾譟騷
+s	eow	seow	attested	喿缫燥繰髞鱢㛮𢤁㿋
+s	ew	sew	attested	嫂慅搔溞鄛瘙𡏮䑹䰫
+s	iaew	siaew	gap	
+s	iaw	siaw	gap	
+s	iew	siew	gap	
+s	iw	siw	gap	
+s	oew	soew	attested	叟涑廀嗽摗瘶謏駷藪𠻛𥈃𦖪
+s	ow	sow	attested	叜欶棷嗾漱操擻鏉鯫籔𠊯𠘂
+s	yeow	syeow	gap	
+s	aei	saei	attested	砦
+s	ai	sai	attested	寨
+s	i	si	attested	厶士亖氏市㺨事旹思是牭栘
+s	uei	suei	attested	圌脽瑞睟睢葰誰誶賥嶲䭉瀡
+s	waei	swaei	gap	
+s	wai	swai	attested	𣩡𥊴𥕸
+s	wi	swi	attested	夊浽奞睡綏粹濉邃雖譢𠂹𠭥
+s	aak	saak	attested	咋岝泎齚齰
+s	aek	saek	attested	葃嘖鋜簎鷟㣱䞰
+s	ak	sak	attested	汋索𢱢溹篧澩耫賾灂齺𢋱㮦
+s	ek	sek	attested	析㭊淅惁㱤菥皙緆蜥裼錫𧋐
+s	eok	seok	attested	息惜棤舄遈蕮㮩㴧䄷𩍆𪄛
+s	iaak	siaak	gap	
+s	iak	siak	attested	昔埴崱植湜鄎碩蒠𥰝䯜𩾼
+s	iek	siek	attested	寔殖鉐熄潟瘜鬄𡸦𢨀𦞜䲽
+s	ik	sik	attested	石祏㨁焟腊溭萴磶鼫𦠡䭒
+s	iok	siok	gap	
+s	iuk	siuk	gap	
+s	oek	soek	attested	涑梀塞藗㥶𢥛𣫎𧫣
+s	ok	sok	attested	洬裻
+s	uaak	suaak	gap	
+s	uek	suek	attested	殐棴寨樕蔌𩱖𪋝
+s	uk	suk	attested	速嗽遬餗㑛𡖯𡫼𨄞
+s	waak	swaak	gap	
+s	waek	swaek	gap	
+s	yeok	syeok	gap	
+s	yk	syk	gap	
+s	aach	saach	attested	勺汋杓
+s	ach	sach	attested	仢妁芍削
+s	aech	saech	attested	丵捔浞矠鰿𦵫
+s	och	soch	attested	玊涑蜀㻿襡屬鐲欘㒔𥻆
+s	oech	soech	attested	属粟㔄憟襩韣蠾𣯼䙱
+s	uch	such	attested	夙婌淑塾㩋潚熟璹蟰驌鱐𠈇
+s	uech	suech	attested	玊孰宿肅蓿橚璛鷫㑉𤥔䃤䑿
+s	aat	saat	gap	
+s	aet	saet	attested	折辥齛㡜
+s	at	sat	attested	攃薩躠
+s	eot	seot	attested	媟緤薛𣽒
+s	et	set	attested	泄疶紲雪絬㨹䊝䥍
+s	iat	siat	attested	屑偰窸糏㨝䊝
+s	iet	siet	attested	楔膝𦞚𦵱𦸝𧀬𨇨
+s	it	sit	attested	悉揳僁厀榍㴽蟋
+s	oet	soet	gap	
+s	ot	sot	gap	
+s	t	st	gap	
+s	uet	suet	attested	戌卹欰珬訹賉㖅
+s	ut	sut	attested	恤𥚋𨜿䳳
+s	waet	swaet	gap	
+s	wat	swat	gap	
+s	woet	swoet	gap	
+s	wot	swot	attested	窣㞕㲞𪅄𪌯𪍛𪖶
+s	yeot	syeot	gap	
+s	yt	syt	gap	
+s	aats	saats	gap	
+s	aets	saets	attested	褻𣊓𥝁䨮
+s	ats	sats	attested	䉈𥻦𦼧
+s	eots	seots	attested	渫禼㔎
+s	ets	sets	attested	𨵊𪗨
+s	uts	suts	attested	銊𣸃𧊥𧪞
+s	aap	saap	attested	趿馺霅𢶍𠿓𢕬㪪𣬬𨆂
+s	aep	saep	attested	煠𧼰䮢
+s	ap	sap	attested	鈒颯𠦃㚫𩎕
+s	eop	seop	gap	
+s	ep	sep	attested	渫牐𥯦
+s	iep	siep	attested	什徢屧燮㗩𦩌𧿅䤮
+s	ip	sip	attested	十屟韘躞𦔼䢡
+s	oep	soep	gap	
+s	op	sop	gap	
+s	p	sp	gap	
+s	yp	syp	attested	涉霫𤫉𣻣䕈
+s	av	sav	attested	靸遪𠎷𠦄
+s	eov	seov	gap	
+s	ev	sev	attested	拾𤗈蜨鞢霵𡞘𤏻𧕊
+s	iv	siv	attested	卌褶欇𩎕䯂
+s	ov	sov	gap	
+s	aenn	saenn	attested	孱𦿒
+s	ann	sann	attested	棧㲀
+s	enn	senn	attested	帘䡲𨬖
+s	eonn	seonn	attested	潺𡎻
+s	onn	sonn	attested	孫飧猻愻潠蕵㾕𦠆
+s	aeyh	saeyh	gap	
+s	ah	sah	attested	些卸鉈寫闍𣞐𥁹䉣
+s	ayh	sayh	gap	
+s	emh	semh	gap	
+s	eomh	seomh	gap	
+s	ueh	sueh	attested	胥野湑耡蜍墅稰鋤諝醑麆薯
+s	uh	suh	attested	助揟絮豠楈署鉏糈蝑曙藇藷
+s	ar	sar	gap	
+s	er	ser	gap	
+s	r	sr	gap	
+s		s	gap	
+s	a	sa	attested	乍厏査苴楂槎蜡齰㢒䄍𧧻䶥
+s	aa	saa	attested	些娑挱挲桫傞縒褨獻𠈱𥆝䓾
+s	aae	saae	attested	摋耫𨰉𠱡㳐𨐖
+s	ae	sae	attested	仕司四死伺余忯戺私侍杫泗
+s	ao	sao	attested	踃彇箾橚歗篠蕭㲖𦐺
+s	au	sau	attested	筱翛撨艘簫䃤䐹𩙚𩵌
+s	e	se	attested	忕時榯蒔誓噬澨遾鼭𣂯𧻸
+s	eo	seo	attested	逝筮觢銴簭𦚨
+s	eou	seou	attested	卲柖消逍揱綃鞘鮹㲈䬰
+s	eu	seu	attested	小邵玿紹㗛韶銷𥬇𦐺䒕
+s	ia	sia	gap	
+s	iaeu	siaeu	gap	
+s	iau	siau	attested	召捎奞莦硝蛸嘯㩋潚瞍熽謏
+s	ie	sie	gap	
+s	ieu	sieu	attested	劭肖軺綤霄韒𠣫㸛𩵖
+s	iou	siou	gap	
+s	iu	siu	attested	佋哨宵焇袑痟魈𤞚𦯐
+s	o	so	attested	所傃酥塑愬遡蘇㨞䛾𧪜
+s	oe	soe	attested	泝素訴嗉塐膆穌㢝𤢘𤤐
+s	oeu	soeu	attested	修售脩愁詶酬壽滫綬僽樇鮋
+s	ou	sou	attested	秀受宿授琇羞㑳蜏糔雔醙繡
+s	u	su	attested	几杸洙陎娶隃須尠裋緰樹雛
+s	ua	sua	gap	
+s	uae	suae	gap	
+s	ue	sue	attested	啜歲繐櫘𦄑
+s	ueo	sueo	gap	
+s	uu	suu	attested	殳殊茱尌媰竪銖需嬃澍豎蕦
+s	wa	swa	attested	莎惢瑣蓑趖魦髿𢘿䐝𧴪䣔𩹳
+s	wae	swae	attested	唆梭莏溑葰鎖㛗𢱡𣜤𥔭䈗𧨀
+s	yeo	syeo	gap	
+s	yeou	syeou	gap	
+t	aan	taan	attested	炭湠嘆㨏𣁗𦧴
+t	aen	taen	attested	嘽灘䦔
+t	an	tan	attested	坦擹譠
+t	en	ten	attested	蚕痶睼
+t	eon	teon	gap	
+t	ian	tian	attested	滇詽賟顚𠀘𨆁
+t	ien	tien	attested	圢吞腆瑱𦧝䒶
+t	in	tin	attested	天町淟晪琠𤲖䠄
+t	n	tn	gap	
+t	oen	toen	attested	吞畽噋𤊯𪏆
+t	on	ton	attested	吨燉𧑒
+t	uaen	tuaen	gap	
+t	uan	tuan	gap	
+t	uen	tuen	gap	
+t	ueon	tueon	gap	
+t	uin	tuin	gap	
+t	un	tun	gap	
+t	uon	tuon	gap	
+t	waan	twaan	attested	湍煓褖貒
+t	waen	twaen	attested	湪疃𤲫䠪
+t	wan	twan	attested	彖偳瘓䵎𪏆
+t	woen	twoen	gap	
+t	won	twon	gap	
+t	wyn	twyn	gap	
+t	yeon	tyeon	gap	
+t	yn	tyn	gap	
+t	aam	taam	attested	㘱聃舑傝睒嗿緂㶒𤎥𥁺𦃖䔜
+t	aem	taem	attested	毯裧誩憛賧襑黮㴂䆱𦵹𦸁𨈭
+t	am	tam	attested	㐁䏙探貪菼僋舕撢澉𠪚䐺𪉧
+t	em	tem	attested	沾黇舚
+t	eom	teom	gap	
+t	iem	tiem	attested	忝煔䄼
+t	im	tim	attested	㐁栝添㮇
+t	m	tm	gap	
+t	oem	toem	gap	
+t	om	tom	gap	
+t	ym	tym	attested	悿銛𨸱
+t	yom	tyom	gap	
+t	aang	taang	attested	偒湯薚鏜戃攩曭鼞𨫖
+t	aeng	taeng	attested	摥𧼮踼闛儻矘㿩𦳝
+t	ang	tang	attested	帑蝪蕩盪簜爣𣎲㼒𥯕
+t	eng	teng	attested	艼侹脡綎廳𤱹
+t	eong	teong	gap	
+t	iang	tiang	gap	
+t	ieng	tieng	gap	
+t	ing	ting	attested	圢汀訂徎珽頲聽𦀚𦉬䦐䩠
+t	iong	tiong	gap	
+t	iung	tiung	gap	
+t	oeng	toeng	gap	
+t	ong	tong	attested	炵統𪎽
+t	uaang	tuaang	gap	
+t	ueng	tueng	attested	俑捅痌痛蓪膯鼟𧰥
+t	ung	tung	attested	侗恫桶通曈𤃶𧳆𨀜
+t	waang	twaang	gap	
+t	waeng	twaeng	gap	
+t	wang	twang	gap	
+t	wueng	twueng	gap	
+t	wung	twung	gap	
+t	yang	tyang	gap	
+t	yeng	tyeng	gap	
+t	yeong	tyeong	gap	
+t	yng	tyng	attested	𡈼庁町桯䋼鞓
+t	aay	taay	attested	孡貸態
+t	aey	taey	attested	胎𩬠
+t	ay	tay	attested	太邰曃
+t	eoy	teoy	attested	泰儓鮐𧉟
+t	ey	tey	attested	台忕汰㘆
+t	uy	tuy	attested	退藬㞂㟎𢓴㥆𨓤
+t	waay	twaay	attested	聉僓腿蓷𡯵㞜
+t	waey	twaey	gap	
+t	way	tway	attested	推脮骽㱣㷟𨋱𨌴
+t	wey	twey	gap	
+t	wy	twy	gap	
+t	y	ty	gap	
+t	yay	tyay	gap	
+t	aaw	taaw	attested	詜滔絛槄𡘷
+t	aew	taew	attested	幍謟韜𠦎𠌪
+t	aw	taw	attested	挑洮縚𠬢𤘸
+t	eow	teow	attested	叨夲討慆搯翢㹗
+t	ew	tew	attested	弢瑫綢蜪䈱饕𠚜𩥓
+t	iaew	tiaew	gap	
+t	iaw	tiaw	gap	
+t	iew	tiew	gap	
+t	iw	tiw	gap	
+t	oew	toew	attested	咅偷㰯媮鍮黈𧺢䟝𪌜
+t	ow	tow	attested	妵透鈄飳鋀斢蘣䱏𩿢
+t	yeow	tyeow	gap	
+t	aei	taei	attested	涕暜緹㬱醍謕𠥸𥫵䎮
+t	ai	tai	attested	𣧂洟㔸替楴薙體𣈡𤾕
+t	i	ti	attested	戻达剃挮梯睇殢鬀軆鷈𡲕𢝹
+t	uei	tuei	gap	
+t	waei	twaei	attested	裞駾
+t	wai	twai	attested	娧毻蛻
+t	wi	twi	gap	
+t	aak	taak	attested	矺魄𣟄
+t	aek	taek	attested	沰飥橐
+t	ak	tak	attested	拓蘀𨂫
+t	ek	tek	attested	悐詆摘趯𠜓𩮜
+t	eok	teok	attested	惕逖籊𢞒䯜
+t	iaak	tiaak	gap	
+t	iak	tiak	gap	
+t	iek	tiek	attested	剔蓨𤈥䚐䢰
+t	ik	tik	attested	倜硩逷踢𥊕
+t	iok	tiok	gap	
+t	iuk	tiuk	gap	
+t	oek	toek	gap	
+t	ok	tok	gap	
+t	uaak	tuaak	gap	
+t	uek	tuek	attested	忒㧹𣬜
+t	uk	tuk	attested	秃鵚䛢
+t	waak	twaak	gap	
+t	waek	twaek	gap	
+t	yeok	tyeok	gap	
+t	yk	tyk	gap	
+t	aach	taach	attested	侂袥馲
+t	ach	tach	attested	託魠𩧐
+t	aech	taech	attested	籜𣔳𦚈
+t	och	toch	gap	
+t	oech	toech	gap	
+t	uch	tuch	attested	慝𢬳𥊸
+t	uech	tuech	attested	貣㥂
+t	aat	taat	attested	闥
+t	aet	taet	attested	達
+t	at	tat	attested	羍獺
+t	eot	teot	attested	㒓躂
+t	et	tet	attested	噧撻
+t	iat	tiat	gap	
+t	iet	tiet	attested	蛈僣鐵𢶋
+t	it	tit	attested	飻銕餮驖
+t	oet	toet	gap	
+t	ot	tot	gap	
+t	t	tt	gap	
+t	uet	tuet	gap	
+t	ut	tut	gap	
+t	waet	twaet	attested	侻棁
+t	wat	twat	attested	挩脫莌
+t	woet	twoet	attested	𠫓㥆䠈
+t	wot	twot	attested	宊棁𡿮𣅝
+t	yeot	tyeot	gap	
+t	yt	tyt	gap	
+t	aats	taats	attested	䲚
+t	aets	taets	attested	𦍒
+t	ats	tats	attested	𣥂
+t	eots	teots	attested	汏
+t	ets	tets	attested	澾
+t	uts	tuts	gap	
+t	aap	taap	attested	佮狧傝榻漯䈋錔濕㹺䍝𦧟𦧭
+t	aep	taep	attested	㭼嗒毾踏嚃鞜鞳鰈𪘁𢃕䓠𨌭
+t	ap	tap	attested	㛥塔遢魼濌𦑇𦪙
+t	eop	teop	attested	𪔧
+t	ep	tep	attested	帖㡇
+t	iep	tiep	attested	怗貼鉆
+t	ip	tip	attested	呫蝶
+t	oep	toep	gap	
+t	op	top	gap	
+t	p	tp	gap	
+t	yp	typ	gap	
+t	av	tav	attested	搭鰨㯓𦐇𦶑𪂌䵬
+t	eov	teov	attested	䩞
+t	ev	tev	attested	跕
+t	iv	tiv	attested	䑜
+t	ov	tov	gap	
+t	aenn	taenn	attested	嬗㛶
+t	ann	tann	attested	痑歎攤
+t	enn	tenn	attested	錪靦㥏
+t	eonn	teonn	gap	
+t	onn	tonn	attested	涒暾黗
+t	aeyh	taeyh	gap	
+t	ah	tah	gap	
+t	ayh	tayh	gap	
+t	emh	temh	gap	
+t	eomh	teomh	gap	
+t	ueh	tueh	gap	
+t	uh	tuh	attested	悇㻌稌
+t	ar	tar	gap	
+t	er	ter	gap	
+t	r	tr	gap	
+t		t	gap	
+t	a	ta	attested	他蛇鼧
+t	aa	taa	attested	它佗拕
+t	aae	taae	gap	
+t	ae	tae	attested	拖痑袉
+t	ao	tao	gap	
+t	au	tau	gap	
+t	e	te	gap	
+t	eo	teo	gap	
+t	eou	teou	gap	
+t	eu	teu	gap	
+t	ia	tia	gap	
+t	iaeu	tiaeu	attested	佻恌䠷銚𣂁
+t	iau	tiau	attested	挑朓粜趒窱蓧
+t	ie	tie	gap	
+t	ieu	tieu	attested	庣脁眺祧聎覜
+t	iou	tiou	gap	
+t	iu	tiu	attested	咷絩頫鋽糶
+t	o	to	attested	土芏捈梌𡸂㻯
+t	oe	toe	attested	吐庩菟嶀㻬鵵
+t	oeu	toeu	gap	
+t	ou	tou	gap	
+t	u	tu	attested	兔䞮䩣
+t	ua	tua	attested	涶墮橢㟎𧝍䛢𨼰
+t	uae	tuae	gap	
+t	ue	tue	gap	
+t	ueo	tueo	gap	
+t	uu	tuu	gap	
+t	wa	twa	attested	妥毤唾詑毻𧦭䲊
+t	wae	twae	attested	媠隋蛻嫷鵎䜏
+t	yeo	tyeo	gap	
+t	yeou	tyeou	gap	
+v	aan	vaan	attested	嬽
+v	aen	vaen	attested	蚖嫄愿榞轅㹉
+v	an	van	attested	垣原遠羱𩔃𩫧
+v	en	ven	attested	院湲
+v	eon	veon	attested	圓
+v	ian	vian	attested	貟援
+v	ien	vien	attested	媛褑
+v	in	vin	attested	囩荺愪溳筠隕殞磒縜霣
+v	n	vn	gap	
+v	oen	voen	attested	邧洹援𧻚𩕾
+v	on	von	attested	元蒝願
+v	uaen	vuaen	gap	
+v	uan	vuan	gap	
+v	uen	vuen	attested	杬芫溒猿騵
+v	ueon	vueon	gap	
+v	uin	vuin	gap	
+v	un	vun	attested	傆媛源謜鶢厵
+v	uon	vuon	gap	
+v	waan	vwaan	gap	
+v	waen	vwaen	gap	
+v	wan	vwan	gap	
+v	woen	vwoen	gap	
+v	won	vwon	gap	
+v	wyn	vwyn	gap	
+v	yeon	vyeon	gap	
+v	yn	vyn	gap	
+v	aam	vaam	gap	
+v	aem	vaem	gap	
+v	am	vam	gap	
+v	em	vem	gap	
+v	eom	veom	gap	
+v	iem	viem	gap	
+v	im	vim	gap	
+v	m	vm	gap	
+v	oem	voem	gap	
+v	om	vom	gap	
+v	ym	vym	gap	
+v	yom	vyom	gap	
+v	aang	vaang	attested	永詠
+v	aeng	vaeng	attested	栐榮
+v	ang	vang	attested	王旺暀㤮𩵭
+v	eng	veng	attested	嶸
+v	eong	veong	gap	
+v	iang	viang	gap	
+v	ieng	vieng	gap	
+v	ing	ving	attested	咏
+v	iong	viong	gap	
+v	iung	viung	gap	
+v	oeng	voeng	gap	
+v	ong	vong	attested	汪瀇𨳮
+v	uaang	vuaang	gap	
+v	ueng	vueng	gap	
+v	ung	vung	attested	泓䤑㳹
+v	waang	vwaang	gap	
+v	waeng	vwaeng	gap	
+v	wang	vwang	gap	
+v	wueng	vwueng	gap	
+v	wung	vwung	gap	
+v	yang	vyang	gap	
+v	yeng	vyeng	gap	
+v	yeong	vyeong	gap	
+v	yng	vyng	gap	
+v	aay	vaay	gap	
+v	aey	vaey	gap	
+v	ay	vay	attested	倄
+v	eoy	veoy	gap	
+v	ey	vey	attested	韋圍愇渭暐煒葦潿緭蝟鍏韙
+v	uy	vuy	attested	囗偉媁媦幃彚煟違闈𢯷䬑
+v	waay	vwaay	gap	
+v	waey	vwaey	gap	
+v	way	vway	gap	
+v	wey	vwey	gap	
+v	wy	vwy	gap	
+v	y	vy	attested	胃婔湋椲瑋緯謂韡𢍚𢾁
+v	yay	vyay	gap	
+v	aaw	vaaw	gap	
+v	aew	vaew	gap	
+v	aw	vaw	gap	
+v	eow	veow	gap	
+v	ew	vew	gap	
+v	iaew	viaew	gap	
+v	iaw	viaw	gap	
+v	iew	view	gap	
+v	iw	viw	gap	
+v	oew	voew	gap	
+v	ow	vow	gap	
+v	yeow	vyeow	gap	
+v	aei	vaei	gap	
+v	ai	vai	gap	
+v	i	vi	attested	位洧為帷痏寪爲鄬儰潙蔿鮪
+v	uei	vuei	gap	
+v	waei	vwaei	gap	
+v	wai	vwai	gap	
+v	wi	vwi	gap	
+v	aak	vaak	gap	
+v	aek	vaek	gap	
+v	ak	vak	gap	
+v	ek	vek	gap	
+v	eok	veok	gap	
+v	iaak	viaak	gap	
+v	iak	viak	gap	
+v	iek	viek	gap	
+v	ik	vik	gap	
+v	iok	viok	gap	
+v	iuk	viuk	gap	
+v	oek	voek	gap	
+v	ok	vok	gap	
+v	uaak	vuaak	gap	
+v	uek	vuek	gap	
+v	uk	vuk	gap	
+v	waak	vwaak	gap	
+v	waek	vwaek	gap	
+v	yeok	vyeok	gap	
+v	yk	vyk	gap	
+v	aach	vaach	gap	
+v	ach	vach	gap	
+v	aech	vaech	gap	
+v	och	voch	gap	
+v	oech	voech	gap	
+v	uch	vuch	gap	
+v	uech	vuech	gap	
+v	aat	vaat	attested	粤
+v	aet	vaet	attested	鉞
+v	at	vat	attested	𡛟越
+v	eot	veot	gap	
+v	et	vet	attested	曰𨒋
+v	iat	viat	gap	
+v	iet	viet	gap	
+v	it	vit	attested	樾䋐
+v	oet	voet	gap	
+v	ot	vot	gap	
+v	t	vt	gap	
+v	uet	vuet	gap	
+v	ut	vut	gap	
+v	waet	vwaet	gap	
+v	wat	vwat	gap	
+v	woet	vwoet	gap	
+v	wot	vwot	gap	
+v	yeot	vyeot	gap	
+v	yt	vyt	attested	戉璏
+v	aats	vaats	attested	熭
+v	aets	vaets	attested	蚏
+v	ats	vats	attested	𣐋𧊎
+v	eots	veots	gap	
+v	ets	vets	attested	泧𥩡
+v	uts	vuts	gap	
+v	aap	vaap	gap	
+v	aep	vaep	gap	
+v	ap	vap	gap	
+v	eop	veop	gap	
+v	ep	vep	gap	
+v	iep	viep	gap	
+v	ip	vip	gap	
+v	oep	voep	gap	
+v	op	vop	gap	
+v	p	vp	gap	
+v	yp	vyp	gap	
+v	av	vav	gap	
+v	eov	veov	gap	
+v	ev	vev	gap	
+v	iv	viv	gap	
+v	ov	vov	gap	
+v	aenn	vaenn	attested	爰袁榬蝯𧔞
+v	ann	vann	attested	沅園黿𠒜𨙅䬧
+v	enn	venn	attested	圜
+v	eonn	veonn	attested	瑗
+v	onn	vonn	attested	阮猨獂
+v	aeyh	vaeyh	gap	
+v	ah	vah	gap	
+v	ayh	vayh	gap	
+v	emh	vemh	gap	
+v	eomh	veomh	gap	
+v	ueh	vueh	gap	
+v	uh	vuh	gap	
+v	ar	var	gap	
+v	er	ver	gap	
+v	r	vr	gap	
+v		v	gap	
+v	a	va	gap	
+v	aa	vaa	gap	
+v	aae	vaae	gap	
+v	ae	vae	gap	
+v	ao	vao	gap	
+v	au	vau	gap	
+v	e	ve	attested	軎彗槥轊㦣𥶽𧲔
+v	eo	veo	gap	
+v	eou	veou	gap	
+v	eu	veu	gap	
+v	ia	via	gap	
+v	iaeu	viaeu	gap	
+v	iau	viau	gap	
+v	ie	vie	attested	熭璏衞讏𤜂𧲝
+v	ieu	vieu	gap	
+v	iou	viou	gap	
+v	iu	viu	gap	
+v	o	vo	gap	
+v	oe	voe	gap	
+v	oeu	voeu	gap	
+v	ou	vou	gap	
+v	u	vu	gap	
+v	ua	vua	gap	
+v	uae	vuae	gap	
+v	ue	vue	gap	
+v	ueo	vueo	gap	
+v	uu	vuu	gap	
+v	wa	vwa	gap	
+v	wae	vwae	gap	
+v	yeo	vyeo	gap	
+v	yeou	vyeou	gap	
+w	aan	waan	attested	刓妧盌捥琬頑蜿贃彎䝹𩈬
+w	aen	waen	attested	剜蚖婠帵椀腕睕豌薍
+w	an	wan	attested	园岏眢惋綰潫灣𦞿䘎𩅦
+w	en	wen	attested	玩
+w	eon	weon	attested	黿
+w	ian	wian	gap	
+w	ien	wien	gap	
+w	in	win	attested	忨抏翫𠒢
+w	n	wn	gap	
+w	oen	woen	attested	蕰輼鴛豱㒚𡁋㼔𨜵䭡
+w	on	won	attested	梱揾溫殟瘒緼諢穩韞𩥈𥁕𪉸
+w	uaen	wuaen	gap	
+w	uan	wuan	gap	
+w	uen	wuen	gap	
+w	ueon	wueon	gap	
+w	uin	wuin	gap	
+w	un	wun	gap	
+w	uon	wuon	gap	
+w	waan	wwaan	gap	
+w	waen	wwaen	gap	
+w	wan	wwan	gap	
+w	woen	wwoen	gap	
+w	won	wwon	gap	
+w	wyn	wwyn	gap	
+w	yeon	wyeon	gap	
+w	yn	wyn	gap	
+w	aam	waam	gap	
+w	aem	waem	gap	
+w	am	wam	gap	
+w	em	wem	gap	
+w	eom	weom	gap	
+w	iem	wiem	gap	
+w	im	wim	gap	
+w	m	wm	gap	
+w	oem	woem	gap	
+w	om	wom	gap	
+w	ym	wym	gap	
+w	yom	wyom	gap	
+w	aang	waang	attested	汒忘往迋浻蚟惘朚棢輞魍𥥈
+w	aeng	waeng	attested	妄网邙杗蛧網誷鋩𡔞䁝𦖉
+w	ang	wang	attested	亡彺芒罔望莣奣硭菵朢𧫢𨛌
+w	eng	weng	gap	
+w	eong	weong	gap	
+w	iang	wiang	gap	
+w	ieng	wieng	gap	
+w	ing	wing	attested	揘瑩禜
+w	iong	wiong	gap	
+w	iung	wiung	gap	
+w	oeng	woeng	attested	尪
+w	ong	wong	attested	洸𪁘
+w	uaang	wuaang	gap	
+w	ueng	wueng	gap	
+w	ung	wung	attested	尣宖謍
+w	waang	wwaang	gap	
+w	waeng	wwaeng	gap	
+w	wang	wwang	gap	
+w	wueng	wwueng	gap	
+w	wung	wwung	gap	
+w	yang	wyang	gap	
+w	yeng	wyeng	gap	
+w	yeong	wyeong	gap	
+w	yng	wyng	gap	
+w	aay	waay	attested	峞蛙隗鮠聵鼃顡䃬
+w	aey	waey	attested	嵔揋猥椳溾煨鍡鰃㕈𥓔䋿𧤖
+w	ay	way	attested	桅偎崴渨隈嵬腲葨碨磑頠㛱
+w	eoy	weoy	gap	
+w	ey	wey	attested	威畏嵔隇楲犚磈蔚褽魏巍犩
+w	uy	wuy	gap	
+w	waay	wwaay	gap	
+w	waey	wwaey	gap	
+w	way	wway	gap	
+w	wey	wwey	gap	
+w	wy	wwy	gap	
+w	y	wy	attested	洈尉媁㷉琟葳僞維慰撱熨蝛
+w	yay	wyay	gap	
+w	aaw	waaw	gap	
+w	aew	waew	gap	
+w	aw	waw	gap	
+w	eow	weow	gap	
+w	ew	wew	gap	
+w	iaew	wiaew	gap	
+w	iaw	wiaw	gap	
+w	iew	wiew	gap	
+w	iw	wiw	gap	
+w	oew	woew	gap	
+w	ow	wow	gap	
+w	yeow	wyeow	gap	
+w	aei	waei	attested	嬒濊䶐
+w	ai	wai	attested	外懀薈瞺䵳
+w	i	wi	attested	危委芛姽峗倭恚烓惟硊萎逶
+w	uei	wuei	gap	
+w	waei	wwaei	gap	
+w	wai	wwai	gap	
+w	wi	wwi	gap	
+w	aak	waak	attested	䪝
+w	aek	waek	gap	
+w	ak	wak	gap	
+w	ek	wek	gap	
+w	eok	weok	gap	
+w	iaak	wiaak	gap	
+w	iak	wiak	gap	
+w	iek	wiek	gap	
+w	ik	wik	gap	
+w	iok	wiok	gap	
+w	iuk	wiuk	gap	
+w	oek	woek	gap	
+w	ok	wok	gap	
+w	uaak	wuaak	gap	
+w	uek	wuek	gap	
+w	uk	wuk	gap	
+w	waak	wwaak	gap	
+w	waek	wwaek	gap	
+w	yeok	wyeok	gap	
+w	yk	wyk	gap	
+w	aach	waach	gap	
+w	ach	wach	gap	
+w	aech	waech	gap	
+w	och	woch	gap	
+w	oech	woech	gap	
+w	uch	wuch	gap	
+w	uech	wuech	gap	
+w	aat	waat	attested	枂軏
+w	aet	waet	gap	
+w	at	wat	attested	月玥捾焥睕斡嬒䩊𣁳𥄗䁊
+w	eot	weot	attested	抈𦘹
+w	et	wet	attested	刖钀
+w	iat	wiat	gap	
+w	iet	wiet	gap	
+w	it	wit	gap	
+w	oet	woet	attested	刖屼扤軏𠨜𤴰𦬂䦍
+w	ot	wot	attested	兀杌矹淴揾嗢榅腽殟鼿馧㽾
+w	t	wt	gap	
+w	uet	wuet	gap	
+w	ut	wut	gap	
+w	waet	wwaet	gap	
+w	wat	wwat	gap	
+w	woet	wwoet	gap	
+w	wot	wwot	gap	
+w	yeot	wyeot	gap	
+w	yt	wyt	gap	
+w	aats	waats	attested	跀
+w	aets	waets	gap	
+w	ats	wats	attested	扤
+w	eots	weots	attested	𧿁
+w	ets	wets	attested	鈅
+w	uts	wuts	gap	
+w	aap	waap	gap	
+w	aep	waep	gap	
+w	ap	wap	gap	
+w	eop	weop	gap	
+w	ep	wep	gap	
+w	iep	wiep	gap	
+w	ip	wip	gap	
+w	oep	woep	gap	
+w	op	wop	gap	
+w	p	wp	gap	
+w	yp	wyp	gap	
+w	av	wav	gap	
+w	eov	weov	gap	
+w	ev	wev	gap	
+w	iv	wiv	gap	
+w	ov	wov	gap	
+w	aenn	waenn	attested	䯈
+w	ann	wann	attested	貦
+w	enn	wenn	attested	羱
+w	eonn	weonn	attested	𤸷
+w	onn	wonn	attested	顐㑮
+w	aeyh	waeyh	gap	
+w	ah	wah	gap	
+w	ayh	wayh	gap	
+w	emh	wemh	gap	
+w	eomh	weomh	gap	
+w	ueh	wueh	gap	
+w	uh	wuh	gap	
+w	ar	war	gap	
+w	er	wer	gap	
+w	r	wr	gap	
+w		w	gap	
+w	a	wa	attested	瓦吪哇洼倭畖窊婐涴涹渦蛙
+w	aa	waa	attested	訛鈋𣢉
+w	aae	waae	gap	
+w	ae	wae	attested	囮魤譌
+w	ao	wao	gap	
+w	au	wau	gap	
+w	e	we	attested	臥邷𩨾
+w	eo	weo	gap	
+w	eou	weou	gap	
+w	eu	weu	gap	
+w	ia	wia	gap	
+w	iaeu	wiaeu	gap	
+w	iau	wiau	gap	
+w	ie	wie	gap	
+w	ieu	wieu	gap	
+w	iou	wiou	gap	
+w	iu	wiu	gap	
+w	o	wo	gap	
+w	oe	woe	gap	
+w	oeu	woeu	gap	
+w	ou	wou	gap	
+w	u	wu	gap	
+w	ua	wua	gap	
+w	uae	wuae	gap	
+w	ue	wue	gap	
+w	ueo	wueo	gap	
+w	uu	wuu	gap	
+w	wa	wwa	gap	
+w	wae	wwae	gap	
+w	yeo	wyeo	gap	
+w	yeou	wyeou	gap	
+x	aan	xaan	gap	
+x	aen	xaen	gap	
+x	an	xan	attested	𦆀
+x	en	xen	attested	涎
+x	eon	xeon	attested	羡
+x	ian	xian	attested	賮濜
+x	ien	xien	attested	壗藎
+x	in	xin	attested	燼㶳
+x	n	xn	gap	
+x	oen	xoen	gap	
+x	on	xon	gap	
+x	uaen	xuaen	gap	
+x	uan	xuan	attested	洵殉循楯馴𠣙㸪㽦䋸䖲
+x	uen	xuen	attested	旬巡侚徇畇紃揗灥𢓈𧾩𪀠
+x	ueon	xueon	attested	圓還璿𢳄㳬䍻
+x	uin	xuin	gap	
+x	un	xun	gap	
+x	uon	xuon	attested	縼鏇㔯𣟳𦛔
+x	waan	xwaan	gap	
+x	waen	xwaen	attested	鄹
+x	wan	xwan	gap	
+x	woen	xwoen	gap	
+x	won	xwon	gap	
+x	wyn	xwyn	gap	
+x	yeon	xyeon	attested	旋蜁𤩅檈𤫀䗠
+x	yn	xyn	attested	琁嫙璇䁢𧾩
+x	aam	xaam	gap	
+x	aem	xaem	gap	
+x	am	xam	gap	
+x	em	xem	gap	
+x	eom	xeom	gap	
+x	iem	xiem	attested	撏潯燖襑鬵䕭鐔鱏𢒫𦅀𦠅𨼔
+x	im	xim	attested	枔尋鄩樳燅㰊爓灊𢅮𢸧𤍙𦢨
+x	m	xm	gap	
+x	oem	xoem	gap	
+x	om	xom	gap	
+x	ym	xym	gap	
+x	yom	xyom	gap	
+x	aang	xaang	attested	庠象𨖶
+x	aeng	xaeng	attested	像嶑橡𦺨
+x	ang	xang	attested	祥潒蟓
+x	eng	xeng	attested	洋詳襐
+x	eong	xeong	gap	
+x	iang	xiang	attested	痒勨𦍙
+x	ieng	xieng	attested	翔鱌𨀘
+x	ing	xing	attested	𩛿
+x	iong	xiong	gap	
+x	iung	xiung	gap	
+x	oeng	xoeng	attested	松頌㮤
+x	ong	xong	attested	訟誦
+x	uaang	xuaang	gap	
+x	ueng	xueng	gap	
+x	ung	xung	attested	吅淞
+x	waang	xwaang	gap	
+x	waeng	xwaeng	gap	
+x	wang	xwang	gap	
+x	wueng	xwueng	gap	
+x	wung	xwung	gap	
+x	yang	xyang	gap	
+x	yeng	xyeng	gap	
+x	yeong	xyeong	gap	
+x	yng	xyng	gap	
+x	aay	xaay	gap	
+x	aey	xaey	gap	
+x	ay	xay	gap	
+x	eoy	xeoy	gap	
+x	ey	xey	gap	
+x	uy	xuy	gap	
+x	waay	xwaay	gap	
+x	waey	xwaey	gap	
+x	way	xway	gap	
+x	wey	xwey	attested	隋蔧澻檖燧璲穗襚鐩𣔾𥝩𦂁
+x	wy	xwy	attested	彗遂隧隨穟旞鐆㒸𤎩𤓫𤢍䉌
+x	y	xy	attested	巳寺汜佀祀柌洍詞飼禩薙𠒃
+x	yay	xyay	gap	
+x	aaw	xaaw	gap	
+x	aew	xaew	gap	
+x	aw	xaw	gap	
+x	eow	xeow	gap	
+x	ew	xew	gap	
+x	iaew	xiaew	gap	
+x	iaw	xiaw	gap	
+x	iew	xiew	gap	
+x	iw	xiw	gap	
+x	oew	xoew	gap	
+x	ow	xow	gap	
+x	yeow	xyeow	gap	
+x	aei	xaei	gap	
+x	ai	xai	gap	
+x	i	xi	attested	似攺兕姒孠泤祠飤耜羠辝嗣
+x	uei	xuei	gap	
+x	waei	xwaei	gap	
+x	wai	xwai	gap	
+x	wi	xwi	gap	
+x	aak	xaak	gap	
+x	aek	xaek	gap	
+x	ak	xak	gap	
+x	ek	xek	attested	夕穸𨛳
+x	eok	xeok	gap	
+x	iaak	xiaak	gap	
+x	iak	xiak	gap	
+x	iek	xiek	gap	
+x	ik	xik	attested	汐席蓆
+x	iok	xiok	gap	
+x	iuk	xiuk	gap	
+x	oek	xoek	gap	
+x	ok	xok	attested	續𩌮
+x	uaak	xuaak	gap	
+x	uek	xuek	gap	
+x	uk	xuk	gap	
+x	waak	xwaak	gap	
+x	waek	xwaek	gap	
+x	yeok	xyeok	gap	
+x	yk	xyk	gap	
+x	aach	xaach	gap	
+x	ach	xach	gap	
+x	aech	xaech	gap	
+x	och	xoch	attested	俗藚
+x	oech	xoech	gap	
+x	uch	xuch	gap	
+x	uech	xuech	gap	
+x	aat	xaat	gap	
+x	aet	xaet	gap	
+x	at	xat	gap	
+x	eot	xeot	attested	𧋍
+x	et	xet	gap	
+x	iat	xiat	gap	
+x	iet	xiet	gap	
+x	it	xit	gap	
+x	oet	xoet	gap	
+x	ot	xot	gap	
+x	t	xt	gap	
+x	uet	xuet	gap	
+x	ut	xut	gap	
+x	waet	xwaet	gap	
+x	wat	xwat	gap	
+x	woet	xwoet	gap	
+x	wot	xwot	gap	
+x	yeot	xyeot	gap	
+x	yt	xyt	gap	
+x	aats	xaats	gap	
+x	aets	xaets	gap	
+x	ats	xats	gap	
+x	eots	xeots	attested	㿱
+x	ets	xets	gap	
+x	uts	xuts	gap	
+x	aap	xaap	gap	
+x	aep	xaep	gap	
+x	ap	xap	gap	
+x	eop	xeop	gap	
+x	ep	xep	attested	習槢鰼𥱵
+x	iep	xiep	gap	
+x	ip	xip	attested	褶霫𦸚
+x	oep	xoep	gap	
+x	op	xop	gap	
+x	p	xp	gap	
+x	yp	xyp	gap	
+x	av	xav	gap	
+x	eov	xeov	gap	
+x	ev	xev	attested	隰飁騽𪄶
+x	iv	xiv	attested	襲䒁
+x	ov	xov	gap	
+x	aenn	xaenn	gap	
+x	ann	xann	gap	
+x	enn	xenn	attested	㳄
+x	eonn	xeonn	attested	䢭
+x	onn	xonn	gap	
+x	aeyh	xaeyh	gap	
+x	ah	xah	gap	
+x	ayh	xayh	gap	
+x	emh	xemh	gap	
+x	eomh	xeomh	gap	
+x	ueh	xueh	gap	
+x	uh	xuh	attested	俆嶼藇𡲁
+x	ar	xar	gap	
+x	er	xer	gap	
+x	r	xr	gap	
+x		x	gap	
+x	a	xa	attested	灺謝
+x	aa	xaa	attested	抯斜䔑
+x	aae	xaae	gap	
+x	ae	xae	attested	邪㴬䵦
+x	ao	xao	gap	
+x	au	xau	gap	
+x	e	xe	attested	榭
+x	eo	xeo	attested	衺
+x	eou	xeou	gap	
+x	eu	xeu	gap	
+x	ia	xia	gap	
+x	iaeu	xiaeu	gap	
+x	iau	xiau	gap	
+x	ie	xie	gap	
+x	ieu	xieu	gap	
+x	iou	xiou	gap	
+x	iu	xiu	gap	
+x	o	xo	gap	
+x	oe	xoe	gap	
+x	oeu	xoeu	attested	泅牰苬袖慒
+x	ou	xou	attested	囚汓岫鮂𥥉
+x	u	xu	attested	徐漵䍱𨣦
+x	ua	xua	gap	
+x	uae	xuae	gap	
+x	ue	xue	attested	序抒敘緒鱮𡱣𥎗䣄
+x	ueo	xueo	attested	軎彗槥篲轊鏏𢅫𥱵𪔊
+x	uu	xuu	gap	
+x	wa	xwa	gap	
+x	wae	xwae	gap	
+x	yeo	xyeo	gap	
+x	yeou	xyeou	gap	
+y	aan	yaan	gap	
+y	aen	yaen	gap	
+y	an	yan	attested	延筵䢭𠻤䀽
+y	en	yen	attested	涎演鋋𧍢䘰
+y	eon	yeon	attested	衍漹縯䗡
+y	ian	yian	gap	
+y	ien	yien	gap	
+y	in	yin	attested	廴引弞洕蚓寅鈏靷夤酳戭蔩
+y	n	yn	attested	姸狺訔豜猌硯銀嚚檭礥㿼𪙤
+y	oen	yoen	gap	
+y	on	yon	gap	
+y	uaen	yuaen	gap	
+y	uan	yuan	attested	抁捐掾鈆鉛緣縁㕣𢐄𦁙𦛔𦿂
+y	uen	yuen	attested	沇兖沿渷萒馻鳶蝝櫞𢯻㳂䬇
+y	ueon	yueon	gap	
+y	uin	yuin	gap	
+y	un	yun	attested	尹允勻狁玧畇馻𡴞𧉃䪳
+y	uon	yuon	gap	
+y	waan	ywaan	gap	
+y	waen	ywaen	gap	
+y	wan	ywan	gap	
+y	woen	ywoen	gap	
+y	won	ywon	gap	
+y	wyn	ywyn	gap	
+y	yeon	yyeon	gap	
+y	yn	yyn	gap	
+y	aam	yaam	attested	塩潭閻霪爓㶄㿕䦲
+y	aem	yaem	attested	阽淊琰𢓕𣡞𥮍䎦𨁹
+y	am	yam	attested	冘剡婬棪焰鱏鷣𢴵
+y	em	yem	attested	炎
+y	eom	yeom	gap	
+y	iem	yiem	gap	
+y	im	yim	attested	夵淡淫扊焱碪撢燄檐蟫壛簷
+y	m	ym	attested	乑酓陰猒飲厭瘖嬮霠擪韾魘
+y	oem	yoem	gap	
+y	om	yom	gap	
+y	ym	yym	gap	
+y	yom	yyom	gap	
+y	aang	yaang	attested	映英媖渶詇暎楧瑛鉠摬賏影
+y	aeng	yaeng	attested	羕揚蛘瑒漾鰑㺊
+y	ang	yang	attested	羊汪佯枉徉昜恙样𦭵崵陽敭
+y	eng	yeng	attested	洋烊眻瘍禓輰濙𩋬
+y	eong	yeong	attested	泳醟蠑
+y	iang	yiang	gap	
+y	ieng	yieng	gap	
+y	ing	ying	attested	孕盈浧郢梬𨜏塋媵楹潁膡嬴
+y	iong	yiong	gap	
+y	iung	yiung	gap	
+y	oeng	yoeng	attested	甬容涌恿痒傛塎嵱搈溶煬詳
+y	ong	yong	attested	用俑勇埇悀庸䡆傭蛹墉㣑滽
+y	uaang	yuaang	gap	
+y	ueng	yueng	attested	肜融
+y	ung	yung	attested	雄熊瀜
+y	waang	ywaang	gap	
+y	waeng	ywaeng	gap	
+y	wang	ywang	gap	
+y	wueng	ywueng	gap	
+y	wung	ywung	gap	
+y	yang	yyang	gap	
+y	yeng	yyeng	gap	
+y	yeong	yyeong	gap	
+y	yng	yyng	gap	
+y	aay	yaay	attested	佁
+y	aey	yaey	attested	䑂
+y	ay	yay	attested	濊獩薉穢饖𦚪䮹
+y	eoy	yeoy	gap	
+y	ey	yey	gap	
+y	uy	yuy	gap	
+y	waay	ywaay	gap	
+y	waey	ywaey	gap	
+y	way	yway	gap	
+y	wey	ywey	gap	
+y	wy	ywy	gap	
+y	y	yy	gap	
+y	yay	yyay	gap	
+y	aaw	yaaw	attested	丣抭油牰疣羑梄鼬𥁓𥟁𦳩
+y	aew	yaew	attested	狖邮柚浟蚰愮楢槱褕鷣𤪎
+y	aw	yaw	attested	由恌斿䀁郵溔猷瑤蘨鰩𢋇䛻
+y	eow	yeow	gap	
+y	ew	yew	attested	鴞𨚙
+y	iaew	yiaew	gap	
+y	iaw	yiaw	gap	
+y	iew	yiew	gap	
+y	iw	yiw	gap	
+y	oew	yoew	gap	
+y	ow	yow	gap	
+y	yeow	yyeow	gap	
+y	aei	yaei	gap	
+y	ai	yai	gap	
+y	i	yi	attested	巳匜台圯异扡伿佁宐杝矣怡
+y	uei	yuei	gap	
+y	waei	ywaei	gap	
+y	wai	ywai	gap	
+y	wi	ywi	gap	
+y	aak	yaak	attested	敫㜰籰𤒀𧕋
+y	aek	yaek	attested	龠𠩃𥸘䟑䠯
+y	ak	yak	attested	礿藥蘥禴鸙
+y	ek	yek	attested	櫟瀹爚𤄶𧅚䖃䢲𨷲𩱲
+y	eok	yeok	attested	役杙炈帟弈射掖液釴隿㴒焲
+y	iaak	yiaak	gap	
+y	iak	yiak	gap	
+y	iek	yiek	gap	
+y	ik	yik	attested	弋亦坄芅易奕疫𦏵垼埸翊翌
+y	iok	yiok	gap	
+y	iuk	yiuk	gap	
+y	oek	yoek	attested	谷𩀑
+y	ok	yok	attested	欲輍鵒
+y	uaak	yuaak	gap	
+y	uek	yuek	attested	焴毓錥𧷗𩱱
+y	uk	yuk	attested	育堉棛𦱀煜䋭蒮鬻𢌻
+y	waak	ywaak	gap	
+y	waek	ywaek	gap	
+y	yeok	yyeok	gap	
+y	yk	yyk	gap	
+y	aach	yaach	attested	躍䋤𧢢𨈋
+y	ach	yach	attested	籥𢅹㿑𥌺
+y	aech	yaech	attested	纅鑰𤅢𧤽
+y	och	yoch	attested	浴慾𤞞
+y	oech	yoech	attested	鋊
+y	uch	yuch	attested	囿淯喅粥逳蘛𤳕𥉑
+y	uech	yuech	attested	哊昱蜟儥
+y	aat	yaat	gap	
+y	aet	yaet	gap	
+y	at	yat	attested	抴說
+y	eot	yeot	gap	
+y	et	yet	attested	悅𧀲
+y	iat	yiat	gap	
+y	iet	yiet	gap	
+y	it	yit	attested	佚劮佾欥泆軼逸溢鎰齸䭿䳀
+y	oet	yoet	gap	
+y	ot	yot	gap	
+y	t	yt	attested	汨嵲蜺臲闑㔎𠡝𡶫
+y	uet	yuet	attested	銉噊鴪繘霱鷸𦒔
+y	ut	yut	attested	聿欥矞潏䋖䢖𩙅
+y	waet	ywaet	gap	
+y	wat	ywat	gap	
+y	woet	ywoet	gap	
+y	wot	ywot	gap	
+y	yeot	yyeot	gap	
+y	yt	yyt	gap	
+y	aats	yaats	gap	
+y	aets	yaets	gap	
+y	ats	yats	attested	娧蛻
+y	eots	yeots	gap	
+y	ets	yets	attested	閱䓲
+y	uts	yuts	attested	芛燏遹𧑐驈鱊𥎐
+y	aap	yaap	gap	
+y	aep	yaep	gap	
+y	ap	yap	gap	
+y	eop	yeop	attested	曅燁
+y	ep	yep	attested	曄瞱饁
+y	iep	yiep	gap	
+y	ip	yip	attested	枼揲孴煠熠㯿
+y	oep	yoep	gap	
+y	op	yop	gap	
+y	p	yp	attested	岌曄㱞
+y	yp	yyp	gap	
+y	av	yav	gap	
+y	eov	yeov	attested	殜
+y	ev	yev	attested	皣爗𩐱
+y	iv	yiv	attested	偞楪殜葉䈎鍱
+y	ov	yov	gap	
+y	aenn	yaenn	gap	
+y	ann	yann	attested	羡綖蔩𧊔
+y	enn	yenn	attested	埏焉狿戭
+y	eonn	yeonn	attested	郔莚蜒𨕐
+y	onn	yonn	gap	
+y	aeyh	yaeyh	gap	
+y	ah	yah	gap	
+y	ayh	yayh	gap	
+y	emh	yemh	gap	
+y	eomh	yeomh	gap	
+y	ueh	yueh	attested	蜹銳䓲
+y	uh	yuh	gap	
+y	ar	yar	gap	
+y	er	yer	gap	
+y	r	yr	attested	尒弍而佴刵咡陑毦珥誀輀爾
+y		y	attested	以夷医𠯋攺肔迆宜易枍沶隶
+y	a	ya	attested	也斜野釾鵺𥯘䔑
+y	aa	yaa	attested	冶夜耶虵瑘擨鎁
+y	aae	yaae	gap	
+y	ae	yae	attested	邪射椰壄𦭿䓉𦰳
+y	ao	yao	attested	猺覞窰繇謠艞耀㫍䁘𦥨
+y	au	yau	attested	筄軺摇䔄餆曜燿鷕㞁𧢢
+y	e	ye	attested	曵呭抴泄枻袣勩㵩㑜𢘽𤵺䄿
+y	eo	yeo	attested	丿𠂆洩詍跇裔靾㛳𢂼㵝㹭𤤺
+y	eou	yeou	gap	
+y	eu	yeu	attested	姚烑舀媱搖榣遙銚窯讑𢑄𣣳
+y	ia	yia	gap	
+y	iaeu	yiaeu	gap	
+y	iau	yiau	attested	珧傜趭颻蘨鷂𤬖
+y	ie	yie	gap	
+y	ieu	yieu	attested	洮陶嗂矅𦾺𨙂𩨴
+y	iou	yiou	gap	
+y	iu	yiu	attested	又冘友尤右卣囮忧抌攸沋甹
+y	o	yo	gap	
+y	oe	yoe	gap	
+y	oeu	yoeu	gap	
+y	ou	you	attested	有佑宥庮祐秞偤游猶遊褎蕕
+y	u	yu	attested	与予妤悇狳堬媮崳揄腴萸鄃
+y	ua	yua	gap	
+y	uae	yuae	gap	
+y	ue	yue	attested	睿銴叡
+y	ueo	yueo	gap	
+y	uu	yuu	attested	伃余忬抌臾俞舀舁庾悆喻愉
+y	wa	ywa	gap	
+y	wae	ywae	gap	
+y	yeo	yyeo	gap	
+y	yeou	yyeou	gap	
+z	aan	zaan	attested	虥𡎻
+z	aen	zaen	attested	帴賛禶穳趲䰖
+z	an	zan	attested	殘攅囋㜺襸𣦻
+z	en	zen	attested	㨵箭錢濺鬋𥳟𦺍𧗸
+z	eon	zeon	attested	剪葥榗諓餞籛㣤𧔢
+z	ian	zian	attested	枃晉歬進搢盡箋㬜濺𢃬𥮒𦎷
+z	ien	zien	attested	洊津荐湔牋臶璡縉濜瀳㯸𦘔
+z	in	zin	attested	前栫帴淺袸瑨薦轃騚籛韉㮍
+z	n	zn	gap	
+z	oen	zoen	attested	拵捘栫尊臶袸噂撙樽罇𠟃𦪚
+z	on	zon	attested	存焌繜譐鱒𩯄
+z	uaen	zuaen	gap	
+z	uan	zuan	attested	仝泉牷朘雋鐫𤎱䀬𧕣
+z	uen	zuen	attested	全吮隽剶葲鋑臇𤺻𦼱𧍭
+z	ueon	zueon	gap	
+z	uin	zuin	gap	
+z	un	zun	attested	俊晙焌畯跧僎儁㕙嶟餕寯遵
+z	uon	zuon	gap	
+z	waan	zwaan	attested	繤櫕儹劗酇籫𣀶䂎𥣚䡽𩎈
+z	waen	zwaen	gap	
+z	wan	zwan	attested	菆攅鄼纂纉巑鑚穳襸𦆈𩎑
+z	woen	zwoen	gap	
+z	won	zwon	gap	
+z	wyn	zwyn	gap	
+z	yeon	zyeon	gap	
+z	yn	zyn	gap	
+z	aam	zaam	attested	慚蠶㨻䍼䳻
+z	aem	zaem	attested	寁撍鏨鐕𨅔
+z	am	zam	attested	慙暫槧㟛𩈻
+z	em	zem	attested	昝嵌蹔𥸢䐶䣟䭕
+z	eom	zeom	attested	㔆撏歜篸簪㣅䰼
+z	iem	ziem	attested	埐梫鈂綅僭嶜槧潛鋟熸燂鬵
+z	im	zim	attested	尖兓浸梣朁祲漸蔪蕈螹鏨虃
+z	m	zm	gap	
+z	oem	zoem	gap	
+z	om	zom	gap	
+z	ym	zym	gap	
+z	yom	zyom	gap	
+z	aang	zaang	attested	匠戕匨將臧槳獎蔣嬙牆薔贓
+z	aeng	zaeng	gap	
+z	ang	zang	attested	佯奘样葬漿駔墻廧檣䉃螿藏
+z	eng	zeng	attested	汫
+z	eong	zeong	gap	
+z	iang	ziang	attested	妌靖䝼橧甑𩓞𩱭
+z	ieng	zieng	attested	淨猙睜請繒驓䰝
+z	ing	zing	attested	阱夝穽婧情𩇕晴竫嶒鄫靚靜
+z	iong	ziong	gap	
+z	iung	ziung	gap	
+z	oeng	zoeng	attested	从孮悰淙慒綜樅潨磫錝蹤𣯨
+z	ong	zong	attested	宗倧從琮熧誴賨瘲縱豵鬃𢃏
+z	uaang	zuaang	gap	
+z	ueng	zueng	gap	
+z	ung	zung	attested	偬堫嵕揔曾猣椶㷓葼嵸䁓稯
+z	waang	zwaang	gap	
+z	waeng	zwaeng	gap	
+z	wang	zwang	gap	
+z	wueng	zwueng	gap	
+z	wung	zwung	gap	
+z	yang	zyang	gap	
+z	yeng	zyeng	gap	
+z	yeong	zyeong	gap	
+z	yng	zyng	gap	
+z	aay	zaay	attested	才宰渽裁載縡𣿐𦸜𨚵𩛥䵧
+z	aey	zaey	attested	再灾栽酨睵䏁纔𡿧𤆎𦬁
+z	ay	zay	attested	在材災哉烖財溨鼒𢦔𦳦䴭
+z	eoy	zeoy	gap	
+z	ey	zey	gap	
+z	uy	zuy	attested	最蕞𢃒𥳣𧎹
+z	waay	zwaay	gap	
+z	waey	zwaey	gap	
+z	way	zway	attested	夎慛摧綷槯𡱥𢃒
+z	wey	zwey	attested	洅崔祽辠嶊㠑𪓌
+z	wy	zwy	attested	捘脧晬罪嗺檇䘒
+z	y	zy	attested	夘字自兹垐姕虸厜恣秭梓㭰
+z	yay	zyay	gap	
+z	aaw	zaaw	attested	棗艁遭螬𢲵䐬𦯑
+z	aew	zaew	attested	嘈璪糟繰䄚𦵩䲃
+z	aw	zaw	attested	造漕藻鐰㡟𧎮𩫥
+z	eow	zeow	attested	皁繅躁竈𣩒
+z	ew	zew	attested	早槽褿醩趮㷮
+z	iaew	ziaew	gap	
+z	iaw	ziaw	gap	
+z	iew	ziew	attested	傮澡艚𣍘䏆
+z	iw	ziw	attested	蚤曹璅蓸薻
+z	oew	zoew	attested	奏掫陬緅㔌
+z	ow	zow	attested	走棷楱鯫𣠏䠫
+z	yeow	zyeow	gap	
+z	aei	zaei	gap	
+z	ai	zai	gap	
+z	i	zi	attested	子仔孖孜杍芓秄呰咨姿㧘耔
+z	uei	zuei	gap	
+z	waei	zwaei	gap	
+z	wai	zwai	gap	
+z	wi	zwi	attested	悴㭰惢萃瘁觜嗺嶉醉劑㷷噿
+z	aak	zaak	attested	怍昨柞迮秨莋葃鈼糳鑿𣫞䎰
+z	aek	zaek	gap	
+z	ak	zak	attested	作岝砟笮酢筰飵㘀𢂃㸲䋏𦁎
+z	ek	zek	attested	寂樍𠴫𡧯䚐
+z	eok	zeok	attested	勣績𡧘𪄸
+z	iaak	ziaak	gap	
+z	iak	ziak	attested	畟迹塉耤踖積藉䐚𨂢𩺀𪃹
+z	iek	ziek	attested	卽揤猎速稷簎襀蹟鯽㮨䃊
+z	ik	zik	attested	即垐借唧堲脊庴楖葃蝍跡膌
+z	iok	ziok	gap	
+z	iuk	ziuk	gap	
+z	oek	zoek	attested	族鎐蠈鏃鑿𣿐𧵪
+z	ok	zok	attested	傶錊𣪻
+z	uaak	zuaak	gap	
+z	uek	zuek	gap	
+z	uk	zuk	attested	則賊銼鰂鱡𠟭𠟻𦽒
+z	waak	zwaak	gap	
+z	waek	zwaek	gap	
+z	yeok	zyeok	gap	
+z	yk	zyk	gap	
+z	aach	zaach	attested	雀燋爝㩱
+z	ach	zach	attested	爵嚼皭𩰥䶂
+z	aech	zaech	gap	
+z	och	zoch	attested	足哫
+z	oech	zoech	attested	噈槭殧縬顣㗤𣤶䙘
+z	uch	zuch	attested	摵踧蹙蹴𠴫𣢰𥷛𦟠𧑙
+z	uech	zuech	gap	
+z	aat	zaat	attested	囋
+z	aet	zaet	gap	
+z	at	zat	attested	囐
+z	eot	zeot	attested	蕝𨼎𩯰
+z	et	zet	attested	尐絕𠯙
+z	iat	ziat	attested	堲揤蒺㑵𠬨𢪍䕙𧎿𧞩
+z	iet	ziet	attested	嫉節槉𠹋𡴺𢎛𤁢㸅𧾢𩯰
+z	it	zit	attested	岊唧疾楖愱楶蝍幯巀癤蠞㘍
+z	oet	zoet	attested	啐踤𣨛䱣
+z	ot	zot	gap	
+z	t	zt	gap	
+z	uet	zuet	gap	
+z	ut	zut	attested	卒捽㰵
+z	waet	zwaet	gap	
+z	wat	zwat	attested	拶柮撮繓攥𠛱㳨𤁢𨀨䰖
+z	woet	zwoet	attested	倅捽稡𪘧
+z	wot	zwot	attested	卒崪椊䚝𩩠
+z	yeot	zyeot	gap	
+z	yt	zyt	gap	
+z	aats	zaats	attested	㩵
+z	aets	zaets	gap	
+z	ats	zats	attested	巀
+z	eots	zeots	attested	㔢𢪍𣧖
+z	ets	zets	attested	蠽𧓷𪇲
+z	uts	zuts	attested	崒誶
+z	aap	zaap	gap	
+z	aep	zaep	gap	
+z	ap	zap	attested	帀迊嘁噆魳𢶍磼𠯗䍼䪞
+z	eop	zeop	attested	寁䈉
+z	ep	zep	attested	亼椄集楫箿蓻踕檝䁒𧚨
+z	iep	ziep	gap	
+z	ip	zip	attested	疌倢接睫葺潗誱鯜𠦫𥠋䌖
+z	oep	zoep	gap	
+z	op	zop	gap	
+z	p	zp	gap	
+z	yp	zyp	gap	
+z	av	zav	attested	沞韴雜雥𣤶䕹䞙𨅔䣟
+z	eov	zeov	attested	浹𣶏䀹
+z	ev	zev	attested	崨捷慹鏶𦺴
+z	iv	ziv	attested	咠婕湒菨㗱輯𠗉㠍㼪䕹
+z	ov	zov	gap	
+z	aenn	zaenn	attested	瓉灒饡𣧻𥂥
+z	ann	zann	attested	戔鄼讃𡳋㱚䏼
+z	enn	zenn	attested	揃湔葏翦賤𥰸𥳭
+z	eonn	zeonn	attested	俴帴媊煎戩踐𤷃
+z	onn	zonn	attested	𨚲僔嶟䔿蹲鐏
+z	aeyh	zaeyh	gap	
+z	ah	zah	gap	
+z	ayh	zayh	gap	
+z	emh	zemh	gap	
+z	eomh	zeomh	gap	
+z	ueh	zueh	gap	
+z	uh	zuh	attested	且咀怚沮苴蛆袓跙稵䃊𧽟
+z	ar	zar	gap	
+z	er	zer	gap	
+z	r	zr	gap	
+z		z	gap	
+z	a	za	attested	姐抯飷瘥褯藉謯躤㜘𣩈䤳䦈
+z	aa	zaa	attested	佐作虘袏蒫蔖艖齹𣩈㽨䠡䰈
+z	aae	zaae	gap	
+z	ae	zae	attested	左嵳瘥醝鹺躦𠡃㝾𥰭䑘䣜𪘓
+z	ao	zao	attested	劋㡑
+z	au	zau	attested	㭂湫𧂈
+z	e	ze	attested	祭際穄穧鰶㦣𩯷
+z	eo	zeo	attested	怚借罝唶袓嗟蒫㚗𧨁䣠𨲠
+z	eou	zeou	attested	茮菬勦劁漅撨潐膘樵燋膲蕉
+z	eu	zeu	attested	椒焦僬誚噍嶕憔趡蟭譙藮顦
+z	ia	zia	gap	
+z	iaeu	ziaeu	gap	
+z	iau	ziau	gap	
+z	ie	zie	gap	
+z	ieu	zieu	gap	
+z	iou	ziou	gap	
+z	iu	ziu	gap	
+z	o	zo	attested	伹作阼祚租秨組飵蒩駔𣨐𧃘
+z	oe	zoe	attested	徂殂珇胙祖粗觕䔃靻麆𧇣䢐
+z	oeu	zoeu	attested	酒逎啾媨㥢揂湫揫煪遒鷲䎿
+z	ou	zou	attested	酋就崷愀僦㠇蝤殧鮂鰌𣟼䅢
+z	u	zu	attested	足埾娵掫諏鄹
+z	ua	zua	attested	侳𡎬𩛠
+z	uae	zuae	gap	
+z	ue	zue	attested	㨹蕝𧑎
+z	ueo	zueo	gap	
+z	uu	zuu	attested	陬嗺緅聚㖩𡸨
+z	wa	zwa	attested	坐侳挫㭫痤睉
+z	wae	zwae	attested	夎座矬硰銼𡋲
+z	yeo	zyeo	gap	
+z	yeou	zyeou	gap	

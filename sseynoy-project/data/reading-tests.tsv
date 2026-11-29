@@ -1,0 +1,61 @@
+test_id	characters	readings	notes
+velar_nasal	東 冬 鍾 江 陽 唐 庚 耕 清 青 蒸 登	dung dong zhong gang yang daeng gaang gang cing ceng joeng dung	Explicit representative rime test
+velar_checked	屋 沃 燭 覺 藥 鐸 陌 麥 昔 錫 職 德	uk ok zhoch gak yak daek maak mach siak sek zhik duk	Explicit representative rime test
+labial_nasal	侵 覃 談 鹽 添 咸	cim daam daam yim tim heom	Explicit paired test
+labial_checked	緝 合 盍 葉 帖 洽	cep haep haep yiv tep heop	Explicit paired test
+dental_nasal	山 先 仙 真 文 元	shaan sin seon zhian mun von	Explicit paired test
+dental_checked	黠 屑 薛 質 物 月	haet siat seot zhit mut wat	Explicit paired test
+open_stop	支 脂 之 微	zhi zhi shé mey	Explicit
+open_yu	魚 虞 模	ueh u moe	Explicit
+open_xie	齊 佳 皆 灰 咍	zy gaay guy hway hay	Explicit
+open_xiao	蕭 宵 肴 豪	sao siu hiaew haew	Explicit
+open_guo	歌 戈	gaa gwa	Explicit
+open_jia	麻	ma	Explicit
+open_liu	尤 侯 幽	yiu hoew eu	Explicit
+initial_labial	幫 滂 並 明	bang paeng byéong myng	Explicit
+initial_light_labial	非 敷 奉 微	fey fu bóeng mey	Explicit
+initial_dental	端 透 定 泥	dwan tòw dèng ni	Explicit
+initial_retroflex	知 徹 澄 娘	zhi chets jeng nhang	Explicit
+initial_velar	見 溪 群 疑	gìn ky guen y	Explicit
+initial_sibilant	精 清 從 心 邪	jing cing zong sim xae	Explicit
+initial_retroflex_sibilant	照 穿 床 審 禪	zhèu chuen sang shím sen	Explicit
+initial_throat	影 曉 匣 喻	yáang hiáu haep yuù	Explicit
+initial_liquid	來 日	lay rit	Explicit
+controlled_labial	巴 怕 爬	ba pàa bae	Explicit
+controlled_dental	多 拖 駝	daa tàe dae	Explicit
+controlled_velar	哥 科 何	gaa kwa ka	Explicit
+controlled_affricates	精 清 情	jing cing zing	Explicit
+controlled_fricatives	心 尋 深	sim xim shim	Explicit
+controlled_tone_register	東 同 董 動 凍 洞	dung dueng dúng dúeng dùng dùeng	Earlier 洞 variant
+controlled_checked	百 白 伯 迫	baak baek baak baak	Explicit
+controlled_labiodental	方 芳 防 房	fang fang faeng faang	Explicit
+voicing_labial	賓 貧	bin byn	Explicit
+voicing_dental	丁 庭	deng deong	Explicit
+voicing_velar	斤 勤	gun guen	Explicit
+voicing_aw	刀 桃	daw daew	Explicit
+sonorant_1	東 同 農	dung dueng noeng	Explicit
+sonorant_2	刀 桃 勞	daw daew lew	Explicit
+sonorant_3	丁 庭 寧	deng deong neng	Explicit
+sonorant_4	賓 貧 民	bin byn min	Explicit
+sonorant_5	都 徒 奴	do dou nu	Explicit
+sonorant_6	干 寒 蘭	gan haen laen	Explicit
+sonorant_7	甘 含 男	gam haem naam	Explicit
+sonorant_8	光 黃 王	gwang hwaeng vang	Explicit
+sonorant_unaligned	方 房 亡	faeng faang	Only two readings for three characters; do not align automatically
+series_qing	青 清 情 晴 精 靖 靜 請	ceng cing zing zing jing ziáng zíng cíng	Explicit
+series_dong	東 同 銅 桐 棟 凍 洞	dung dueng dueng dueng dùng dùng dueng	Later 洞 variant
+series_fang	方 芳 防 房 訪 放 仿	fang fang faeng faang fàng fàng fáng	Explicit
+series_ma_unaligned	馬 媽 麻 罵 碼 瑪	mé mó ma màa má	Five responses for six requested characters; do not assume alignment without confirmation
+numerals	一 二 三 四 五 六 七 八 九 十 百 千 萬 億 兆	it nìr sam sàe ó liuk cit baat gíw shov baak cin màen iek zhéow	Explicit
+stems	甲 乙 丙 丁 戊 己 庚 辛 壬 癸	gaap it báang deng mòew gí gaang sin reom gwí	Explicit
+branches	子 丑 寅 卯 辰 巳 午 未 申 酉 戌 亥	zí chóu yin miáew sin yí óe mèy shin yiú suet háey	Explicit
+cardinal	東 西 南 北 中	dung sy nam buk cheng	Explicit
+nature	日 月 星 辰 風 雨 雲 雪 雷 電 霜 露	rit wat seng sin fung ú uen set lay dỳn shang lòe	Explicit
+codas_velar	木 目 莫 幕 睦	much muk mak mach much	Explicit
+codas_labial	十 拾 濕 習 襲	shov sev ship xep xip	Explicit
+codas_dental	熱 列 烈 裂 劣	ret let lets let lets	Explicit
+rhotic	兒 耳 二 爾 而	ar ér nìr ýr yr	Explicit
+nasal_markers	嚴 岩 巖 鹽 炎	eomh aam aam yim yem	Explicit
+vowel_contrasts	音 陰 淫 吟 飲	im ym yim im ým	Explicit
+nasal_doubling	言 焉 煙 延 燕	ann yen in yan in	Explicit
+latest	皇 帝 君 臣 爵 侯 冠 袍 玉 珠 寶 璧 瑞 祥 吉 祿 壽 乾 坤 陽 卦 符 災 禍 祉 祐 節 儉 毅 恆 謹 慎 寂 寞 孤 寡 荒 廢 興 隆 盛 衰 離 聚 散 逢 遇 迎 返 逃 追 贈 獻 賜 賞 謝 探 緩 鬧 麗 俗 樸 圓 扁 尖 鈍 厚 薄 輕 軟 硬 堅 寬 窄 疏 疲 倦 困 忙 閒 眠	hwaeng dì gun sin zach hoew gwan baew och zhuu béow bek sùei xang get luk sòeu gan kwon yang gwàay fue zay hwáe chí yòu ziet géom èy hueng gún sìn zek mak goe gwá hwang fày hing liung sieng shwi li zuú sán boeng ùe aang fén daew zhwi zùng hiàn sì sháng xà tam hwáen nhèw ly xoch pak veon pen zim dùn hòew faek king rúen àng gin kwan zhaak shuh by gùeon kwòn mang gaan min	Explicit final corrected list

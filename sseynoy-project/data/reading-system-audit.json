@@ -1,0 +1,41 @@
+{
+  "id": "creator-2026-11-25",
+  "checkedOn": "2026-11-26",
+  "source": "https://anamdong.github.io/sseynoydict/",
+  "characterCount": 20434,
+  "readingCount": 26316,
+  "liveOverrideCharacters": 6521,
+  "enactedOverrideCharacters": 7812,
+  "inventoryMatch": {
+    "actual": 2256,
+    "expected": 2256,
+    "extra": [],
+    "missing": []
+  },
+  "creatorCorrections": {
+    "鞋": "haey",
+    "害": "hàei",
+    "所": "só"
+  },
+  "pronounCorrections": {
+    "我": {
+      "tsòi": "soi"
+    },
+    "汝": {
+      "zzhi": "je"
+    }
+  },
+  "quarantinedSupplementalReadings": [
+    {
+      "character": "碎",
+      "reading": "tsòi",
+      "reason": "Obsolete supplemental form; no replacement inferred"
+    }
+  ],
+  "handoffSha256": "9843457bd230add0220d11edb7323a1ea3642e0c8c393d00523c73d5af54d28c",
+  "fingerprints": {
+    "dictionary-core.js": "d0b165c66aaac212581a9ca44400b4cc08da641aac57fb56dd24a00ac66c23f6",
+    "frequency-reading-overrides.js": "bd893eb9703317bd50e03b7e95735524cca64be27945549be132715b135a46d5",
+    "Kuankhiunn0704.txt.js": "53f3c7f46e29cd02dc9fbd66ef51547a647b45257747c53763a3abeb13c8c0bf"
+  }
+}

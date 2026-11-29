@@ -1,0 +1,99 @@
+english	sseynoy	status
+My house	tsèk ga	explicit
+Your father	zzhek fú	explicit
+His book	ydek shuh	explicit
+John's house	John gàa ga	explicit
+The dog's water	kuín gàa coy	explicit
+This book is mine.	Ca shuh vi tsòi gàa (yeo)	explicit
+I have a book.	Tsòi yóu it-gueon shuh (yeo). / Tsòi yóu it-gàa shuh (yeo).	explicit
+I don't know.	Tsòi zhi'ng (shé). / Tsòi fue zhi shé.	explicit
+What are you doing?	Zzhi oe vi ka keo?	explicit
+Where are you going?	Zzhi oe xàng kachúh keo?	explicit
+Have you eaten yet?	Zzhi shik fàen yí'ng?	explicit
+I'm going home.	Tsòi oe gweyga shé cheng.	explicit
+I like you.	Tsòi hàw zzhi.	explicit
+This is my book.	Ca vi tsèk shuh.	explicit
+Give me some water.	Gip tsòi sah coy.	explicit
+I don't want to go.	Tsòi fue yok xàng	explicit
+See you tomorrow.	Myngrit gìn.	explicit
+I know.	tsòi zhi.	explicit
+I don't know.	tsòi zhi'ng.	explicit
+I knew.	tsòi ýzin zhi shé.	explicit
+I didn't know.	tsòi ýzin zhi'ng shé.	explicit
+I haven't eaten yet.	tsòi mèy shik.	explicit
+I am not eating.	tsòi oe'ng shik.	explicit
+I have eaten before.	tsòi zung shik'gwa shé.	explicit
+I am no longer eating.	tsòi gé fue zàey shik.	explicit
+Don't eat this.	mut shik ca.	explicit
+I can't eat this.	tsòi fue nay (nung) shik ca.	explicit
+The person who likes me.	Hàw tsòi shé rin	explicit
+The dog that I saw yesterday.	Tsòi zaakrit shúh gìn shé kuín	explicit
+The book that you bought.	Zzhi shúh máay shé shuh	explicit
+The food that I am eating.	Tsòi shúh oe sik shé shikmut	explicit
+The house where I live.	Tsòi shúh zhùu shé ga	explicit
+The woman whose father is a teacher.	Gy fú vi gawshy shé nhúrin.	explicit
+The person who gave me this book.	Gip tsòi ca shuh shé rin.	explicit
+The book is on the table.	Shuh oe zhak sàng.	explicit
+The dog is under the table.	Kuín oe zhak hàe.	explicit
+There is a tree behind the house.	Ga hòew yóu it-gàa much.	explicit
+He is standing next to me.	Y lip oe tsèk byeng	explicit
+I came from Japan.	Tsòi lay zỳ Ritfón. / Tsòi zỳ Ritfón lay.	explicit
+I am going to China.	Tsòi oe xàng Chengguk.	explicit
+He walked into the room.	Y bòe rip shit.	explicit
+She took the book out of the bag.	Y cú chut shuh zỳ dàay cheng / Y zỳ dàay cheng cú chut shuh.	explicit
+I finished eating.	Tsòi shik bet shé yí.	explicit
+I ate too much.	Tsòi shik gwàdaa.	explicit
+I broke the cup.	Tsòi dáangfà fay yí.	explicit
+The cup broke.	Fay fà yí.	explicit
+I cannot open the door.	Tsòi fue nung kay moen.	explicit
+I opened the door.	Tsòi kay moen yí.	explicit
+I went to buy food.	Tsòi xàng máay shikmut.	explicit
+Come and see.	Lay yr gìn. / Lay gìn.	explicit
+Take this book home.	Zàang ca shuh yr gweyga.	explicit
+I heard him singing.	Tsòi ting y chànggaa.	explicit
+I saw her enter the house.	Tsòi gìn y rip ga.	explicit
+He is tall.	Y gaw.	explicit
+He is taller than me.	Y gaw oe tsòi.	explicit
+He is as tall as me.	Y yu tsòi dueng gaw.	explicit
+He is the tallest.	Y zùy gaw.	explicit
+This is too expensive.	Ca gwà gwèy.	explicit
+This is not big enough.	Ca fue zoch dàe	explicit
+I understand a little.	Tsòi liak háey.	explicit
+The more I read, the more I understand.	Tsòi yúu duek yúu háey. / Tsòi duek shé yúu daa, háey yik yúu myng.	explicit
+A dog	it-gàa kuín	accepted
+The dog	kuín	accepted
+Dogs in general	kuín	accepted
+Some dogs	sah kuín	accepted
+A certain dog	gàa kuín	explicit
+This dog	ca kuín	accepted
+That dog	na kuín	explicit
+Another dog	biet gàa kuín	explicit
+Every dog	máy gàa kuín	explicit
+Any dog	rimka kuín	explicit
+If you come, I will go.	Rae zzhi lay, tsòi zuk xàng.	accepted_batch
+If it rains, I won't go.	Rae hàe úe, tsòi zuk fue xàng.	accepted_batch
+Although he is young, he is intelligent.	Swi y nien'iù, gach chungmyng.	accepted_batch
+I didn't go because I was tired.	Tsòi yin by yr fue xàng.	accepted_batch
+I think he is right.	Tsòi ývi y sí.	accepted_batch
+I hope you will come.	Tsòi hywang zzhi lay.	accepted_batch
+I know that he likes me.	Tsòi zhi y hàw tsòi.	accepted_batch
+He said that he was tired.	Y vet y by.	accepted_batch
+I want you to go.	Tsòi yok zzhi xàng.	accepted_batch
+I made him eat.	Tsòi shí y shik.	accepted_batch
+I let him go home.	Tsòi yúng y gweyga.	accepted_batch
+The dog was bitten by another dog.	Kuín bỳ iaw oe ta kuín.	explicit
+You should study.	Zzhi ýng haek.	accepted_batch
+You must study.	Zzhi su haek.	explicit
+You may go.	Zzhi káa xàng.	accepted_batch
+He might come tomorrow.	Y huek myngrit lay.	accepted_batch
+I would rather stay here.	Tsòi neng lèou oe cachúh.	explicit
+Wait until I return.	dáey tsòi gwey.	explicit
+Wash your hands before eating.	Shik zin sý zzhek shóu	explicit
+After eating, I went home.	Shik bet hòew, tsòi gweyga yí.	accepted_batch
+Yes	ren	explicit
+No	bóu	explicit
+People	rindáy	accepted
+Dogs	kuíndáy	accepted
+My house	tsòi dek ga	accepted
+Be eating	oe shik	accepted
+Be in the process of eating	shik shé cheng	accepted

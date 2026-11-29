@@ -1,0 +1,149 @@
+form	english_gloss	status
+tsòi	I/me	contextual_gloss
+zzhi	you (singular)	contextual_gloss
+y	he/she; third person	contextual_gloss
+tsòidáy	we	contextual_gloss
+zzhidáy	you (plural)	contextual_gloss
+ydáy	they	contextual_gloss
+tsèk	my	contextual_gloss
+zzhek	your (singular)	contextual_gloss
+ydek	his/her	contextual_gloss
+tsòidáydek	our	contextual_gloss
+zzhidáydek	your (plural)	contextual_gloss
+ydáydek	their	contextual_gloss
+-dáy	plural	contextual_gloss
+-dek	genitive	contextual_gloss
+-ek	proposed reduced genitive ending	creator_proposed_analysis
+gàa	general classifier; indefinite marker; possessive linker	contextual_gloss
+it	one	contextual_gloss
+gueon	book classifier	contextual_gloss
+sah	some	contextual_gloss
+ca	this	contextual_gloss
+na	that	contextual_gloss
+biet	other	contextual_gloss
+máy	every	contextual_gloss
+rimka	any	contextual_gloss
+ta	other (passive example)	contextual_gloss
+rin	person	contextual_gloss
+kuín	dog	contextual_gloss
+ga	house/home	contextual_gloss
+shuh	book	contextual_gloss
+fú	father	contextual_gloss
+coy	water	contextual_gloss
+fàen	rice/meal (eating question)	contextual_gloss
+shikmut	food	contextual_gloss
+nhúrin	woman	contextual_gloss
+gawshy	teacher	contextual_gloss
+zhak	table	contextual_gloss
+much	tree	contextual_gloss
+shit	room	contextual_gloss
+dàay	bag	contextual_gloss
+fay	cup	contextual_gloss
+moen	door	contextual_gloss
+shóu	hand	contextual_gloss
+Ritfón	Japan	contextual_gloss
+Chengguk	China	contextual_gloss
+zaakrit	yesterday	contextual_gloss
+myngrit	tomorrow	contextual_gloss
+ýzin	formerly/before	contextual_gloss
+zhi	know	contextual_gloss
+zhi'ng	not know	contextual_gloss
+hàw	like	contextual_gloss
+vi	be/do (context-dependent)	contextual_gloss
+yóu	have/exist	contextual_gloss
+shik	eat	contextual_gloss
+sik	eat (exact relative clause spelling; relationship to shik unresolved)	contextual_gloss
+gip	give	contextual_gloss
+xàng	go/toward	contextual_gloss
+lay	come	contextual_gloss
+gweyga	go home	contextual_gloss
+gwey	return	contextual_gloss
+lip	stand	contextual_gloss
+bòe	walk	contextual_gloss
+rip	enter	contextual_gloss
+chut	out/exit	contextual_gloss
+cú	take	contextual_gloss
+zàang	take/bring	contextual_gloss
+bet	finish	contextual_gloss
+dáangfà	break (transitive)	contextual_gloss
+fà	break (intransitive)	contextual_gloss
+kay	open	contextual_gloss
+máay	buy	contextual_gloss
+gìn	see	contextual_gloss
+ting	hear	contextual_gloss
+chànggaa	sing	contextual_gloss
+zhùu	live/reside	contextual_gloss
+duek	read	contextual_gloss
+háey	understand	contextual_gloss
+iaw	bite	contextual_gloss
+haek	study	contextual_gloss
+lèou	stay	contextual_gloss
+dáey	wait	contextual_gloss
+sý	wash	contextual_gloss
+gaw	tall	contextual_gloss
+gwèy	expensive	contextual_gloss
+dàe	big	contextual_gloss
+gwàdaa	too much	contextual_gloss
+gwà	excessive	contextual_gloss
+zoch	enough	contextual_gloss
+liak	a little	contextual_gloss
+zùy	most	contextual_gloss
+yúu	increasingly	contextual_gloss
+dueng	same/equal	contextual_gloss
+myng	understanding/clear (contextual)	contextual_gloss
+daa	much/many	contextual_gloss
+by	tired	batch_accepted_contextual_gloss
+sí	right/correct	batch_accepted_contextual_gloss
+nien'iù	young	batch_accepted_contextual_gloss
+chungmyng	intelligent	batch_accepted_contextual_gloss
+nay	can	contextual_gloss
+nung	can	contextual_gloss
+fut	not	contextual_gloss
+fue	not (variant of fut)	contextual_gloss
+'ng	negative contraction	contextual_gloss
+mèy	not yet	contextual_gloss
+mut	do not	contextual_gloss
+yí	completed/already	contextual_gloss
+zung	previous experience	contextual_gloss
+'gwa	experiential marker	contextual_gloss
+gé	already	contextual_gloss
+zàey	again/continuation (contextual)	contextual_gloss
+oe	locative; progressive	contextual_gloss
+oe'ng	negative progressive	contextual_gloss
+shé	attributive/relative; sentence-final in examples	contextual_gloss
+shúh	non-subject relative marker	contextual_gloss
+cheng	inside; in-process construction	contextual_gloss
+sàng	above/on	contextual_gloss
+hàe	below/under	contextual_gloss
+hòew	behind/after	contextual_gloss
+byeng	beside	contextual_gloss
+zỳ	from	contextual_gloss
+kachúh	where	contextual_gloss
+cachúh	here	contextual_gloss
+ka	what	contextual_gloss
+keo	question particle	contextual_gloss
+yeo	optional sentence-final particle	contextual_gloss
+ren	yes	contextual_gloss
+bóu	no	contextual_gloss
+gy	possessive in relative clause	contextual_gloss
+yu	with/and	contextual_gloss
+yr	conjunction	contextual_gloss
+bỳ	passive marker	contextual_gloss
+káa	may	contextual_gloss
+ýng	should	batch_accepted_contextual_gloss
+su	must	contextual_gloss
+huek	might	batch_accepted_contextual_gloss
+yok	want	contextual_gloss
+neng	would rather	contextual_gloss
+rae	if	batch_accepted_contextual_gloss
+zuk	then	batch_accepted_contextual_gloss
+swi	although	batch_accepted_contextual_gloss
+gach	yet/however	batch_accepted_contextual_gloss
+yin	because	batch_accepted_contextual_gloss
+vet	say	batch_accepted_contextual_gloss
+ývi	think	batch_accepted_contextual_gloss
+hywang	hope	batch_accepted_contextual_gloss
+shí	cause/make	batch_accepted_contextual_gloss
+yúng	let	batch_accepted_contextual_gloss
+zin	before	contextual_gloss
+yik	also	contextual_gloss

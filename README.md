@@ -1,13 +1,57 @@
 # Learn Sseynoy
 
-A browser-based Sseynoy language-learning app with guided lessons, sentence building, conversations, reading practice, and an integrated English word-gloss popup.
+A self-contained static learning site. Open `index.html` directly, or serve this folder with a local HTTP server. No backend or build step is needed to use the supplied files.
 
-## Website
+## Course and proposal preview
 
-[Open Learn Sseynoy](https://anamdong.github.io/learn_sseynoy/)
+- **Original core:** 14 units and 37 short lessons. The old quantified-water model is superseded by the creator’s later judgment; its exercise slot now uses an approved cup request.
+- **Expansion review status:** 40 approved sentences, 2 request revisions, and 36 not yet reviewed, across 13 units / 26 short lessons.
+- Six fully approved expansion units appear in the regular learning path. Approved sentences in the partly reviewed requests unit are also available to ordinary practice and search. Seven partly/unreviewed units remain in the optional preview.
+- The two repaired requests omit sah with mass coy/zhae, but their complete new wording is still proposed. The creator’s comments and the original wording remain available in the review evidence.
+- Core models, stable IDs, XP, and completed-unit progress are preserved. Older saved questions containing a retired model are refreshed using the approved replacement.
+- Each short lesson moves from a goal and models to comprehension, sentence building, and recall. **Save & leave** preserves unsubmitted work and whether assistance was used.
+- The responsive interface and its sources are explained in `interface-design.html`.
 
-## Current content
+## Review the new language
 
-This release uses the creator-confirmed 2026-11-25 readings and examples, including the non-subject relative marker **所 só**. It includes 14 learning units, four conversation practices, three readings, progress tracking, and mobile layouts.
+Open `curriculum-review.html`. Each expansion sentence includes grammar-frame examples and lexical evidence. Pending sentences have review questions; imported approvals are labeled integrated. The page starts at the first unit that still needs review. The four new Sino-derived noun candidates are checked against the current character system; their independent lexical use and register remain proposals.
 
-The app is static and runs directly from the repository through GitHub Pages.
+Edit a sentence or meaning, add comments, and mark it approved, needing revision, or rejected. Decisions persist in this browser. **Export review file** saves portable JSON; an earlier file can be imported. An edit to an approved sentence reopens its review. New local decisions do not silently alter the teaching dataset; return the exported file for integration. The current sentence pack is `expansion-review.json`. Both returned reviews are preserved and integrated. Current status: 40 approved, 2 needing revision, 36 pending.
+
+## Character readings
+
+The library contains **20,434 characters and 26,316 listed Sino/colloquial readings**, including supported aliases. It uses the complete character source and reading engine with the later **7,812-character approved override map**, installed before conversion. The public site's retrieved map has 6,521 character keys and predates the supplied handoff.
+
+The complete Sino inventory reproduces all 2,256 attested tone-neutral combinations in the approved handoff. The export preserves tones, polyphony, and explicit creator corrections, including **所 só** and modern **soi/je**. A character reading never automatically replaces an attested colloquial word. `reading-system.html`, the current character TSV, and the JSON audit explain the sources and their precedence.
+
+## Preview
+
+From the full package root:
+
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1 --directory app
+```
+
+Open http://127.0.0.1:8765/ . These are local files; no publishing is implied.
+
+## Verification and rebuilding
+
+From the full workspace, with Playwright and a compatible browser:
+
+```sh
+node app/tests/learning.cjs
+```
+
+`PLAYWRIGHT_MODULE` may name an installed module path; `CHROME_PATH` may name a Chrome executable. The suite covers the original course, schedule behavior, the complete reading export independently recomputed from source, every proposed lesson and activity, preview isolation, pause/resume, creator-review export/import, source links, and layouts at 320, 390, 768, and 1280 pixels.
+
+The full workspace also contains source snapshots, immutable upstream handoffs, `curriculum/expansion.json`, and build scripts. Rebuild in order:
+
+```sh
+node scripts/build_readings.cjs
+node scripts/build_expansion.cjs
+python3 scripts/build_about.py
+```
+
+The downloadable app uses already generated bundles and does not require these development sources at runtime.
+
+To integrate a returned human review in the full workspace, run `node scripts/import_review.cjs /path/to/Sseynoy-Curriculum-Review.json`, then rebuild the expansion. The importer validates every ID/baseline, preserves the exact input with its SHA-256 in `curriculum/reviews/`, and promotes only records explicitly marked approved and retains revision feedback. Structured repairs are proposals until separately approved. Pending records do not revoke or create approvals.

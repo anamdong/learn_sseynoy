@@ -1,3 +1,5 @@
+> Later creator judgments supersede the old mass-noun request. See [Creator review corrections](sseynoy-project/CREATOR_REVIEW_CORRECTIONS.md).
+
 # Sseynoy (胡語): descriptive grammar and linguistic reference
 
 **Current specification — 21 November 2026 (2026-11-21).** This is the current Codex handoff for the constructed Sinitic language Sseynoy. It incorporates the creator's phonetic annotations and grammatical responses after the earlier 19 November dossier. The earlier report is preserved in `legacy/REFERENCE-2026-11-19.md` for historical character-reading surveys and source history, not as the current grammar. Read `AGENTS.md` before generating language data.
@@ -164,7 +166,7 @@ Prenominal inflected pronoun: sek ga, jek fú, ydek shuh. Free pronoun + dek als
 
 ## 4. Clause structure and predicate types (句法)
 
-Basic order SVO: Soi hàw je. (I like you.) Intransitive SV: Fay fà yí. Property predicates need no overt copula: Y gaw. (He is tall.) Nominal identity uses vi: Ca vi sek shuh. Subject may be omitted when recoverable: Myngrit gìn. (See you tomorrow.) Imperative omits subject: Gip soi sah coy. Recipient precedes theme in attested double-object construction. No obligatory person/number inflection is shown. Adjective position outside predicates is inferred, not extensively elicited.
+Basic order SVO: Soi hàw je. (I like you.) Intransitive SV: Fay fà yí. Property predicates need no overt copula: Y gaw. (He is tall.) Nominal identity uses vi: Ca vi sek shuh. Subject may be omitted when recoverable: Myngrit gìn. (See you tomorrow.) Imperative omits subject: Gip soi na fay. (Give me that cup; later creator-approved example.) Recipient precedes theme in attested double-object construction. No obligatory person/number inflection is shown. Adjective position outside predicates is inferred, not extensively elicited.
 
 ## 5. Tense, aspect and negation (時制・相・否定)
 

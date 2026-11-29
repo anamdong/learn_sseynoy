@@ -1,0 +1,18 @@
+'use strict';
+// Core-course notes analyze documented examples. Proposed additions live in sseynoy-expansion.js.
+const CURRICULUM=[
+ {goal:'Introduce people, say whose something is, and exchange a first reply.',notice:'soi is I/me and je is you. Before a possession, use sek for my and jek for your. The same pronouns work as subjects and objects.',anchor:'grammar'},
+ {goal:'Identify an owner and talk about a book.',notice:'A named owner comes before gàa and the noun. A number comes before a classifier: it-gueon shuh or it-gàa shuh. The short pronoun possessives follow their own pattern.',anchor:'grammar'},
+ {goal:'Ask about an activity or destination and make a simple request.',notice:'Keep question words in place and look for keo at the end. In a request with gip, the person receiving something comes before the thing.',anchor:'clause'},
+ {goal:'Distinguish not yet, no longer, and previous experience.',notice:"Time and viewpoint are expressed with separate words. mèy means not yet; zung … 'gwa describes experience. Learn negative contractions with their whole phrase.",anchor:'aspect'},
+ {goal:'Identify a person or object using a relative clause.',notice:'The description comes before shé and the noun. Compare the subject relative with object and location relatives, which contain só before the predicate.',anchor:'relatives'},
+ {goal:'Locate an object and describe where someone moves.',notice:'In a location, oe introduces the landmark and a spatial term follows it. Some source phrases can occur before or after the verb; learn the supplied alternatives.',anchor:'clause'},
+ {goal:'Describe an action, its result, and a sequence of events.',notice:'Notice where the result appears, and which participant performs the action. yí presents completion in these models. Compare an action on something with a change it undergoes.',anchor:'clause'},
+ {goal:'Compare people and express a degree of understanding.',notice:'A property can be a predicate without vi. Compare gaw, gaw oe …, and yu … dueng gaw. These patterns express different comparisons.',anchor:'comparison'},
+ {goal:'Choose which dog you mean: this, another, every, or any.',notice:'Words before kuín change its reference. Some determiner patterns include gàa; a bare noun can also have a definite or generic reading.',anchor:'grammar'},
+ {goal:'Understand plans, instructions, and who did what to whom.',notice:'Modal words precede the action. Preserve the whole model when the pattern is unfamiliar, especially the patient-first passive. Corrected vocabulary appears in context.',anchor:'clause'},
+ {goal:'Make a book the topic and describe placing it on a table.',notice:'Front the book as the topic in Ca shuh, … . The zàang pattern puts the affected book before fàng; ordinary verb–object order is also possible.',anchor:'new-patterns'},
+ {goal:'Say oneself, each other, and for someone.',notice:'zỳgí is the reflexive object here. sang comes before the verb for the reciprocal meaning. Falling-tone vì introduces the beneficiary; level vi has a different function.',anchor:'new-patterns'},
+ {goal:'Report information, recall a past habit, and describe repetition.',notice:'mun shet frames reported information. ýzin sets past reference, and máy rit expresses frequency. Kàn kàn and Zàey kàn zàey kàn differ in the kind of repetition they express.',anchor:'new-patterns'},
+ {goal:'Distinguish not wanting an event from wanting its non-occurrence.',notice:'Keep the participants fixed and move fue: before yok it negates wanting; before lay it negates coming. Not wanting everyone to come does not mean wanting nobody to come.',anchor:'new-patterns'}
+];

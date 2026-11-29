@@ -1,0 +1,4288 @@
+{
+  "version": "expansion-1",
+  "status": "partially_creator_approved",
+  "reviewSummary": {
+    "approved": 40,
+    "pending": 36,
+    "revise": 2
+  },
+  "lexicon": [
+    {
+      "form": "zhae",
+      "character": "茶",
+      "english_gloss": "tea",
+      "stratum": "sino",
+      "usage_status": "creator_approved_in_context",
+      "reading_system": "creator-2026-11-25",
+      "reading_source": "sseynoy-project/data/current-character-readings.tsv#茶",
+      "approved_contexts": [
+        "p02-05",
+        "p02-06"
+      ]
+    },
+    {
+      "form": "shaan",
+      "character": "山",
+      "english_gloss": "mountain",
+      "stratum": "sino",
+      "usage_status": "proposed_noun_use",
+      "reading_system": "creator-2026-11-25",
+      "reading_source": "sseynoy-project/data/current-character-readings.tsv#山",
+      "approved_contexts": []
+    },
+    {
+      "form": "wat",
+      "character": "月",
+      "english_gloss": "moon",
+      "stratum": "sino",
+      "usage_status": "proposed_noun_use",
+      "reading_system": "creator-2026-11-25",
+      "reading_source": "sseynoy-project/data/current-character-readings.tsv#月",
+      "approved_contexts": []
+    },
+    {
+      "form": "seng",
+      "character": "星",
+      "english_gloss": "star",
+      "stratum": "sino",
+      "usage_status": "proposed_noun_use",
+      "reading_system": "creator-2026-11-25",
+      "reading_source": "sseynoy-project/data/current-character-readings.tsv#星",
+      "approved_contexts": []
+    }
+  ],
+  "corrections": {
+    "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+    "constraints": [
+      {
+        "id": "sah-mass-requests",
+        "quantifier": "sah",
+        "nouns": [
+          "coy",
+          "zhae"
+        ],
+        "scope": "reviewed water and tea requests",
+        "judgment": "sah cannot be used with these uncountable nouns in these contexts",
+        "review_ids": [
+          "p02-01",
+          "p02-02"
+        ]
+      }
+    ],
+    "retired_examples": {
+      "e14": {
+        "reason": "The later creator judgment rejects sah coy in water requests.",
+        "replacement": "p02-04"
+      }
+    },
+    "revision_candidates": {
+      "p02-01": {
+        "sseynoy": "Gip y coy.",
+        "english": "Give him/her some water.",
+        "note": "Assistant-proposed repair: remove sah. This complete replacement sentence still awaits creator approval."
+      },
+      "p02-02": {
+        "sseynoy": "Gip soi zhae.",
+        "english": "Give me some tea.",
+        "note": "Assistant-proposed repair: remove sah. This complete replacement sentence still awaits creator approval."
+      }
+    }
+  },
+  "units": [
+    {
+      "id": "ownership",
+      "title": "Whose things?",
+      "goal": "Identify an owner and say what someone has.",
+      "notice": "Use a possessive before the noun. For having something, use yóu plus a classifier phrase.",
+      "anchor": "grammar",
+      "prerequisites": [
+        0,
+        1
+      ],
+      "risk": "low",
+      "review_question": "Do the possessive and existential frames extend naturally to these noun/pronoun combinations?",
+      "examples": [
+        "p01-01",
+        "p01-02",
+        "p01-03",
+        "p01-04",
+        "p01-05",
+        "p01-06"
+      ],
+      "pattern_sources": [
+        "e0",
+        "e1",
+        "e2",
+        "e6",
+        "e13"
+      ],
+      "status": "creator_approved",
+      "approved_count": 6,
+      "pending_count": 0,
+      "description": "Identify an owner and say what someone has."
+    },
+    {
+      "id": "requests",
+      "title": "Tea, water & requests",
+      "goal": "Ask for something and talk about buying tea.",
+      "notice": "Place the recipient before the thing given. The creator has ruled out sah with mass coy and zhae in these requests. The two proposed repairs omit sah and still await approval.",
+      "anchor": "clause",
+      "prerequisites": [
+        1,
+        2
+      ],
+      "risk": "moderate",
+      "review_question": "Are the two revised requests with bare coy and zhae natural? The other four sentences in this unit have already been approved.",
+      "examples": [
+        "p02-01",
+        "p02-02",
+        "p02-03",
+        "p02-04",
+        "p02-05",
+        "p02-06"
+      ],
+      "pattern_sources": [
+        "e14",
+        "e15",
+        "g1125-5"
+      ],
+      "status": "partially_approved",
+      "approved_count": 4,
+      "pending_count": 2,
+      "description": "Ask for something and talk about buying tea."
+    },
+    {
+      "id": "completed",
+      "title": "What happened?",
+      "goal": "Describe completed actions with different participants.",
+      "notice": "Use the familiar subject–verb–object frame, with yí after the predicate. Keep the accents on máay and yí.",
+      "anchor": "aspect",
+      "prerequisites": [
+        3,
+        6
+      ],
+      "risk": "low",
+      "review_question": "Are yí and these bare objects natural in the stated completed-event contexts?",
+      "examples": [
+        "p03-01",
+        "p03-02",
+        "p03-03",
+        "p03-04",
+        "p03-05",
+        "p03-06"
+      ],
+      "pattern_sources": [
+        "e44",
+        "e47",
+        "g1125-5"
+      ],
+      "status": "creator_approved",
+      "approved_count": 6,
+      "pending_count": 0,
+      "description": "Describe completed actions with different participants."
+    },
+    {
+      "id": "ongoing",
+      "title": "Now, not yet & don’t",
+      "goal": "Contrast an ongoing action, an incomplete event, and a prohibition.",
+      "notice": "oe precedes an ongoing action; mèy means not yet. mut introduces a prohibition. Keep fue before yok when the wanting is negated.",
+      "anchor": "aspect",
+      "prerequisites": [
+        2,
+        3
+      ],
+      "risk": "moderate",
+      "review_question": "Can progressive oe and not-yet mèy combine with these verbs as proposed?",
+      "examples": [
+        "p04-01",
+        "p04-02",
+        "p04-03",
+        "p04-04",
+        "p04-05",
+        "p04-06"
+      ],
+      "pattern_sources": [
+        "e11",
+        "e21",
+        "e22",
+        "e25"
+      ],
+      "status": "creator_approved",
+      "approved_count": 6,
+      "pending_count": 0,
+      "description": "Contrast an ongoing action, an incomplete event, and a prohibition."
+    },
+    {
+      "id": "spatial",
+      "title": "Find it in the room",
+      "goal": "Locate a cup, a book, and a dog, then name a source.",
+      "notice": "A spatial phrase follows oe. Compare a located object with the landmark-first existential construction.",
+      "anchor": "clause",
+      "prerequisites": [
+        5
+      ],
+      "risk": "moderate",
+      "review_question": "Are ga hòew after oe and jek byeng natural spatial phrases in these contexts?",
+      "examples": [
+        "p05-01",
+        "p05-02",
+        "p05-03",
+        "p05-04",
+        "p05-05",
+        "p05-06"
+      ],
+      "pattern_sources": [
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38"
+      ],
+      "status": "creator_approved",
+      "approved_count": 6,
+      "pending_count": 0,
+      "description": "Locate a cup, a book, and a dog, then name a source."
+    },
+    {
+      "id": "relatives",
+      "title": "Which person or thing?",
+      "goal": "Identify a book, dog, house, person, or meal with a relative clause.",
+      "notice": "The relative comes before shé and its head noun. Non-subject relatives have só before the predicate; the eating relative retains the documented sik spelling.",
+      "anchor": "relatives",
+      "prerequisites": [
+        4
+      ],
+      "risk": "moderate",
+      "review_question": "Do the substituted arguments preserve the só contrast? Is fàen natural with sik in the relative?",
+      "examples": [
+        "p06-01",
+        "p06-02",
+        "p06-03",
+        "p06-04",
+        "p06-05",
+        "p06-06"
+      ],
+      "pattern_sources": [
+        "e27",
+        "e29",
+        "e30",
+        "e31",
+        "e33"
+      ],
+      "status": "creator_approved",
+      "approved_count": 6,
+      "pending_count": 0,
+      "description": "Identify a book, dog, house, person, or meal with a relative clause."
+    },
+    {
+      "id": "degree",
+      "title": "Make a comparison",
+      "goal": "Compare height and express excess or insufficiency.",
+      "notice": "Compare adjective + oe + standard with yu … dueng + adjective. zùy makes a superlative; fue zoch expresses insufficiency.",
+      "anchor": "comparison",
+      "prerequisites": [
+        7
+      ],
+      "risk": "low",
+      "review_question": "Do the comparison frames and fue zoch generalize to these participants and predicates?",
+      "examples": [
+        "p07-01",
+        "p07-02",
+        "p07-03",
+        "p07-04",
+        "p07-05",
+        "p07-06"
+      ],
+      "pattern_sources": [
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58"
+      ],
+      "status": "creator_approved",
+      "approved_count": 6,
+      "pending_count": 0,
+      "description": "Compare height and express excess or insufficiency."
+    },
+    {
+      "id": "topic-placement",
+      "title": "A book in focus",
+      "goal": "Shift a topic and describe putting a book or cup down.",
+      "notice": "Keep the topic outside the following comment. In placement, compare the ordinary order with zàang + affected object before fàng.",
+      "anchor": "new-patterns",
+      "prerequisites": [
+        10
+      ],
+      "risk": "moderate",
+      "review_question": "Does topic-fronting allow these demonstratives and subjects? Does zàang extend naturally to fay?",
+      "examples": [
+        "p08-01",
+        "p08-02",
+        "p08-03",
+        "p08-04",
+        "p08-05",
+        "p08-06"
+      ],
+      "pattern_sources": [
+        "g1125-0",
+        "g1125-1",
+        "g1125-2"
+      ],
+      "status": "awaiting_creator_review",
+      "approved_count": 0,
+      "pending_count": 6,
+      "description": "Shift a topic and describe putting a book or cup down."
+    },
+    {
+      "id": "relationships",
+      "title": "Me, you & each other",
+      "goal": "Distinguish another person, oneself, and each other.",
+      "notice": "Compare a personal object with zỳgí. sang is preverbal in the reciprocal construction.",
+      "anchor": "new-patterns",
+      "prerequisites": [
+        0,
+        11
+      ],
+      "risk": "moderate",
+      "review_question": "Does zỳgí bind first/second-person subjects, and can sang combine with hàw as well as ày?",
+      "examples": [
+        "p09-01",
+        "p09-02",
+        "p09-03",
+        "p09-04",
+        "p09-05",
+        "p09-06"
+      ],
+      "pattern_sources": [
+        "e12",
+        "g1125-3",
+        "g1125-4"
+      ],
+      "status": "awaiting_creator_review",
+      "approved_count": 0,
+      "pending_count": 6,
+      "description": "Distinguish another person, oneself, and each other."
+    },
+    {
+      "id": "benefactive",
+      "title": "Do something for someone",
+      "goal": "Describe gifts and actions done for another person.",
+      "notice": "Falling-tone vì introduces the beneficiary before the verb. Contrast who acts, who benefits, and what is bought.",
+      "anchor": "new-patterns",
+      "prerequisites": [
+        11
+      ],
+      "risk": "moderate",
+      "review_question": "How productive is vì with different beneficiaries, bare objects, and kay moen?",
+      "examples": [
+        "p10-01",
+        "p10-02",
+        "p10-03",
+        "p10-04",
+        "p10-05",
+        "p10-06"
+      ],
+      "pattern_sources": [
+        "g1125-5"
+      ],
+      "status": "awaiting_creator_review",
+      "approved_count": 0,
+      "pending_count": 6,
+      "description": "Describe gifts and actions done for another person."
+    },
+    {
+      "id": "time-report",
+      "title": "Reported news & repeated actions",
+      "goal": "Report an event, recall a habit, and describe repetition.",
+      "notice": "Mun shet frames reported information. ýzin máy rit sets a past habit. Compare a single zàey with repetition of the adverb–verb sequence.",
+      "anchor": "new-patterns",
+      "prerequisites": [
+        12
+      ],
+      "risk": "moderate",
+      "review_question": "Are these reportative and habitual combinations natural, and does the iterative pattern extend to duek?",
+      "examples": [
+        "p11-01",
+        "p11-02",
+        "p11-03",
+        "p11-04",
+        "p11-05",
+        "p11-06"
+      ],
+      "pattern_sources": [
+        "g1125-7",
+        "g1125-8",
+        "g1125-10"
+      ],
+      "status": "awaiting_creator_review",
+      "approved_count": 0,
+      "pending_count": 6,
+      "description": "Report an event, recall a habit, and describe repetition."
+    },
+    {
+      "id": "character-words",
+      "title": "Tea, mountains & the night sky",
+      "goal": "Use four nouns whose Sino readings come from the current character system.",
+      "notice": "The proposed nouns zhae, shaan, wat, and seng use current readings of 茶, 山, 月, and 星. Their lexical and register fit needs creator review.",
+      "anchor": "writing",
+      "prerequisites": [
+        0,
+        5
+      ],
+      "risk": "moderate",
+      "review_question": "Are these Sino readings acceptable independent nouns in these contexts, and which bare-noun reference is natural?",
+      "examples": [
+        "p12-01",
+        "p12-02",
+        "p12-03",
+        "p12-04",
+        "p12-05",
+        "p12-06"
+      ],
+      "pattern_sources": [
+        "e12",
+        "e13",
+        "e34",
+        "e51"
+      ],
+      "status": "awaiting_creator_review",
+      "approved_count": 0,
+      "pending_count": 6,
+      "description": "Use four nouns whose Sino readings come from the current character system."
+    },
+    {
+      "id": "condition-scope",
+      "title": "Conditions & what “not” changes",
+      "goal": "Compare conditional outcomes and matrix versus embedded negation.",
+      "notice": "rae introduces the condition and zuk the outcome. In desire clauses, moving fue changes whether wanting or the embedded event is negated.",
+      "anchor": "new-patterns",
+      "prerequisites": [
+        12,
+        13
+      ],
+      "risk": "moderate",
+      "review_question": "Do the conditional and negation-scope frames permit these replacements without additional marking?",
+      "examples": [
+        "p13-01",
+        "p13-02",
+        "p13-03",
+        "p13-04",
+        "p13-05",
+        "p13-06"
+      ],
+      "pattern_sources": [
+        "e71",
+        "g1125-6",
+        "g1125-11",
+        "g1125-12"
+      ],
+      "status": "awaiting_creator_review",
+      "approved_count": 0,
+      "pending_count": 6,
+      "description": "Compare conditional outcomes and matrix versus embedded negation."
+    }
+  ],
+  "examples": [
+    {
+      "id": "p01-01",
+      "sseynoy": "Ca vi jek shuh.",
+      "english": "This is your book.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e0",
+        "e1",
+        "e2",
+        "e6",
+        "e13"
+      ],
+      "risk": "low",
+      "review_question": "Do the possessive and existential frames extend naturally to these noun/pronoun combinations?",
+      "learner_note": "Use a possessive before the noun. For having something, use yóu plus a classifier phrase.",
+      "proposal_original": {
+        "sseynoy": "Ca vi jek shuh.",
+        "english": "This is your book."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ownership",
+      "lexical_evidence": [
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "vi",
+          "source": "course-word:w50",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "jek",
+          "source": "course-word:w7",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p01-02",
+      "sseynoy": "Ca vi ydek fay.",
+      "english": "This is his/her cup.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e0",
+        "e1",
+        "e2",
+        "e6",
+        "e13"
+      ],
+      "risk": "low",
+      "review_question": "Do the possessive and existential frames extend naturally to these noun/pronoun combinations?",
+      "learner_note": "Use a possessive before the noun. For having something, use yóu plus a classifier phrase.",
+      "proposal_original": {
+        "sseynoy": "Ca vi ydek fay.",
+        "english": "This is his/her cup."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ownership",
+      "lexical_evidence": [
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "vi",
+          "source": "course-word:w50",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "ydek",
+          "source": "course-word:w8",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p01-03",
+      "sseynoy": "Na vi sek ga.",
+      "english": "That is my house.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e0",
+        "e1",
+        "e2",
+        "e6",
+        "e13"
+      ],
+      "risk": "low",
+      "review_question": "Do the possessive and existential frames extend naturally to these noun/pronoun combinations?",
+      "learner_note": "Use a possessive before the noun. For having something, use yóu plus a classifier phrase.",
+      "proposal_original": {
+        "sseynoy": "Na vi sek ga.",
+        "english": "That is my house."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ownership",
+      "lexical_evidence": [
+        {
+          "form": "na",
+          "source": "course-word:w20",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "vi",
+          "source": "course-word:w50",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "sek",
+          "source": "course-word:w6",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "ga",
+          "source": "course-word:w27",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p01-04",
+      "sseynoy": "Soi yóu it-gàa fay.",
+      "english": "I have a cup.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e0",
+        "e1",
+        "e2",
+        "e6",
+        "e13"
+      ],
+      "risk": "low",
+      "review_question": "Do the possessive and existential frames extend naturally to these noun/pronoun combinations?",
+      "learner_note": "Use a possessive before the noun. For having something, use yóu plus a classifier phrase.",
+      "proposal_original": {
+        "sseynoy": "Soi yóu it-gàa fay.",
+        "english": "I have a cup."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ownership",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yóu",
+          "source": "course-word:w51",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "it-gàa",
+          "source": "course-example:e6",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p01-05",
+      "sseynoy": "Je yóu it-gueon shuh.",
+      "english": "You have a book.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e0",
+        "e1",
+        "e2",
+        "e6",
+        "e13"
+      ],
+      "risk": "low",
+      "review_question": "Do the possessive and existential frames extend naturally to these noun/pronoun combinations?",
+      "learner_note": "Use a possessive before the noun. For having something, use yóu plus a classifier phrase.",
+      "proposal_original": {
+        "sseynoy": "Je yóu it-gueon shuh.",
+        "english": "You have a book."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ownership",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yóu",
+          "source": "course-word:w51",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "it-gueon",
+          "source": "course-example:e6",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p01-06",
+      "sseynoy": "Y yóu it-gàa kuín.",
+      "english": "He/she has a dog.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e0",
+        "e1",
+        "e2",
+        "e6",
+        "e13"
+      ],
+      "risk": "low",
+      "review_question": "Do the possessive and existential frames extend naturally to these noun/pronoun combinations?",
+      "learner_note": "Use a possessive before the noun. For having something, use yóu plus a classifier phrase.",
+      "proposal_original": {
+        "sseynoy": "Y yóu it-gàa kuín.",
+        "english": "He/she has a dog."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ownership",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yóu",
+          "source": "course-word:w51",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "it-gàa",
+          "source": "course-example:e6",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "kuín",
+          "source": "course-word:w26",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p02-01",
+      "sseynoy": "Gip y coy.",
+      "english": "Give him/her some water.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e14",
+        "e15",
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "Is 茶 zhae natural as the everyday noun tea, and do these recipient/theme combinations work?",
+      "learner_note": "Assistant-proposed repair: remove sah. This complete replacement sentence still awaits creator approval.",
+      "proposal_original": {
+        "sseynoy": "Gip y sah coy.",
+        "english": "Give him/her some water."
+      },
+      "review": {
+        "decision": "revise",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": "coy is uncountable here so sah cannot be used with it."
+      },
+      "revision_proposal": {
+        "sseynoy": "Gip y coy.",
+        "english": "Give him/her some water.",
+        "note": "Assistant-proposed repair: remove sah. This complete replacement sentence still awaits creator approval.",
+        "based_on_review": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517"
+      },
+      "unit": "requests",
+      "lexical_evidence": [
+        {
+          "form": "gip",
+          "source": "course-word:w54",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "coy",
+          "source": "course-word:w30",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p02-02",
+      "sseynoy": "Gip soi zhae.",
+      "english": "Give me some tea.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e14",
+        "e15",
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "Is 茶 zhae natural as the everyday noun tea, and do these recipient/theme combinations work?",
+      "learner_note": "Assistant-proposed repair: remove sah. This complete replacement sentence still awaits creator approval.",
+      "proposal_original": {
+        "sseynoy": "Gip soi sah zhae.",
+        "english": "Give me some tea."
+      },
+      "review": {
+        "decision": "revise",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": "zhae is uncountable here so sah cannot be used with it."
+      },
+      "revision_proposal": {
+        "sseynoy": "Gip soi zhae.",
+        "english": "Give me some tea.",
+        "note": "Assistant-proposed repair: remove sah. This complete replacement sentence still awaits creator approval.",
+        "based_on_review": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517"
+      },
+      "unit": "requests",
+      "lexical_evidence": [
+        {
+          "form": "gip",
+          "source": "course-word:w54",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhae",
+          "source": "current_sino_reading",
+          "character": "茶",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p02-03",
+      "sseynoy": "Gip y ca shuh.",
+      "english": "Give him/her this book.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e14",
+        "e15",
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "Is 茶 zhae natural as the everyday noun tea, and do these recipient/theme combinations work?",
+      "learner_note": "The recipient y precedes ca shuh, the book being given.",
+      "proposal_original": {
+        "sseynoy": "Gip y ca shuh.",
+        "english": "Give him/her this book."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "requests",
+      "lexical_evidence": [
+        {
+          "form": "gip",
+          "source": "course-word:w54",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p02-04",
+      "sseynoy": "Gip soi na fay.",
+      "english": "Give me that cup.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e14",
+        "e15",
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "Is 茶 zhae natural as the everyday noun tea, and do these recipient/theme combinations work?",
+      "learner_note": "The recipient soi precedes na fay, the cup being requested.",
+      "proposal_original": {
+        "sseynoy": "Gip soi na fay.",
+        "english": "Give me that cup."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "requests",
+      "lexical_evidence": [
+        {
+          "form": "gip",
+          "source": "course-word:w54",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "na",
+          "source": "course-word:w20",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p02-05",
+      "sseynoy": "Soi máay zhae.",
+      "english": "I buy tea.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e14",
+        "e15",
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "Is 茶 zhae natural as the everyday noun tea, and do these recipient/theme combinations work?",
+      "learner_note": "máay takes zhae as its object in this approved sentence.",
+      "proposal_original": {
+        "sseynoy": "Soi máay zhae.",
+        "english": "I buy tea."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "requests",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zhae",
+          "source": "current_sino_reading",
+          "character": "茶",
+          "reading_system": "creator-2026-11-25",
+          "usage": "creator-approved noun use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p02-06",
+      "sseynoy": "Soi yok máay zhae.",
+      "english": "I want to buy tea.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e14",
+        "e15",
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "Is 茶 zhae natural as the everyday noun tea, and do these recipient/theme combinations work?",
+      "learner_note": "yok precedes the verb phrase máay zhae.",
+      "proposal_original": {
+        "sseynoy": "Soi yok máay zhae.",
+        "english": "I want to buy tea."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "requests",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yok",
+          "source": "course-word:w134",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zhae",
+          "source": "current_sino_reading",
+          "character": "茶",
+          "reading_system": "creator-2026-11-25",
+          "usage": "creator-approved noun use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p03-01",
+      "sseynoy": "Je kay moen yí.",
+      "english": "You opened the door.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e44",
+        "e47",
+        "g1125-5"
+      ],
+      "risk": "low",
+      "review_question": "Are yí and these bare objects natural in the stated completed-event contexts?",
+      "learner_note": "Use the familiar subject–verb–object frame, with yí after the predicate. Keep the accents on máay and yí.",
+      "proposal_original": {
+        "sseynoy": "Je kay moen yí.",
+        "english": "You opened the door."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "completed",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "kay",
+          "source": "course-word:w68",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "moen",
+          "source": "course-word:w40",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p03-02",
+      "sseynoy": "Y máay shuh yí.",
+      "english": "He/she bought the book.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e44",
+        "e47",
+        "g1125-5"
+      ],
+      "risk": "low",
+      "review_question": "Are yí and these bare objects natural in the stated completed-event contexts?",
+      "learner_note": "Use the familiar subject–verb–object frame, with yí after the predicate. Keep the accents on máay and yí.",
+      "proposal_original": {
+        "sseynoy": "Y máay shuh yí.",
+        "english": "He/she bought the book."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "completed",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p03-03",
+      "sseynoy": "Soi duek shuh yí.",
+      "english": "I have read the book.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e44",
+        "e47",
+        "g1125-5"
+      ],
+      "risk": "low",
+      "review_question": "Are yí and these bare objects natural in the stated completed-event contexts?",
+      "learner_note": "Use the familiar subject–verb–object frame, with yí after the predicate. Keep the accents on máay and yí.",
+      "proposal_original": {
+        "sseynoy": "Soi duek shuh yí.",
+        "english": "I have read the book."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "completed",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "duek",
+          "source": "course-word:w74",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p03-04",
+      "sseynoy": "Je gweyga yí.",
+      "english": "You went home.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e44",
+        "e47",
+        "g1125-5"
+      ],
+      "risk": "low",
+      "review_question": "Are yí and these bare objects natural in the stated completed-event contexts?",
+      "learner_note": "Use the familiar subject–verb–object frame, with yí after the predicate. Keep the accents on máay and yí.",
+      "proposal_original": {
+        "sseynoy": "Je gweyga yí.",
+        "english": "You went home."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "completed",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gweyga",
+          "source": "course-word:w57",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p03-05",
+      "sseynoy": "Y dáangfà fay yí.",
+      "english": "He/she broke the cup.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e44",
+        "e47",
+        "g1125-5"
+      ],
+      "risk": "low",
+      "review_question": "Are yí and these bare objects natural in the stated completed-event contexts?",
+      "learner_note": "Use the familiar subject–verb–object frame, with yí after the predicate. Keep the accents on máay and yí.",
+      "proposal_original": {
+        "sseynoy": "Y dáangfà fay yí.",
+        "english": "He/she broke the cup."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "completed",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "dáangfà",
+          "source": "course-word:w66",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p03-06",
+      "sseynoy": "Soi máay na fay yí.",
+      "english": "I bought that cup.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e44",
+        "e47",
+        "g1125-5"
+      ],
+      "risk": "low",
+      "review_question": "Are yí and these bare objects natural in the stated completed-event contexts?",
+      "learner_note": "Use the familiar subject–verb–object frame, with yí after the predicate. Keep the accents on máay and yí.",
+      "proposal_original": {
+        "sseynoy": "Soi máay na fay yí.",
+        "english": "I bought that cup."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "completed",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "na",
+          "source": "course-word:w20",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p04-01",
+      "sseynoy": "Je mèy shik.",
+      "english": "You have not eaten yet.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e11",
+        "e21",
+        "e22",
+        "e25"
+      ],
+      "risk": "moderate",
+      "review_question": "Can progressive oe and not-yet mèy combine with these verbs as proposed?",
+      "learner_note": "oe precedes an ongoing action; mèy means not yet. mut introduces a prohibition. Keep fue before yok when the wanting is negated.",
+      "proposal_original": {
+        "sseynoy": "Je mèy shik.",
+        "english": "You have not eaten yet."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ongoing",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "mèy",
+          "source": "course-word:w102",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shik",
+          "source": "course-word:w52",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p04-02",
+      "sseynoy": "Y mèy lay.",
+      "english": "He/she has not come yet.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e11",
+        "e21",
+        "e22",
+        "e25"
+      ],
+      "risk": "moderate",
+      "review_question": "Can progressive oe and not-yet mèy combine with these verbs as proposed?",
+      "learner_note": "oe precedes an ongoing action; mèy means not yet. mut introduces a prohibition. Keep fue before yok when the wanting is negated.",
+      "proposal_original": {
+        "sseynoy": "Y mèy lay.",
+        "english": "He/she has not come yet."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ongoing",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "mèy",
+          "source": "course-word:w102",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "lay",
+          "source": "course-word:w56",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p04-03",
+      "sseynoy": "Soi oe duek shuh.",
+      "english": "I am reading the book.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e11",
+        "e21",
+        "e22",
+        "e25"
+      ],
+      "risk": "moderate",
+      "review_question": "Can progressive oe and not-yet mèy combine with these verbs as proposed?",
+      "learner_note": "oe precedes an ongoing action; mèy means not yet. mut introduces a prohibition. Keep fue before yok when the wanting is negated.",
+      "proposal_original": {
+        "sseynoy": "Soi oe duek shuh.",
+        "english": "I am reading the book."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ongoing",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "duek",
+          "source": "course-word:w74",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p04-04",
+      "sseynoy": "Je oe haek.",
+      "english": "You are studying.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e11",
+        "e21",
+        "e22",
+        "e25"
+      ],
+      "risk": "moderate",
+      "review_question": "Can progressive oe and not-yet mèy combine with these verbs as proposed?",
+      "learner_note": "oe precedes an ongoing action; mèy means not yet. mut introduces a prohibition. Keep fue before yok when the wanting is negated.",
+      "proposal_original": {
+        "sseynoy": "Je oe haek.",
+        "english": "You are studying."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ongoing",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "haek",
+          "source": "course-word:w77",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p04-05",
+      "sseynoy": "Y fue yok xàng.",
+      "english": "He/she does not want to go.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e11",
+        "e21",
+        "e22",
+        "e25"
+      ],
+      "risk": "moderate",
+      "review_question": "Can progressive oe and not-yet mèy combine with these verbs as proposed?",
+      "learner_note": "oe precedes an ongoing action; mèy means not yet. mut introduces a prohibition. Keep fue before yok when the wanting is negated.",
+      "proposal_original": {
+        "sseynoy": "Y fue yok xàng.",
+        "english": "He/she does not want to go."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ongoing",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fue",
+          "source": "course-word:w100",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yok",
+          "source": "course-word:w134",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "xàng",
+          "source": "course-word:w55",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p04-06",
+      "sseynoy": "Mut máay ca.",
+      "english": "Do not buy this.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e11",
+        "e21",
+        "e22",
+        "e25"
+      ],
+      "risk": "moderate",
+      "review_question": "Can progressive oe and not-yet mèy combine with these verbs as proposed?",
+      "learner_note": "oe precedes an ongoing action; mèy means not yet. mut introduces a prohibition. Keep fue before yok when the wanting is negated.",
+      "proposal_original": {
+        "sseynoy": "Mut máay ca.",
+        "english": "Do not buy this."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "ongoing",
+      "lexical_evidence": [
+        {
+          "form": "mut",
+          "source": "course-word:w103",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p05-01",
+      "sseynoy": "Fay oe zhak sàng.",
+      "english": "The cup is on the table.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38"
+      ],
+      "risk": "moderate",
+      "review_question": "Are ga hòew after oe and jek byeng natural spatial phrases in these contexts?",
+      "learner_note": "A spatial phrase follows oe. Compare a located object with the landmark-first existential construction.",
+      "proposal_original": {
+        "sseynoy": "Fay oe zhak sàng.",
+        "english": "The cup is on the table."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "spatial",
+      "lexical_evidence": [
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zhak",
+          "source": "course-word:w35",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "sàng",
+          "source": "course-word:w114",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p05-02",
+      "sseynoy": "Shuh oe zhak hàe.",
+      "english": "The book is under the table.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38"
+      ],
+      "risk": "moderate",
+      "review_question": "Are ga hòew after oe and jek byeng natural spatial phrases in these contexts?",
+      "learner_note": "A spatial phrase follows oe. Compare a located object with the landmark-first existential construction.",
+      "proposal_original": {
+        "sseynoy": "Shuh oe zhak hàe.",
+        "english": "The book is under the table."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "spatial",
+      "lexical_evidence": [
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zhak",
+          "source": "course-word:w35",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "hàe",
+          "source": "course-word:w115",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p05-03",
+      "sseynoy": "Kuín oe ga hòew.",
+      "english": "The dog is behind the house.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38"
+      ],
+      "risk": "moderate",
+      "review_question": "Are ga hòew after oe and jek byeng natural spatial phrases in these contexts?",
+      "learner_note": "A spatial phrase follows oe. Compare a located object with the landmark-first existential construction.",
+      "proposal_original": {
+        "sseynoy": "Kuín oe ga hòew.",
+        "english": "The dog is behind the house."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "spatial",
+      "lexical_evidence": [
+        {
+          "form": "kuín",
+          "source": "course-word:w26",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "ga",
+          "source": "course-word:w27",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "hòew",
+          "source": "course-word:w116",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p05-04",
+      "sseynoy": "Ga hòew yóu it-gàa kuín.",
+      "english": "There is a dog behind the house.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38"
+      ],
+      "risk": "moderate",
+      "review_question": "Are ga hòew after oe and jek byeng natural spatial phrases in these contexts?",
+      "learner_note": "A spatial phrase follows oe. Compare a located object with the landmark-first existential construction.",
+      "proposal_original": {
+        "sseynoy": "Ga hòew yóu it-gàa kuín.",
+        "english": "There is a dog behind the house."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "spatial",
+      "lexical_evidence": [
+        {
+          "form": "ga",
+          "source": "course-word:w27",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "hòew",
+          "source": "course-word:w116",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yóu",
+          "source": "course-word:w51",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "it-gàa",
+          "source": "course-example:e6",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "kuín",
+          "source": "course-word:w26",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p05-05",
+      "sseynoy": "Y lip oe jek byeng.",
+      "english": "He/she is standing next to you.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38"
+      ],
+      "risk": "moderate",
+      "review_question": "Are ga hòew after oe and jek byeng natural spatial phrases in these contexts?",
+      "learner_note": "A spatial phrase follows oe. Compare a located object with the landmark-first existential construction.",
+      "proposal_original": {
+        "sseynoy": "Y lip oe jek byeng.",
+        "english": "He/she is standing next to you."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "spatial",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "lip",
+          "source": "course-word:w59",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "jek",
+          "source": "course-word:w7",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "byeng",
+          "source": "course-word:w117",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p05-06",
+      "sseynoy": "Soi lay zỳ Chengguk.",
+      "english": "I came from China.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e34",
+        "e35",
+        "e36",
+        "e37",
+        "e38"
+      ],
+      "risk": "moderate",
+      "review_question": "Are ga hòew after oe and jek byeng natural spatial phrases in these contexts?",
+      "learner_note": "A spatial phrase follows oe. Compare a located object with the landmark-first existential construction.",
+      "proposal_original": {
+        "sseynoy": "Soi lay zỳ Chengguk.",
+        "english": "I came from China."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "spatial",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "lay",
+          "source": "course-word:w56",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zỳ",
+          "source": "course-word:w118",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "chengguk",
+          "source": "course-word:w43",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p06-01",
+      "sseynoy": "Soi só máay shé shuh",
+      "english": "The book that I bought.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e27",
+        "e29",
+        "e30",
+        "e31",
+        "e33"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the substituted arguments preserve the só contrast? Is fàen natural with sik in the relative?",
+      "learner_note": "The relative comes before shé and its head noun. Non-subject relatives have só before the predicate; the eating relative retains the documented sik spelling.",
+      "proposal_original": {
+        "sseynoy": "Soi só máay shé shuh",
+        "english": "The book that I bought."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "relatives",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "só",
+          "source": "course-word:w112",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shé",
+          "source": "course-word:w111",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p06-02",
+      "sseynoy": "Je só gìn shé kuín",
+      "english": "The dog that you saw.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e27",
+        "e29",
+        "e30",
+        "e31",
+        "e33"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the substituted arguments preserve the só contrast? Is fàen natural with sik in the relative?",
+      "learner_note": "The relative comes before shé and its head noun. Non-subject relatives have só before the predicate; the eating relative retains the documented sik spelling.",
+      "proposal_original": {
+        "sseynoy": "Je só gìn shé kuín",
+        "english": "The dog that you saw."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "relatives",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "só",
+          "source": "course-word:w112",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gìn",
+          "source": "course-word:w70",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shé",
+          "source": "course-word:w111",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "kuín",
+          "source": "course-word:w26",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p06-03",
+      "sseynoy": "Je só zhùu shé ga",
+      "english": "The house where you live.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e27",
+        "e29",
+        "e30",
+        "e31",
+        "e33"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the substituted arguments preserve the só contrast? Is fàen natural with sik in the relative?",
+      "learner_note": "The relative comes before shé and its head noun. Non-subject relatives have só before the predicate; the eating relative retains the documented sik spelling.",
+      "proposal_original": {
+        "sseynoy": "Je só zhùu shé ga",
+        "english": "The house where you live."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "relatives",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "só",
+          "source": "course-word:w112",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zhùu",
+          "source": "course-word:w73",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shé",
+          "source": "course-word:w111",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "ga",
+          "source": "course-word:w27",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p06-04",
+      "sseynoy": "Hàw je shé rin",
+      "english": "The person who likes you.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e27",
+        "e29",
+        "e30",
+        "e31",
+        "e33"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the substituted arguments preserve the só contrast? Is fàen natural with sik in the relative?",
+      "learner_note": "The relative comes before shé and its head noun. Non-subject relatives have só before the predicate; the eating relative retains the documented sik spelling.",
+      "proposal_original": {
+        "sseynoy": "Hàw je shé rin",
+        "english": "The person who likes you."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "relatives",
+      "lexical_evidence": [
+        {
+          "form": "hàw",
+          "source": "course-word:w49",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shé",
+          "source": "course-word:w111",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "rin",
+          "source": "course-word:w25",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p06-05",
+      "sseynoy": "Gip je ca shuh shé rin",
+      "english": "The person who gave you this book.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e27",
+        "e29",
+        "e30",
+        "e31",
+        "e33"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the substituted arguments preserve the só contrast? Is fàen natural with sik in the relative?",
+      "learner_note": "The relative comes before shé and its head noun. Non-subject relatives have só before the predicate; the eating relative retains the documented sik spelling.",
+      "proposal_original": {
+        "sseynoy": "Gip je ca shuh shé rin",
+        "english": "The person who gave you this book."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "relatives",
+      "lexical_evidence": [
+        {
+          "form": "gip",
+          "source": "course-word:w54",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shé",
+          "source": "course-word:w111",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "rin",
+          "source": "course-word:w25",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p06-06",
+      "sseynoy": "Soi só oe sik shé fàen",
+      "english": "The meal that I am eating.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e27",
+        "e29",
+        "e30",
+        "e31",
+        "e33"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the substituted arguments preserve the só contrast? Is fàen natural with sik in the relative?",
+      "learner_note": "The relative comes before shé and its head noun. Non-subject relatives have só before the predicate; the eating relative retains the documented sik spelling.",
+      "proposal_original": {
+        "sseynoy": "Soi só oe sik shé fàen",
+        "english": "The meal that I am eating."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "relatives",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "só",
+          "source": "course-word:w112",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "sik",
+          "source": "course-word:w53",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "shé",
+          "source": "course-word:w111",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fàen",
+          "source": "course-word:w31",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p07-01",
+      "sseynoy": "Je gaw.",
+      "english": "You are tall.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58"
+      ],
+      "risk": "low",
+      "review_question": "Do the comparison frames and fue zoch generalize to these participants and predicates?",
+      "learner_note": "Compare adjective + oe + standard with yu … dueng + adjective. zùy makes a superlative; fue zoch expresses insufficiency.",
+      "proposal_original": {
+        "sseynoy": "Je gaw.",
+        "english": "You are tall."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "degree",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gaw",
+          "source": "course-word:w81",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p07-02",
+      "sseynoy": "Je gaw oe soi.",
+      "english": "You are taller than me.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58"
+      ],
+      "risk": "low",
+      "review_question": "Do the comparison frames and fue zoch generalize to these participants and predicates?",
+      "learner_note": "Compare adjective + oe + standard with yu … dueng + adjective. zùy makes a superlative; fue zoch expresses insufficiency.",
+      "proposal_original": {
+        "sseynoy": "Je gaw oe soi.",
+        "english": "You are taller than me."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "degree",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gaw",
+          "source": "course-word:w81",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p07-03",
+      "sseynoy": "Soi yu je dueng gaw.",
+      "english": "I am as tall as you.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58"
+      ],
+      "risk": "low",
+      "review_question": "Do the comparison frames and fue zoch generalize to these participants and predicates?",
+      "learner_note": "Compare adjective + oe + standard with yu … dueng + adjective. zùy makes a superlative; fue zoch expresses insufficiency.",
+      "proposal_original": {
+        "sseynoy": "Soi yu je dueng gaw.",
+        "english": "I am as tall as you."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "degree",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "yu",
+          "source": "course-word:w127",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "dueng",
+          "source": "course-word:w90",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gaw",
+          "source": "course-word:w81",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p07-04",
+      "sseynoy": "Je zùy gaw.",
+      "english": "You are the tallest.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58"
+      ],
+      "risk": "low",
+      "review_question": "Do the comparison frames and fue zoch generalize to these participants and predicates?",
+      "learner_note": "Compare adjective + oe + standard with yu … dueng + adjective. zùy makes a superlative; fue zoch expresses insufficiency.",
+      "proposal_original": {
+        "sseynoy": "Je zùy gaw.",
+        "english": "You are the tallest."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "degree",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zùy",
+          "source": "course-word:w88",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gaw",
+          "source": "course-word:w81",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p07-05",
+      "sseynoy": "Na gwà gwèy.",
+      "english": "That is too expensive.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58"
+      ],
+      "risk": "low",
+      "review_question": "Do the comparison frames and fue zoch generalize to these participants and predicates?",
+      "learner_note": "Compare adjective + oe + standard with yu … dueng + adjective. zùy makes a superlative; fue zoch expresses insufficiency.",
+      "proposal_original": {
+        "sseynoy": "Na gwà gwèy.",
+        "english": "That is too expensive."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "degree",
+      "lexical_evidence": [
+        {
+          "form": "na",
+          "source": "course-word:w20",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gwà",
+          "source": "course-word:w85",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gwèy",
+          "source": "course-word:w82",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p07-06",
+      "sseynoy": "Ca fue zoch gaw.",
+      "english": "This is not tall enough.",
+      "status": "creator_approved_expansion",
+      "pattern_sources": [
+        "e53",
+        "e54",
+        "e55",
+        "e56",
+        "e57",
+        "e58"
+      ],
+      "risk": "low",
+      "review_question": "Do the comparison frames and fue zoch generalize to these participants and predicates?",
+      "learner_note": "Compare adjective + oe + standard with yu … dueng + adjective. zùy makes a superlative; fue zoch expresses insufficiency.",
+      "proposal_original": {
+        "sseynoy": "Ca fue zoch gaw.",
+        "english": "This is not tall enough."
+      },
+      "review": {
+        "decision": "approved",
+        "source_sha256": "67166d9c16f22c1d848fa85fa36e2e8adf9b35f1b9011fe9584bd003a4641517",
+        "imported_on": "2026-11-26",
+        "note": ""
+      },
+      "unit": "degree",
+      "lexical_evidence": [
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "fue",
+          "source": "course-word:w100",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "zoch",
+          "source": "course-word:w86",
+          "usage": "attested lexical form; combination approved by creator"
+        },
+        {
+          "form": "gaw",
+          "source": "course-word:w81",
+          "usage": "attested lexical form; combination approved by creator"
+        }
+      ]
+    },
+    {
+      "id": "p08-01",
+      "sseynoy": "Na shuh, soi gé duek yí.",
+      "english": "As for that book, I have already read it.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-0",
+        "g1125-1",
+        "g1125-2"
+      ],
+      "risk": "moderate",
+      "review_question": "Does topic-fronting allow these demonstratives and subjects? Does zàang extend naturally to fay?",
+      "learner_note": "Keep the topic outside the following comment. In placement, compare the ordinary order with zàang + affected object before fàng.",
+      "unit": "topic-placement",
+      "lexical_evidence": [
+        {
+          "form": "na",
+          "source": "course-word:w20",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gé",
+          "source": "course-word:w107",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "duek",
+          "source": "course-word:w74",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p08-02",
+      "sseynoy": "Ca shuh, je gé duek yí.",
+      "english": "As for this book, you have already read it.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-0",
+        "g1125-1",
+        "g1125-2"
+      ],
+      "risk": "moderate",
+      "review_question": "Does topic-fronting allow these demonstratives and subjects? Does zàang extend naturally to fay?",
+      "learner_note": "Keep the topic outside the following comment. In placement, compare the ordinary order with zàang + affected object before fàng.",
+      "unit": "topic-placement",
+      "lexical_evidence": [
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gé",
+          "source": "course-word:w107",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "duek",
+          "source": "course-word:w74",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p08-03",
+      "sseynoy": "Soi zàang fay fàng oe zhak sàng.",
+      "english": "I put the cup on the table.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-0",
+        "g1125-1",
+        "g1125-2"
+      ],
+      "risk": "moderate",
+      "review_question": "Does topic-fronting allow these demonstratives and subjects? Does zàang extend naturally to fay?",
+      "learner_note": "Keep the topic outside the following comment. In placement, compare the ordinary order with zàang + affected object before fàng.",
+      "unit": "topic-placement",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zàang",
+          "source": "course-word:w64",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fàng",
+          "source": "course-word:w1125-153",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhak",
+          "source": "course-word:w35",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "sàng",
+          "source": "course-word:w114",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p08-04",
+      "sseynoy": "Soi fàng fay oe zhak sàng.",
+      "english": "I put the cup on the table.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-0",
+        "g1125-1",
+        "g1125-2"
+      ],
+      "risk": "moderate",
+      "review_question": "Does topic-fronting allow these demonstratives and subjects? Does zàang extend naturally to fay?",
+      "learner_note": "Keep the topic outside the following comment. In placement, compare the ordinary order with zàang + affected object before fàng.",
+      "unit": "topic-placement",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fàng",
+          "source": "course-word:w1125-153",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhak",
+          "source": "course-word:w35",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "sàng",
+          "source": "course-word:w114",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p08-05",
+      "sseynoy": "Je fàng shuh oe zhak sàng.",
+      "english": "You put the book on the table.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-0",
+        "g1125-1",
+        "g1125-2"
+      ],
+      "risk": "moderate",
+      "review_question": "Does topic-fronting allow these demonstratives and subjects? Does zàang extend naturally to fay?",
+      "learner_note": "Keep the topic outside the following comment. In placement, compare the ordinary order with zàang + affected object before fàng.",
+      "unit": "topic-placement",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fàng",
+          "source": "course-word:w1125-153",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhak",
+          "source": "course-word:w35",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "sàng",
+          "source": "course-word:w114",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p08-06",
+      "sseynoy": "Y zàang shuh fàng oe zhak sàng.",
+      "english": "He/she put the book on the table.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-0",
+        "g1125-1",
+        "g1125-2"
+      ],
+      "risk": "moderate",
+      "review_question": "Does topic-fronting allow these demonstratives and subjects? Does zàang extend naturally to fay?",
+      "learner_note": "Keep the topic outside the following comment. In placement, compare the ordinary order with zàang + affected object before fàng.",
+      "unit": "topic-placement",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zàang",
+          "source": "course-word:w64",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fàng",
+          "source": "course-word:w1125-153",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhak",
+          "source": "course-word:w35",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "sàng",
+          "source": "course-word:w114",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p09-01",
+      "sseynoy": "Soi hàw y.",
+      "english": "I like him/her.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "g1125-3",
+        "g1125-4"
+      ],
+      "risk": "moderate",
+      "review_question": "Does zỳgí bind first/second-person subjects, and can sang combine with hàw as well as ày?",
+      "learner_note": "Compare a personal object with zỳgí. sang is preverbal in the reciprocal construction.",
+      "unit": "relationships",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "hàw",
+          "source": "course-word:w49",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p09-02",
+      "sseynoy": "Je hàw soi.",
+      "english": "You like me.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "g1125-3",
+        "g1125-4"
+      ],
+      "risk": "moderate",
+      "review_question": "Does zỳgí bind first/second-person subjects, and can sang combine with hàw as well as ày?",
+      "learner_note": "Compare a personal object with zỳgí. sang is preverbal in the reciprocal construction.",
+      "unit": "relationships",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "hàw",
+          "source": "course-word:w49",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p09-03",
+      "sseynoy": "Soi hàw zỳgí.",
+      "english": "I like myself.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "g1125-3",
+        "g1125-4"
+      ],
+      "risk": "moderate",
+      "review_question": "Does zỳgí bind first/second-person subjects, and can sang combine with hàw as well as ày?",
+      "learner_note": "Compare a personal object with zỳgí. sang is preverbal in the reciprocal construction.",
+      "unit": "relationships",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "hàw",
+          "source": "course-word:w49",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zỳgí",
+          "source": "course-word:w1125-152",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p09-04",
+      "sseynoy": "Je hàw zỳgí.",
+      "english": "You like yourself.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "g1125-3",
+        "g1125-4"
+      ],
+      "risk": "moderate",
+      "review_question": "Does zỳgí bind first/second-person subjects, and can sang combine with hàw as well as ày?",
+      "learner_note": "Compare a personal object with zỳgí. sang is preverbal in the reciprocal construction.",
+      "unit": "relationships",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "hàw",
+          "source": "course-word:w49",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zỳgí",
+          "source": "course-word:w1125-152",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p09-05",
+      "sseynoy": "Ydáy sang hàw.",
+      "english": "They like each other.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "g1125-3",
+        "g1125-4"
+      ],
+      "risk": "moderate",
+      "review_question": "Does zỳgí bind first/second-person subjects, and can sang combine with hàw as well as ày?",
+      "learner_note": "Compare a personal object with zỳgí. sang is preverbal in the reciprocal construction.",
+      "unit": "relationships",
+      "lexical_evidence": [
+        {
+          "form": "ydáy",
+          "source": "course-word:w5",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "sang",
+          "source": "course-word:w1125-150",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "hàw",
+          "source": "course-word:w49",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p09-06",
+      "sseynoy": "Soidáy sang ày.",
+      "english": "We love each other.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "g1125-3",
+        "g1125-4"
+      ],
+      "risk": "moderate",
+      "review_question": "Does zỳgí bind first/second-person subjects, and can sang combine with hàw as well as ày?",
+      "learner_note": "Compare a personal object with zỳgí. sang is preverbal in the reciprocal construction.",
+      "unit": "relationships",
+      "lexical_evidence": [
+        {
+          "form": "soidáy",
+          "source": "course-word:w3",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "sang",
+          "source": "course-word:w1125-150",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "ày",
+          "source": "course-word:w1125-155",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p10-01",
+      "sseynoy": "Soi vì y máay ca yí.",
+      "english": "I bought this for him/her.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "How productive is vì with different beneficiaries, bare objects, and kay moen?",
+      "learner_note": "Falling-tone vì introduces the beneficiary before the verb. Contrast who acts, who benefits, and what is bought.",
+      "unit": "benefactive",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "vì",
+          "source": "course-word:w1125-151",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p10-02",
+      "sseynoy": "Je vì soi máay shuh yí.",
+      "english": "You bought the book for me.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "How productive is vì with different beneficiaries, bare objects, and kay moen?",
+      "learner_note": "Falling-tone vì introduces the beneficiary before the verb. Contrast who acts, who benefits, and what is bought.",
+      "unit": "benefactive",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "vì",
+          "source": "course-word:w1125-151",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p10-03",
+      "sseynoy": "Y vì je máay shuh yí.",
+      "english": "He/she bought the book for you.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "How productive is vì with different beneficiaries, bare objects, and kay moen?",
+      "learner_note": "Falling-tone vì introduces the beneficiary before the verb. Contrast who acts, who benefits, and what is bought.",
+      "unit": "benefactive",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "vì",
+          "source": "course-word:w1125-151",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p10-04",
+      "sseynoy": "Soi vì je máay na fay yí.",
+      "english": "I bought that cup for you.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "How productive is vì with different beneficiaries, bare objects, and kay moen?",
+      "learner_note": "Falling-tone vì introduces the beneficiary before the verb. Contrast who acts, who benefits, and what is bought.",
+      "unit": "benefactive",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "vì",
+          "source": "course-word:w1125-151",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "na",
+          "source": "course-word:w20",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fay",
+          "source": "course-word:w39",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p10-05",
+      "sseynoy": "Je vì y máay zhae yí.",
+      "english": "You bought tea for him/her.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "How productive is vì with different beneficiaries, bare objects, and kay moen?",
+      "learner_note": "Falling-tone vì introduces the beneficiary before the verb. Contrast who acts, who benefits, and what is bought.",
+      "unit": "benefactive",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "vì",
+          "source": "course-word:w1125-151",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhae",
+          "source": "current_sino_reading",
+          "character": "茶",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p10-06",
+      "sseynoy": "Soi vì je kay moen yí.",
+      "english": "I opened the door for you.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-5"
+      ],
+      "risk": "moderate",
+      "review_question": "How productive is vì with different beneficiaries, bare objects, and kay moen?",
+      "learner_note": "Falling-tone vì introduces the beneficiary before the verb. Contrast who acts, who benefits, and what is bought.",
+      "unit": "benefactive",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "vì",
+          "source": "course-word:w1125-151",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "kay",
+          "source": "course-word:w68",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "moen",
+          "source": "course-word:w40",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p11-01",
+      "sseynoy": "Mun shet, je gé li yí.",
+      "english": "Apparently, you have already left.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-7",
+        "g1125-8",
+        "g1125-10"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these reportative and habitual combinations natural, and does the iterative pattern extend to duek?",
+      "learner_note": "Mun shet frames reported information. ýzin máy rit sets a past habit. Compare a single zàey with repetition of the adverb–verb sequence.",
+      "unit": "time-report",
+      "lexical_evidence": [
+        {
+          "form": "mun",
+          "source": "course-example:g1125-7",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shet",
+          "source": "course-example:g1125-7",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gé",
+          "source": "course-word:w107",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "li",
+          "source": "course-word:w1125-157",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p11-02",
+      "sseynoy": "Mun shet, y gé gweyga yí.",
+      "english": "Apparently, he/she has already gone home.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-7",
+        "g1125-8",
+        "g1125-10"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these reportative and habitual combinations natural, and does the iterative pattern extend to duek?",
+      "learner_note": "Mun shet frames reported information. ýzin máy rit sets a past habit. Compare a single zàey with repetition of the adverb–verb sequence.",
+      "unit": "time-report",
+      "lexical_evidence": [
+        {
+          "form": "mun",
+          "source": "course-example:g1125-7",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shet",
+          "source": "course-example:g1125-7",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gé",
+          "source": "course-word:w107",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gweyga",
+          "source": "course-word:w57",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yí",
+          "source": "course-word:w104",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p11-03",
+      "sseynoy": "Soi ýzin máy rit haek.",
+      "english": "I used to study every day.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-7",
+        "g1125-8",
+        "g1125-10"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these reportative and habitual combinations natural, and does the iterative pattern extend to duek?",
+      "learner_note": "Mun shet frames reported information. ýzin máy rit sets a past habit. Compare a single zàey with repetition of the adverb–verb sequence.",
+      "unit": "time-report",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "ýzin",
+          "source": "course-word:w46",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máy",
+          "source": "course-word:w22",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "rit",
+          "source": "course-example:g1125-8",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "haek",
+          "source": "course-word:w77",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p11-04",
+      "sseynoy": "Je ýzin máy rit xàng cachúh.",
+      "english": "You used to go here every day.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-7",
+        "g1125-8",
+        "g1125-10"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these reportative and habitual combinations natural, and does the iterative pattern extend to duek?",
+      "learner_note": "Mun shet frames reported information. ýzin máy rit sets a past habit. Compare a single zàey with repetition of the adverb–verb sequence.",
+      "unit": "time-report",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "ýzin",
+          "source": "course-word:w46",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máy",
+          "source": "course-word:w22",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "rit",
+          "source": "course-example:g1125-8",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "xàng",
+          "source": "course-word:w55",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "cachúh",
+          "source": "course-word:w120",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p11-05",
+      "sseynoy": "Soi zàey duek ca shuh.",
+      "english": "I read this book again.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-7",
+        "g1125-8",
+        "g1125-10"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these reportative and habitual combinations natural, and does the iterative pattern extend to duek?",
+      "learner_note": "Mun shet frames reported information. ýzin máy rit sets a past habit. Compare a single zàey with repetition of the adverb–verb sequence.",
+      "unit": "time-report",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zàey",
+          "source": "course-word:w108",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "duek",
+          "source": "course-word:w74",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shuh",
+          "source": "course-word:w28",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p11-06",
+      "sseynoy": "Zàey duek zàey duek.",
+      "english": "Read again and again.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "g1125-7",
+        "g1125-8",
+        "g1125-10"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these reportative and habitual combinations natural, and does the iterative pattern extend to duek?",
+      "learner_note": "Mun shet frames reported information. ýzin máy rit sets a past habit. Compare a single zàey with repetition of the adverb–verb sequence.",
+      "unit": "time-report",
+      "lexical_evidence": [
+        {
+          "form": "zàey",
+          "source": "course-word:w108",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "duek",
+          "source": "course-word:w74",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p12-01",
+      "sseynoy": "Ca vi shaan.",
+      "english": "This is a mountain.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "e13",
+        "e34",
+        "e51"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these Sino readings acceptable independent nouns in these contexts, and which bare-noun reference is natural?",
+      "learner_note": "The proposed nouns zhae, shaan, wat, and seng use current readings of 茶, 山, 月, and 星. Their lexical and register fit needs creator review.",
+      "unit": "character-words",
+      "lexical_evidence": [
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "vi",
+          "source": "course-word:w50",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shaan",
+          "source": "current_sino_reading",
+          "character": "山",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p12-02",
+      "sseynoy": "Soi gìn wat.",
+      "english": "I see the moon.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "e13",
+        "e34",
+        "e51"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these Sino readings acceptable independent nouns in these contexts, and which bare-noun reference is natural?",
+      "learner_note": "The proposed nouns zhae, shaan, wat, and seng use current readings of 茶, 山, 月, and 星. Their lexical and register fit needs creator review.",
+      "unit": "character-words",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gìn",
+          "source": "course-word:w70",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "wat",
+          "source": "current_sino_reading",
+          "character": "月",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p12-03",
+      "sseynoy": "Je gìn seng.",
+      "english": "You see the star.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "e13",
+        "e34",
+        "e51"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these Sino readings acceptable independent nouns in these contexts, and which bare-noun reference is natural?",
+      "learner_note": "The proposed nouns zhae, shaan, wat, and seng use current readings of 茶, 山, 月, and 星. Their lexical and register fit needs creator review.",
+      "unit": "character-words",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gìn",
+          "source": "course-word:w70",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "seng",
+          "source": "current_sino_reading",
+          "character": "星",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p12-04",
+      "sseynoy": "Y gìn shaan.",
+      "english": "He/she sees the mountain.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "e13",
+        "e34",
+        "e51"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these Sino readings acceptable independent nouns in these contexts, and which bare-noun reference is natural?",
+      "learner_note": "The proposed nouns zhae, shaan, wat, and seng use current readings of 茶, 山, 月, and 星. Their lexical and register fit needs creator review.",
+      "unit": "character-words",
+      "lexical_evidence": [
+        {
+          "form": "y",
+          "source": "course-word:w2",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gìn",
+          "source": "course-word:w70",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shaan",
+          "source": "current_sino_reading",
+          "character": "山",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p12-05",
+      "sseynoy": "Soi hàw zhae.",
+      "english": "I like tea.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "e13",
+        "e34",
+        "e51"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these Sino readings acceptable independent nouns in these contexts, and which bare-noun reference is natural?",
+      "learner_note": "The proposed nouns zhae, shaan, wat, and seng use current readings of 茶, 山, 月, and 星. Their lexical and register fit needs creator review.",
+      "unit": "character-words",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "hàw",
+          "source": "course-word:w49",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhae",
+          "source": "current_sino_reading",
+          "character": "茶",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        }
+      ]
+    },
+    {
+      "id": "p12-06",
+      "sseynoy": "Zhae oe zhak sàng.",
+      "english": "The tea is on the table.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e12",
+        "e13",
+        "e34",
+        "e51"
+      ],
+      "risk": "moderate",
+      "review_question": "Are these Sino readings acceptable independent nouns in these contexts, and which bare-noun reference is natural?",
+      "learner_note": "The proposed nouns zhae, shaan, wat, and seng use current readings of 茶, 山, 月, and 星. Their lexical and register fit needs creator review.",
+      "unit": "character-words",
+      "lexical_evidence": [
+        {
+          "form": "zhae",
+          "source": "current_sino_reading",
+          "character": "茶",
+          "reading_system": "creator-2026-11-25",
+          "usage": "proposed use in this sentence"
+        },
+        {
+          "form": "oe",
+          "source": "course-word:w109",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhak",
+          "source": "course-word:w35",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "sàng",
+          "source": "course-word:w114",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p13-01",
+      "sseynoy": "Rae je lay, soi zuk gweyga.",
+      "english": "If you come, I will go home.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e71",
+        "g1125-6",
+        "g1125-11",
+        "g1125-12"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the conditional and negation-scope frames permit these replacements without additional marking?",
+      "learner_note": "rae introduces the condition and zuk the outcome. In desire clauses, moving fue changes whether wanting or the embedded event is negated.",
+      "unit": "condition-scope",
+      "lexical_evidence": [
+        {
+          "form": "rae",
+          "source": "course-word:w136",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "lay",
+          "source": "course-word:w56",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zuk",
+          "source": "course-word:w137",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gweyga",
+          "source": "course-word:w57",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p13-02",
+      "sseynoy": "Rae soi ýzin zhi shé, soi zuk fue máay ca.",
+      "english": "If I had known, I would not have bought this.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e71",
+        "g1125-6",
+        "g1125-11",
+        "g1125-12"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the conditional and negation-scope frames permit these replacements without additional marking?",
+      "learner_note": "rae introduces the condition and zuk the outcome. In desire clauses, moving fue changes whether wanting or the embedded event is negated.",
+      "unit": "condition-scope",
+      "lexical_evidence": [
+        {
+          "form": "rae",
+          "source": "course-word:w136",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "ýzin",
+          "source": "course-word:w46",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zhi",
+          "source": "course-word:w47",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "shé",
+          "source": "course-word:w111",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "zuk",
+          "source": "course-word:w137",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fue",
+          "source": "course-word:w100",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máay",
+          "source": "course-word:w69",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "ca",
+          "source": "course-word:w19",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p13-03",
+      "sseynoy": "Soi fue yok je xàng.",
+      "english": "I do not want you to go.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e71",
+        "g1125-6",
+        "g1125-11",
+        "g1125-12"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the conditional and negation-scope frames permit these replacements without additional marking?",
+      "learner_note": "rae introduces the condition and zuk the outcome. In desire clauses, moving fue changes whether wanting or the embedded event is negated.",
+      "unit": "condition-scope",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fue",
+          "source": "course-word:w100",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yok",
+          "source": "course-word:w134",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "xàng",
+          "source": "course-word:w55",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p13-04",
+      "sseynoy": "Soi yok je fue xàng.",
+      "english": "I want you not to go.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e71",
+        "g1125-6",
+        "g1125-11",
+        "g1125-12"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the conditional and negation-scope frames permit these replacements without additional marking?",
+      "learner_note": "rae introduces the condition and zuk the outcome. In desire clauses, moving fue changes whether wanting or the embedded event is negated.",
+      "unit": "condition-scope",
+      "lexical_evidence": [
+        {
+          "form": "soi",
+          "source": "course-word:w0",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yok",
+          "source": "course-word:w134",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fue",
+          "source": "course-word:w100",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "xàng",
+          "source": "course-word:w55",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p13-05",
+      "sseynoy": "Je fue yok máy gàa rin lay.",
+      "english": "You do not want everyone to come.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e71",
+        "g1125-6",
+        "g1125-11",
+        "g1125-12"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the conditional and negation-scope frames permit these replacements without additional marking?",
+      "learner_note": "rae introduces the condition and zuk the outcome. In desire clauses, moving fue changes whether wanting or the embedded event is negated.",
+      "unit": "condition-scope",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fue",
+          "source": "course-word:w100",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yok",
+          "source": "course-word:w134",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máy",
+          "source": "course-word:w22",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gàa",
+          "source": "course-word:w15",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "rin",
+          "source": "course-word:w25",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "lay",
+          "source": "course-word:w56",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    },
+    {
+      "id": "p13-06",
+      "sseynoy": "Je yok máy gàa rin fue lay.",
+      "english": "You want everyone not to come.",
+      "status": "proposed_for_creator_review",
+      "pattern_sources": [
+        "e71",
+        "g1125-6",
+        "g1125-11",
+        "g1125-12"
+      ],
+      "risk": "moderate",
+      "review_question": "Do the conditional and negation-scope frames permit these replacements without additional marking?",
+      "learner_note": "rae introduces the condition and zuk the outcome. In desire clauses, moving fue changes whether wanting or the embedded event is negated.",
+      "unit": "condition-scope",
+      "lexical_evidence": [
+        {
+          "form": "je",
+          "source": "course-word:w1",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "yok",
+          "source": "course-word:w134",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "máy",
+          "source": "course-word:w22",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "gàa",
+          "source": "course-word:w15",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "rin",
+          "source": "course-word:w25",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "fue",
+          "source": "course-word:w100",
+          "usage": "attested lexical form; new combination proposed"
+        },
+        {
+          "form": "lay",
+          "source": "course-word:w56",
+          "usage": "attested lexical form; new combination proposed"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "tea-on-table",
+      "title": "Tea on the table",
+      "lines": [
+        "p02-02",
+        "p12-06",
+        "p03-06"
+      ],
+      "questions": [
+        [
+          "What is requested?",
+          "Some tea",
+          [
+            "Some tea",
+            "Some food",
+            "A book"
+          ],
+          "p02-02"
+        ],
+        [
+          "Where is the tea?",
+          "On the table",
+          [
+            "On the table",
+            "Under the table",
+            "Behind the house"
+          ],
+          "p12-06"
+        ],
+        [
+          "What did the speaker buy?",
+          "That cup",
+          [
+            "That cup",
+            "A dog",
+            "A door"
+          ],
+          "p03-06"
+        ]
+      ]
+    },
+    {
+      "id": "reading-now",
+      "title": "A book and a reader",
+      "lines": [
+        "p01-01",
+        "p04-03",
+        "p08-02"
+      ],
+      "questions": [
+        [
+          "Whose book is introduced?",
+          "Your book",
+          [
+            "Your book",
+            "My book",
+            "His/her cup"
+          ],
+          "p01-01"
+        ],
+        [
+          "What is the speaker doing?",
+          "Reading the book",
+          [
+            "Reading the book",
+            "Opening a door",
+            "Going home"
+          ],
+          "p04-03"
+        ],
+        [
+          "Who has already read this book?",
+          "You",
+          [
+            "You",
+            "The speaker",
+            "Nobody"
+          ],
+          "p08-02"
+        ]
+      ]
+    },
+    {
+      "id": "room-scene",
+      "title": "Looking around",
+      "lines": [
+        "p05-01",
+        "p05-02",
+        "p05-04"
+      ],
+      "questions": [
+        [
+          "What is on the table?",
+          "A cup",
+          [
+            "A cup",
+            "A book",
+            "A dog"
+          ],
+          "p05-01"
+        ],
+        [
+          "Where is the book?",
+          "Under the table",
+          [
+            "Under the table",
+            "On the table",
+            "Beside you"
+          ],
+          "p05-02"
+        ],
+        [
+          "What is behind the house?",
+          "A dog",
+          [
+            "A dog",
+            "A mountain",
+            "The moon"
+          ],
+          "p05-04"
+        ]
+      ]
+    },
+    {
+      "id": "different-wants",
+      "title": "Different wants",
+      "lines": [
+        "p13-03",
+        "p13-04",
+        "p13-06"
+      ],
+      "questions": [
+        [
+          "In the first line, which predicate is negated?",
+          "Wanting",
+          [
+            "Wanting",
+            "Going",
+            "Coming"
+          ],
+          "p13-03"
+        ],
+        [
+          "In the second line, who is not to go?",
+          "You",
+          [
+            "You",
+            "The speaker",
+            "Everyone"
+          ],
+          "p13-04"
+        ],
+        [
+          "What does the final line express?",
+          "You want everyone not to come",
+          [
+            "You want everyone not to come",
+            "You do not want everyone to come",
+            "You want everyone to come"
+          ],
+          "p13-06"
+        ]
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "title": "Ask for tea",
+      "description": "Make a request, then say what you want to buy.",
+      "turns": [
+        [
+          null,
+          "p02-02",
+          "You are at a table with a friend. Ask for some tea."
+        ],
+        [
+          null,
+          "p02-06",
+          "Say you want to buy tea."
+        ]
+      ]
+    },
+    {
+      "title": "Help a friend",
+      "description": "Identify the recipient and explain an action.",
+      "turns": [
+        [
+          null,
+          "p02-03",
+          "Ask someone to give him/her this book."
+        ],
+        [
+          null,
+          "p10-06",
+          "Say you opened the door for your friend."
+        ]
+      ]
+    },
+    {
+      "title": "A book discussion",
+      "description": "Identify an owner and report a completed action.",
+      "turns": [
+        [
+          "e13",
+          "p01-01",
+          "Identify this as your partner’s book."
+        ],
+        [
+          null,
+          "p03-03",
+          "Say that you have read the book."
+        ],
+        [
+          null,
+          "p08-02",
+          "Make this book the topic and say your partner has already read it."
+        ]
+      ]
+    }
+  ]
+}

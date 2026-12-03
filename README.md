@@ -2,6 +2,14 @@
 
 A self-contained static learning site. Open `index.html` directly, or serve this folder with a local HTTP server. No backend or build step is needed to use the supplied files.
 
+## December 2026 redesign
+
+The live interface implements the [Sseynoy Figma screens](https://www.figma.com/design/4MdfNhfBHUqXbsfddFM3YR?node-id=101-73), using Inter, neutral reading surfaces, a desktop sidebar, mobile bottom navigation, and focused exercises. The dictionary pairs scoped search results with an entry detail; creator review pairs a sentence list with its editor. Fonts and the exact exported Figma icons are bundled locally.
+
+The full specialist article, Wikipedia links, and 漢字音体系 / Middle Chinese comparison are retained. Learning state and creator-review storage keys are unchanged. See `DESIGN.md` for screen mappings and validation.
+
+The deployable repository has a standalone responsive smoke test: `node tests/redesign.cjs`. In the full workspace, run `node app/tests/redesign.cjs`. Both accept `PLAYWRIGHT_MODULE` and `CHROME_PATH`. The full language and learning regression suite below requires the full workspace and source evidence.
+
 ## Course and proposal preview
 
 - **Original core:** 14 units and 37 short lessons. The old quantified-water model is superseded by the creator’s later judgment; its exercise slot now uses an approved cup request.
@@ -49,9 +57,12 @@ The full workspace also contains source snapshots, immutable upstream handoffs, 
 ```sh
 node scripts/build_readings.cjs
 node scripts/build_expansion.cjs
+node scripts/build_sino_analysis.cjs
 python3 scripts/build_about.py
 ```
 
 The downloadable app uses already generated bundles and does not require these development sources at runtime.
+
+The About article's **Sino-derived readings and Middle Chinese (漢字音体系)** section compares initials, rimes, divisions, medials, codas, and tone classes with the source categories. `build_sino_analysis.cjs` produces the source alignment and audit used by the article; run it again whenever the current reading bundle or its source engine changes. The alignment distinguishes regular readings, lexical redistributions, and explicit creator corrections, and records entering-tone exceptions without changing them.
 
 To integrate a returned human review in the full workspace, run `node scripts/import_review.cjs /path/to/Sseynoy-Curriculum-Review.json`, then rebuild the expansion. The importer validates every ID/baseline, preserves the exact input with its SHA-256 in `curriculum/reviews/`, and promotes only records explicitly marked approved and retains revision feedback. Structured repairs are proposals until separately approved. Pending records do not revoke or create approvals.

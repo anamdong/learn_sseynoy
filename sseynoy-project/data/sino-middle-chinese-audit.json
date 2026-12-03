@@ -1,0 +1,1292 @@
+{
+  "generatedOn": "2026-11-30",
+  "readingSystem": "creator-2026-11-25",
+  "scope": "Guangyun-derived source entries with successful conversion; excludes supplemental readings and lookup aliases. Entry counts are not usage frequencies.",
+  "sourceEntries": 25345,
+  "redistributionChangedEntries": 9002,
+  "redistributionChangedCharacters": 7812,
+  "toneCounts": {
+    "平": 9756,
+    "上": 4807,
+    "去": 5374,
+    "入": 5408
+  },
+  "toneMarkMismatches": [],
+  "enteringEndings": {
+    "k": 1866,
+    "ch": 778,
+    "t": 1389,
+    "ts": 436,
+    "other": 11,
+    "v": 287,
+    "p": 641
+  },
+  "enteringNonCheckedExceptions": [
+    {
+      "character": "麧",
+      "xiaoyun": "下没（麧）",
+      "initialMu": "匣",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "痕",
+      "tone": "入",
+      "rimeKey": "痕一",
+      "regular": "hoen",
+      "redistributed": "hoen",
+      "current": "hoen",
+      "redistribution": false,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "𥝖",
+      "xiaoyun": "下没（麧）",
+      "initialMu": "匣",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "痕",
+      "tone": "入",
+      "rimeKey": "痕一",
+      "regular": "hoen",
+      "redistributed": "hoen",
+      "current": "hoen",
+      "redistribution": false,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "齕",
+      "xiaoyun": "下没（麧）",
+      "initialMu": "匣",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "痕",
+      "tone": "入",
+      "rimeKey": "痕一",
+      "regular": "hoen",
+      "redistributed": "hoen",
+      "current": "hoen",
+      "redistribution": false,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "紇",
+      "xiaoyun": "下没（麧）",
+      "initialMu": "匣",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "痕",
+      "tone": "入",
+      "rimeKey": "痕一",
+      "regular": "hoen",
+      "redistributed": "hoen",
+      "current": "hoen",
+      "redistribution": false,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "淈",
+      "xiaoyun": "下没（麧）",
+      "initialMu": "匣",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "痕",
+      "tone": "入",
+      "rimeKey": "痕一",
+      "regular": "hoen",
+      "redistributed": "hoen",
+      "current": "hoen",
+      "redistribution": false,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "摋",
+      "xiaoyun": "桑割（躠）",
+      "initialMu": "心",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "寒",
+      "tone": "入",
+      "rimeKey": "曷",
+      "regular": "sat",
+      "redistributed": "saae",
+      "current": "saae",
+      "redistribution": true,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "𠱡",
+      "xiaoyun": "桑割（躠）",
+      "initialMu": "心",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "寒",
+      "tone": "入",
+      "rimeKey": "曷",
+      "regular": "sat",
+      "redistributed": "saae",
+      "current": "saae",
+      "redistribution": true,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "𨐖",
+      "xiaoyun": "桑割（躠）",
+      "initialMu": "心",
+      "kaihe": "開",
+      "deng": "一",
+      "rimeName": "寒",
+      "tone": "入",
+      "rimeKey": "曷",
+      "regular": "sat",
+      "redistributed": "saae",
+      "current": "saae",
+      "redistribution": true,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "𨰉",
+      "xiaoyun": "査鎋（𨰉）",
+      "initialMu": "崇",
+      "kaihe": "開",
+      "deng": "二",
+      "rimeName": "刪",
+      "tone": "入",
+      "rimeKey": "黠",
+      "regular": "sat",
+      "redistributed": "saae",
+      "current": "saae",
+      "redistribution": true,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "耫",
+      "xiaoyun": "査鎋（𨰉）",
+      "initialMu": "崇",
+      "kaihe": "開",
+      "deng": "二",
+      "rimeName": "刪",
+      "tone": "入",
+      "rimeKey": "黠",
+      "regular": "sat",
+      "redistributed": "saae",
+      "current": "saae",
+      "redistribution": true,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    },
+    {
+      "character": "㳐",
+      "xiaoyun": "査鎋（𨰉）",
+      "initialMu": "崇",
+      "kaihe": "開",
+      "deng": "二",
+      "rimeName": "刪",
+      "tone": "入",
+      "rimeKey": "黠",
+      "regular": "sat",
+      "redistributed": "saae",
+      "current": "saae",
+      "redistribution": true,
+      "creatorCorrection": "",
+      "palatalConditioned": false
+    }
+  ],
+  "originalSyllableGroups": 3883,
+  "groupsWithMultipleCurrentReadings": 1898,
+  "inventory": {
+    "initial_count": 25,
+    "rhyme_count": 209,
+    "possible_combinations": 5225,
+    "attested_combinations": 2256,
+    "gaps": 2969,
+    "note": "The table uses tone-neutralized, surface Sino readings. A gap means the combination does not occur in the current dictionary output; it does not automatically mean the underlying Middle Chinese combination is impossible."
+  },
+  "initials": [
+    {
+      "initial": "並",
+      "defaultSpelling": "b",
+      "entries": 1118
+    },
+    {
+      "initial": "云",
+      "defaultSpelling": "",
+      "entries": 335
+    },
+    {
+      "initial": "以",
+      "defaultSpelling": "y",
+      "entries": 965
+    },
+    {
+      "initial": "來",
+      "defaultSpelling": "l",
+      "entries": 1734
+    },
+    {
+      "initial": "俟",
+      "defaultSpelling": "sh",
+      "entries": 8
+    },
+    {
+      "initial": "初",
+      "defaultSpelling": "ch",
+      "entries": 251
+    },
+    {
+      "initial": "匣",
+      "defaultSpelling": "h",
+      "entries": 1313
+    },
+    {
+      "initial": "娘",
+      "defaultSpelling": "nh",
+      "entries": 221
+    },
+    {
+      "initial": "定",
+      "defaultSpelling": "d",
+      "entries": 1022
+    },
+    {
+      "initial": "崇",
+      "defaultSpelling": "s",
+      "entries": 238
+    },
+    {
+      "initial": "常",
+      "defaultSpelling": "s",
+      "entries": 354
+    },
+    {
+      "initial": "幫",
+      "defaultSpelling": "b",
+      "entries": 862
+    },
+    {
+      "initial": "影",
+      "defaultSpelling": "'",
+      "entries": 1365
+    },
+    {
+      "initial": "從",
+      "defaultSpelling": "z",
+      "entries": 545
+    },
+    {
+      "initial": "徹",
+      "defaultSpelling": "ch",
+      "entries": 309
+    },
+    {
+      "initial": "心",
+      "defaultSpelling": "s",
+      "entries": 930
+    },
+    {
+      "initial": "日",
+      "defaultSpelling": "r",
+      "entries": 406
+    },
+    {
+      "initial": "昌",
+      "defaultSpelling": "ch",
+      "entries": 240
+    },
+    {
+      "initial": "明",
+      "defaultSpelling": "m",
+      "entries": 1111
+    },
+    {
+      "initial": "曉",
+      "defaultSpelling": "h",
+      "entries": 1111
+    },
+    {
+      "initial": "書",
+      "defaultSpelling": "sh",
+      "entries": 324
+    },
+    {
+      "initial": "泥",
+      "defaultSpelling": "n",
+      "entries": 303
+    },
+    {
+      "initial": "清",
+      "defaultSpelling": "c",
+      "entries": 586
+    },
+    {
+      "initial": "溪",
+      "defaultSpelling": "k",
+      "entries": 1071
+    },
+    {
+      "initial": "滂",
+      "defaultSpelling": "p",
+      "entries": 654
+    },
+    {
+      "initial": "澄",
+      "defaultSpelling": "zh",
+      "entries": 482
+    },
+    {
+      "initial": "生",
+      "defaultSpelling": "sh",
+      "entries": 431
+    },
+    {
+      "initial": "疑",
+      "defaultSpelling": "",
+      "entries": 829
+    },
+    {
+      "initial": "知",
+      "defaultSpelling": "zh",
+      "entries": 403
+    },
+    {
+      "initial": "章",
+      "defaultSpelling": "zh",
+      "entries": 589
+    },
+    {
+      "initial": "端",
+      "defaultSpelling": "d",
+      "entries": 617
+    },
+    {
+      "initial": "精",
+      "defaultSpelling": "z",
+      "entries": 774
+    },
+    {
+      "initial": "群",
+      "defaultSpelling": "g",
+      "entries": 717
+    },
+    {
+      "initial": "船",
+      "defaultSpelling": "sh",
+      "entries": 78
+    },
+    {
+      "initial": "莊",
+      "defaultSpelling": "zh",
+      "entries": 233
+    },
+    {
+      "initial": "見",
+      "defaultSpelling": "g",
+      "entries": 2029
+    },
+    {
+      "initial": "透",
+      "defaultSpelling": "t",
+      "entries": 543
+    },
+    {
+      "initial": "邪",
+      "defaultSpelling": "x",
+      "entries": 244
+    }
+  ],
+  "defaultRimes": {
+    "東一": "ung",
+    "屋一": "uk",
+    "東三": "iung",
+    "屋三": "iuk",
+    "冬一": "ong",
+    "沃": "ok",
+    "鍾三": "iong",
+    "燭": "iok",
+    "江二": "ang",
+    "覺": "ak",
+    "唐一": "ang",
+    "鐸": "ak",
+    "唐一合": "wang",
+    "鐸合": "wak",
+    "陽三": "iang",
+    "藥": "iak",
+    "陽三合": "yang",
+    "藥合": "yak",
+    "庚二": "aang",
+    "陌二": "aak",
+    "庚二合": "waang",
+    "陌二合": "waak",
+    "庚三": "iaang",
+    "陌三": "iaak",
+    "庚三合": "uaang",
+    "陌三合": "uaak",
+    "耕二": "ang",
+    "麥": "ak",
+    "耕二合": "wang",
+    "麥合": "wak",
+    "清三": "ing",
+    "昔": "ik",
+    "清三合": "ing",
+    "昔合": "ik",
+    "青四": "eng",
+    "錫": "ek",
+    "青四合": "yeng",
+    "錫合": "yek",
+    "登一": "ung",
+    "德": "uk",
+    "登一合": "wung",
+    "德合": "wuk",
+    "蒸三": "ing",
+    "職": "ik",
+    "蒸三合": "wing",
+    "職合": "ik",
+    "眞A三": "in",
+    "質A": "it",
+    "眞B三": "in",
+    "質B": "it",
+    "眞B三合": "uin",
+    "質B合": "uit",
+    "臻三": "ien",
+    "櫛": "iet",
+    "諄三合": "un",
+    "術": "ut",
+    "痕一": "on",
+    "魂一合": "won",
+    "沒": "wot",
+    "欣三": "un",
+    "迄": "ut",
+    "文三合": "un",
+    "物": "ut",
+    "寒一開": "an",
+    "曷": "at",
+    "桓一合": "wan",
+    "末": "wat",
+    "元三": "ian",
+    "月": "iat",
+    "元三合": "uan",
+    "月合": "uat",
+    "刪二": "an",
+    "黠": "at",
+    "刪二合": "wan",
+    "黠合": "wat",
+    "山二": "aan",
+    "鎋": "aat",
+    "山二合": "waan",
+    "鎋合": "waat",
+    "仙A三": "en",
+    "薛A": "et",
+    "仙A三合": "uen",
+    "薛A合": "uet",
+    "仙B三": "ien",
+    "薛B": "iet",
+    "仙B三合": "uen",
+    "薛B合": "uet",
+    "先四": "in",
+    "屑": "it",
+    "先四合": "uin",
+    "屑合": "uit",
+    "侵A三": "im",
+    "緝A": "ip",
+    "侵B三": "im",
+    "緝B": "ip",
+    "談一": "am",
+    "盍": "ap",
+    "嚴三": "iem",
+    "業": "iep",
+    "凡三合": "yom",
+    "乏": "yop",
+    "銜二": "aam",
+    "狎": "aap",
+    "咸二": "em",
+    "洽": "ep",
+    "鹽A三": "im",
+    "葉A": "ip",
+    "鹽B三": "iem",
+    "葉B": "iep",
+    "添四": "im",
+    "怗": "ip",
+    "覃一": "am",
+    "合": "ap",
+    "歌一": "aa",
+    "戈一合": "wa",
+    "戈三": "ia",
+    "戈三合": "ua",
+    "麻二": "a",
+    "麻二合": "wa",
+    "麻三": "ia",
+    "支A三": "i",
+    "支A三合": "wi",
+    "支B三": "i",
+    "支B三合": "wi",
+    "脂A三": "i",
+    "脂A三合": "wi",
+    "脂B三": "i",
+    "脂B三合": "wi",
+    "之三": "i",
+    "微三": "ey",
+    "微三合": "wey",
+    "魚三": "iu",
+    "模一": "o",
+    "虞三合": "u",
+    "泰一": "ai",
+    "泰一合": "wai",
+    "廢三": "iay",
+    "廢三合": "yay",
+    "夬二": "ai",
+    "夬二合": "wai",
+    "佳二": "aay",
+    "佳二合": "waay",
+    "皆二": "ay",
+    "皆二合": "way",
+    "祭A三": "ie",
+    "祭A三合": "ue",
+    "祭B三": "ie",
+    "祭B三合": "ue",
+    "齊四": "i",
+    "齊四合": "wi",
+    "咍一": "ay",
+    "灰一合": "way",
+    "豪一": "aw",
+    "肴二": "iaw",
+    "宵A三": "ieu",
+    "宵B三": "iew",
+    "蕭四": "iau",
+    "尤三": "iou",
+    "侯一": "ow",
+    "幽三": "iu"
+  },
+  "engineVowelShiftClasses": [
+    "並",
+    "奉",
+    "定",
+    "澄",
+    "従",
+    "邪",
+    "牀",
+    "禅",
+    "群",
+    "匣"
+  ],
+  "vowelShiftCaution": "This is the exact implementation set, not a complete traditional 全濁 class. The source uses 從, while the set spells that item 従; 常/崇/俟/船 are not included. No language correction is inferred.",
+  "examples": {
+    "east": {
+      "character": "東",
+      "reading": "dung",
+      "mc": {
+        "initialMu": "端",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "平",
+        "rimeKey": "東一"
+      },
+      "xiaoyun": "德紅（東）",
+      "regular": "dung",
+      "creatorCorrection": false
+    },
+    "same": {
+      "character": "同",
+      "reading": "dueng",
+      "mc": {
+        "initialMu": "定",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "平",
+        "rimeKey": "東一"
+      },
+      "xiaoyun": "徒紅（同）",
+      "regular": "dueng",
+      "creatorCorrection": false
+    },
+    "through": {
+      "character": "通",
+      "reading": "tung",
+      "mc": {
+        "initialMu": "透",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "平",
+        "rimeKey": "東一"
+      },
+      "xiaoyun": "他紅（通）",
+      "regular": "tung",
+      "creatorCorrection": false
+    },
+    "public": {
+      "character": "公",
+      "reading": "gung",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "平",
+        "rimeKey": "東一"
+      },
+      "xiaoyun": "古紅（公）",
+      "regular": "gung",
+      "creatorCorrection": false
+    },
+    "empty": {
+      "character": "空",
+      "reading": "kung",
+      "mc": {
+        "initialMu": "溪",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "平",
+        "rimeKey": "東一"
+      },
+      "xiaoyun": "苦紅（空）",
+      "regular": "kung",
+      "creatorCorrection": false
+    },
+    "self": {
+      "character": "己",
+      "reading": "gí",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "之",
+        "tone": "上",
+        "rimeKey": "之三"
+      },
+      "xiaoyun": "居里（紀）",
+      "regular": "gí",
+      "creatorCorrection": false
+    },
+    "rise": {
+      "character": "起",
+      "reading": "kí",
+      "mc": {
+        "initialMu": "溪",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "之",
+        "tone": "上",
+        "rimeKey": "之三"
+      },
+      "xiaoyun": "墟里（起）",
+      "regular": "kí",
+      "creatorCorrection": false
+    },
+    "period": {
+      "character": "期",
+      "reading": "gy",
+      "mc": {
+        "initialMu": "群",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "之",
+        "tone": "平",
+        "rimeKey": "之三"
+      },
+      "xiaoyun": "渠之（其）",
+      "regular": "gy",
+      "creatorCorrection": false
+    },
+    "tea": {
+      "character": "茶",
+      "reading": "zhae",
+      "mc": {
+        "initialMu": "澄",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "麻",
+        "tone": "平",
+        "rimeKey": "麻二"
+      },
+      "xiaoyun": "宅加（𡨀）",
+      "regular": "zhae",
+      "creatorCorrection": false
+    },
+    "know": {
+      "character": "知",
+      "reading": "ji",
+      "mc": {
+        "initialMu": "知",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "支B",
+        "tone": "平",
+        "rimeKey": "支B三"
+      },
+      "xiaoyun": "陟移（知）",
+      "regular": "zhi",
+      "creatorCorrection": false
+    },
+    "chapter": {
+      "character": "章",
+      "reading": "zhang",
+      "mc": {
+        "initialMu": "章",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "陽",
+        "tone": "平",
+        "rimeKey": "陽三"
+      },
+      "xiaoyun": "諸良（章）",
+      "regular": "zhang",
+      "creatorCorrection": false
+    },
+    "daughter": {
+      "character": "女",
+      "reading": "nhú",
+      "mc": {
+        "initialMu": "娘",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "魚",
+        "tone": "上",
+        "rimeKey": "魚三"
+      },
+      "xiaoyun": "尼吕（女）",
+      "regular": "nhú",
+      "creatorCorrection": false
+    },
+    "person": {
+      "character": "人",
+      "reading": "rin",
+      "mc": {
+        "initialMu": "日",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "眞A",
+        "tone": "平",
+        "rimeKey": "眞A三"
+      },
+      "xiaoyun": "如鄰（仁）",
+      "regular": "rin",
+      "creatorCorrection": false
+    },
+    "day": {
+      "character": "日",
+      "reading": "rit",
+      "mc": {
+        "initialMu": "日",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "眞A",
+        "tone": "入",
+        "rimeKey": "質A"
+      },
+      "xiaoyun": "人質（日）",
+      "regular": "rit",
+      "creatorCorrection": false
+    },
+    "I": {
+      "character": "我",
+      "reading": "áa",
+      "mc": {
+        "initialMu": "疑",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "歌",
+        "tone": "上",
+        "rimeKey": "歌一"
+      },
+      "xiaoyun": "五可（我）",
+      "regular": "áa",
+      "creatorCorrection": false
+    },
+    "five": {
+      "character": "五",
+      "reading": "ó",
+      "mc": {
+        "initialMu": "疑",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "模",
+        "tone": "上",
+        "rimeKey": "模一"
+      },
+      "xiaoyun": "疑古（五）",
+      "regular": "ó",
+      "creatorCorrection": false
+    },
+    "fly": {
+      "character": "飛",
+      "reading": "fey",
+      "mc": {
+        "initialMu": "幫",
+        "kaihe": "合",
+        "deng": "三",
+        "rimeName": "微",
+        "tone": "平",
+        "rimeKey": "微三合"
+      },
+      "xiaoyun": "甫微（猆）",
+      "regular": "fey",
+      "creatorCorrection": false
+    },
+    "subtle": {
+      "character": "微",
+      "reading": "mey",
+      "mc": {
+        "initialMu": "明",
+        "kaihe": "合",
+        "deng": "三",
+        "rimeName": "微",
+        "tone": "平",
+        "rimeKey": "微三合"
+      },
+      "xiaoyun": "無非（微）",
+      "regular": "mey",
+      "creatorCorrection": false
+    },
+    "light": {
+      "character": "光",
+      "reading": "gwang",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "合",
+        "deng": "一",
+        "rimeName": "唐",
+        "tone": "平",
+        "rimeKey": "唐一合"
+      },
+      "xiaoyun": "古黃（光）",
+      "regular": "gwang",
+      "creatorCorrection": false
+    },
+    "king": {
+      "character": "王",
+      "reading": "vang",
+      "mc": {
+        "initialMu": "云",
+        "kaihe": "合",
+        "deng": "三",
+        "rimeName": "陽",
+        "tone": "平",
+        "rimeKey": "陽三合"
+      },
+      "xiaoyun": "雨方（王）",
+      "regular": "vang",
+      "creatorCorrection": false
+    },
+    "river": {
+      "character": "江",
+      "reading": "gang",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "江",
+        "tone": "平",
+        "rimeKey": "江二"
+      },
+      "xiaoyun": "古雙（江）",
+      "regular": "gang",
+      "creatorCorrection": false
+    },
+    "ridge": {
+      "character": "岡",
+      "reading": "gang",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "唐",
+        "tone": "平",
+        "rimeKey": "唐一"
+      },
+      "xiaoyun": "古郎（岡）",
+      "regular": "gang",
+      "creatorCorrection": false
+    },
+    "plough": {
+      "character": "耕",
+      "reading": "gang",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "耕",
+        "tone": "平",
+        "rimeKey": "耕二"
+      },
+      "xiaoyun": "古莖（耕）",
+      "regular": "gang",
+      "creatorCorrection": false
+    },
+    "life": {
+      "character": "生",
+      "reading": "shaang",
+      "mc": {
+        "initialMu": "生",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "庚",
+        "tone": "平",
+        "rimeKey": "庚二"
+      },
+      "xiaoyun": "所庚（生）",
+      "regular": "shaang",
+      "creatorCorrection": false
+    },
+    "hundred": {
+      "character": "百",
+      "reading": "baak",
+      "mc": {
+        "initialMu": "幫",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "庚",
+        "tone": "入",
+        "rimeKey": "陌二"
+      },
+      "xiaoyun": "博陌（伯）",
+      "regular": "baak",
+      "creatorCorrection": false
+    },
+    "clear": {
+      "character": "清",
+      "reading": "cing",
+      "mc": {
+        "initialMu": "清",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "清",
+        "tone": "平",
+        "rimeKey": "清三"
+      },
+      "xiaoyun": "七情（清）",
+      "regular": "cing",
+      "creatorCorrection": false
+    },
+    "blue": {
+      "character": "青",
+      "reading": "ceng",
+      "mc": {
+        "initialMu": "清",
+        "kaihe": "開",
+        "deng": "四",
+        "rimeName": "青",
+        "tone": "平",
+        "rimeKey": "青四"
+      },
+      "xiaoyun": "倉經（靑）",
+      "regular": "ceng",
+      "creatorCorrection": false
+    },
+    "gold": {
+      "character": "金",
+      "reading": "gim",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "侵B",
+        "tone": "平",
+        "rimeKey": "侵B三"
+      },
+      "xiaoyun": "居吟（金）",
+      "regular": "gim",
+      "creatorCorrection": false
+    },
+    "combine": {
+      "character": "兼",
+      "reading": "gim",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "四",
+        "rimeName": "添",
+        "tone": "平",
+        "rimeKey": "添四"
+      },
+      "xiaoyun": "古甜（兼）",
+      "regular": "gim",
+      "creatorCorrection": false
+    },
+    "heart": {
+      "character": "心",
+      "reading": "sim",
+      "mc": {
+        "initialMu": "心",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "侵A",
+        "tone": "平",
+        "rimeKey": "侵A三"
+      },
+      "xiaoyun": "息林（心）",
+      "regular": "sim",
+      "creatorCorrection": false
+    },
+    "fear": {
+      "character": "怯",
+      "reading": "kev",
+      "mc": {
+        "initialMu": "溪",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "嚴",
+        "tone": "入",
+        "rimeKey": "業"
+      },
+      "xiaoyun": "去劫（怯）",
+      "regular": "kev",
+      "creatorCorrection": false
+    },
+    "comb": {
+      "character": "櫛",
+      "reading": "zhets",
+      "mc": {
+        "initialMu": "莊",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "臻",
+        "tone": "入",
+        "rimeKey": "櫛"
+      },
+      "xiaoyun": "阻瑟（櫛）",
+      "regular": "zhets",
+      "creatorCorrection": false
+    },
+    "shrink": {
+      "character": "縮",
+      "reading": "shuch",
+      "mc": {
+        "initialMu": "生",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "東",
+        "tone": "入",
+        "rimeKey": "屋三"
+      },
+      "xiaoyun": "所六（縮）",
+      "regular": "shuch",
+      "creatorCorrection": false
+    },
+    "sword": {
+      "character": "劍",
+      "reading": "gèmh",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "嚴",
+        "tone": "去",
+        "rimeKey": "嚴三"
+      },
+      "xiaoyun": "居欠（劔）",
+      "regular": "gèmh",
+      "creatorCorrection": false
+    },
+    "book": {
+      "character": "書",
+      "reading": "shuh",
+      "mc": {
+        "initialMu": "書",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "魚",
+        "tone": "平",
+        "rimeKey": "魚三"
+      },
+      "xiaoyun": "傷魚（書）",
+      "regular": "shuh",
+      "creatorCorrection": false
+    },
+    "director": {
+      "character": "董",
+      "reading": "dúng",
+      "mc": {
+        "initialMu": "端",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "上",
+        "rimeKey": "東一"
+      },
+      "xiaoyun": "多動（董）",
+      "regular": "dúng",
+      "creatorCorrection": false
+    },
+    "freeze": {
+      "character": "凍",
+      "reading": "dùng",
+      "mc": {
+        "initialMu": "端",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "去",
+        "rimeKey": "東一"
+      },
+      "xiaoyun": "多貢（涷）",
+      "regular": "dùng",
+      "creatorCorrection": false
+    },
+    "house": {
+      "character": "屋",
+      "reading": "uk",
+      "mc": {
+        "initialMu": "影",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "東",
+        "tone": "入",
+        "rimeKey": "屋一"
+      },
+      "xiaoyun": "烏谷（屋）",
+      "regular": "uk",
+      "creatorCorrection": false
+    },
+    "tie": {
+      "character": "結",
+      "reading": "git",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "四",
+        "rimeName": "先",
+        "tone": "入",
+        "rimeKey": "屑"
+      },
+      "xiaoyun": "古屑（結）",
+      "regular": "git",
+      "creatorCorrection": false
+    },
+    "clean": {
+      "character": "潔",
+      "reading": "geot",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "四",
+        "rimeName": "先",
+        "tone": "入",
+        "rimeKey": "屑"
+      },
+      "xiaoyun": "古屑（結）",
+      "regular": "git",
+      "creatorCorrection": false
+    },
+    "all": {
+      "character": "皆",
+      "reading": "guy",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "皆",
+        "tone": "平",
+        "rimeKey": "皆二"
+      },
+      "xiaoyun": "古諧（皆）",
+      "regular": "gay",
+      "creatorCorrection": false
+    },
+    "stairs": {
+      "character": "階",
+      "reading": "gay",
+      "mc": {
+        "initialMu": "見",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "皆",
+        "tone": "平",
+        "rimeKey": "皆二"
+      },
+      "xiaoyun": "古諧（皆）",
+      "regular": "gay",
+      "creatorCorrection": false
+    },
+    "grain": {
+      "character": "麧",
+      "reading": "hoen",
+      "mc": {
+        "initialMu": "匣",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "痕",
+        "tone": "入",
+        "rimeKey": "痕一"
+      },
+      "xiaoyun": "下没（麧）",
+      "regular": "hoen",
+      "creatorCorrection": false
+    },
+    "scatter": {
+      "character": "摋",
+      "reading": "saae",
+      "mc": {
+        "initialMu": "心",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "寒",
+        "tone": "入",
+        "rimeKey": "曷"
+      },
+      "xiaoyun": "桑割（躠）",
+      "regular": "sat",
+      "creatorCorrection": false
+    },
+    "place": {
+      "character": "所",
+      "reading": "só",
+      "mc": {
+        "initialMu": "生",
+        "kaihe": "開",
+        "deng": "三",
+        "rimeName": "魚",
+        "tone": "上",
+        "rimeKey": "魚三"
+      },
+      "xiaoyun": "踈舉（所）",
+      "regular": "shúh",
+      "creatorCorrection": true
+    },
+    "shoe": {
+      "character": "鞋",
+      "reading": "haey",
+      "mc": {
+        "initialMu": "匣",
+        "kaihe": "開",
+        "deng": "二",
+        "rimeName": "佳",
+        "tone": "平",
+        "rimeKey": "佳二"
+      },
+      "xiaoyun": "戸佳（㥟）",
+      "regular": "haey",
+      "creatorCorrection": true
+    },
+    "harm": {
+      "character": "害",
+      "reading": "hàei",
+      "mc": {
+        "initialMu": "匣",
+        "kaihe": "開",
+        "deng": "一",
+        "rimeName": "泰",
+        "tone": "去",
+        "rimeKey": "泰一"
+      },
+      "xiaoyun": "胡蓋（害）",
+      "regular": "hàei",
+      "creatorCorrection": true
+    }
+  },
+  "sourceSha256": {
+    "research/current/dictionary-core.js": "d0b165c66aaac212581a9ca44400b4cc08da641aac57fb56dd24a00ac66c23f6",
+    "research/current/Kuankhiunn0704.txt.js": "53f3c7f46e29cd02dc9fbd66ef51547a647b45257747c53763a3abeb13c8c0bf",
+    "upstream-handoffs/sseynoy-dictionary-handoff-2026-11-25.json": "9843457bd230add0220d11edb7323a1ea3642e0c8c393d00523c73d5af54d28c",
+    "app/sseynoy-readings.js": "3e3e6d3a33b42efc09501c3767a5cccfd370f91022734f16e1617b5c73f0a4e2"
+  }
+}

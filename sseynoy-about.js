@@ -24,3 +24,11 @@ document.addEventListener('click',e=>{if(!articleGloss.hidden&&!articleGloss.con
 const infoboxDetails=document.getElementById('infobox-details'),articleNarrow=matchMedia('(max-width:570px)');
 function sizeInfobox(){infoboxDetails.open=!articleNarrow.matches}
 sizeInfobox();articleNarrow.addEventListener('change',sizeInfobox);
+
+const contentsDetails=document.getElementById('contents-details');
+const contentsNarrow=matchMedia('(max-width:1000px)');
+function sizeContents(){contentsDetails.open=!contentsNarrow.matches}
+sizeContents();contentsNarrow.addEventListener('change',sizeContents);
+contentsDetails.addEventListener('click',event=>{if(event.target.closest('a')&&contentsNarrow.matches)contentsDetails.open=false});
+const articleSections=[...document.querySelectorAll('article h2[id],article h3[id]')];
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){document.querySelectorAll('.article-contents a').forEach(a=>{const active=a.hash==='#'+entry.target.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}},{rootMargin:'-100px 0px -65% 0px'});articleSections.forEach(el=>observer.observe(el))}

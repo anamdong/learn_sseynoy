@@ -31,8 +31,23 @@
 :root {
   --ink:#111;
   --muted:#616161;
-  --accent:#06c755;
-  --accent-soft:#f5f5f5;
+  /* Exact Amber tokens from the Figma Foundations rainbow palette. */
+  --color-rainbow-amber-300:#fff9cc;
+  --color-rainbow-amber-400:#ffeb94;
+  --color-rainbow-amber-500:#ffd86b;
+  --color-rainbow-amber-600:#ffc53d;
+  --color-rainbow-amber-700:#fcb321;
+  --color-rainbow-amber-800:#fa9e1e;
+  --color-rainbow-amber-900:#f77911;
+  --color-rainbow-amber-600p:#f7821b;
+  --color-rainbow-amber-500p:#ffb55d;
+  --color-rainbow-amber-400p:#ffdd80;
+  --color-rainbow-amber-300p:#ffe8c2;
+  --accent:var(--color-rainbow-amber-600);
+  --accent-hover:var(--color-rainbow-amber-700);
+  --accent-pressed:var(--color-rainbow-amber-800);
+  --accent-soft:var(--color-rainbow-amber-300p);
+  --progress-track:var(--muted);
   --line:#eaeaea;
   --control:#949494;
   --paper:#fff;
@@ -99,11 +114,11 @@ button.primary:hover:not(:disabled),.link-button:hover {
 }
 button.accent {
   background:var(--accent);
-  border-color:var(--accent);
-  color:#000
+  border-color:var(--ink);
+  color:var(--ink)
 }
 button.accent:hover:not(:disabled) {
-  background:#0bba53
+  background:var(--accent-hover)
 }
 button.quiet,.back-link {
   background:transparent;
@@ -482,13 +497,22 @@ main {
   color:#bfbfbf
 }
 .review-plan .primary {
-  color:#000;
+  color:var(--ink);
   background:var(--accent);
   border-color:var(--accent);
   margin-top:12px
 }
 .review-plan .primary:hover:not(:disabled) {
-  background:#0bba53
+  background:var(--accent-hover)
+}
+button.accent:active:not(:disabled),.review-plan .primary:active:not(:disabled) {
+  background:var(--accent-pressed)
+}
+button.accent:disabled,.review-plan .primary:disabled {
+  background:var(--accent-soft);
+  border-color:var(--control);
+  color:var(--muted);
+  opacity:1
 }
 .phrase-preview {
   background:#2a2a2a;
@@ -1062,11 +1086,11 @@ progress {
   border:0;
   border-radius:10px;
   overflow:hidden;
-  background:#f0f0f0;
+  background:var(--progress-track);
   accent-color:var(--accent)
 }
 progress::-webkit-progress-bar {
-  background:#f0f0f0
+  background:var(--progress-track)
 }
 progress::-webkit-progress-value {
   background:var(--accent)

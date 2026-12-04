@@ -8,6 +8,14 @@ The live interface implements the [Sseynoy Figma screens](https://www.figma.com/
 
 The full specialist article, Wikipedia links, and 漢字音体系 / Middle Chinese comparison are retained. Learning state and creator-review storage keys are unchanged. See `DESIGN.md` for screen mappings and validation.
 
+## English and Japanese
+
+Use the **English / 日本語** selector in the header on any current page. The choice persists across pages and browser restarts; English is the default. A link ending in `?lang=ja` selects and saves Japanese directly.
+
+Japanese covers navigation, lessons and exercise feedback, dictionary meanings and search, the complete linguistic reference, supporting guides, and the creator-review interface. Switching languages during an exercise preserves the question, typed answer, assistance state, and progress. Sseynoy forms, accents, canonical answers, source evidence, and review-file fields retain their original values; source archives and bibliographic titles remain in their original languages.
+
+`sseynoy-i18n.js` handles display localization and `locales/ja.js` supplies Japanese strings and prose. Run `node tests/i18n.cjs` for bilingual verification. Like the responsive test, it accepts `PLAYWRIGHT_MODULE`, `CHROME_PATH`, and `SSEYNOY_ORIGIN`.
+
 The deployable repository has a standalone responsive smoke test: `node tests/redesign.cjs`. In the full workspace, run `node app/tests/redesign.cjs`. Both accept `PLAYWRIGHT_MODULE` and `CHROME_PATH`. The full language and learning regression suite below requires the full workspace and source evidence.
 
 ## Course and proposal preview

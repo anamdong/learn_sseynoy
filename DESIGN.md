@@ -31,3 +31,13 @@ The article generator remains in the full source workspace at `scripts/build_abo
 Rechecked [Foundations](https://www.figma.com/design/4MdfNhfBHUqXbsfddFM3YR?node-id=1-140), specifically Amber `226:133`, usage `227:70`, pairing recipes `227:96`, and color hierarchy `233:70`. Exact `--color-rainbow-amber-*` values are preserved in the app stylesheet and aliased to its existing accent roles. Main surfaces, typography, navigation, and default controls retain the neutral hierarchy.
 
 Amber accents remain opaque in default, hover, pressed, and disabled states. A neutral grey progress track provides at least 3:1 contrast with the Amber fill; neutral ink on active Amber buttons exceeds 4.5:1. The guide's colored status roles are independent of this app's chosen accent family.
+
+The 16 Figma screen headers now use linked Select instances for language choice, and the design notes document the Amber states and bilingual behavior. Source component masters, global variables, and the original prototype connections are unchanged.
+
+## English / 日本語 · 2026-12-04
+
+Every active page has a persistent language selector in the shared header, accessible at mobile widths and during focused exercises. Japanese uses the same layout and neutral/Amber tokens, with Japanese system-font fallbacks. The representative Figma prototype remains in English and specifies the shared selector; the complete Japanese text is available in the live app.
+
+The translation layer changes display text and accessible labels, preserving links, inline linguistic forms, question identities, grading, and stored learner progress. Original Sseynoy/English review inputs and JSON export fields remain source evidence. Archived documents and bibliographic titles keep their original language. Japanese meanings are searchable in the dictionary and creator-review list.
+
+`tests/i18n.cjs` verifies persistent choice, switching during a typed exercise, canonical grading of translated choices, unchanged language data, Japanese search, preserved Wikipedia links and gloss interactions, original review export fields, and layouts from 320 to 1440 pixels.

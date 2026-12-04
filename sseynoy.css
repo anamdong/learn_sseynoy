@@ -2163,3 +2163,16 @@ details>p {
 .practice-recall h2 {
   margin-top:16px
 }
+/* A persistent display-language control is available on every active page. */
+.language-control { flex:none; margin-left:auto; }
+.language-control select { width:112px; min-height:44px; margin:0; padding:9px 12px; font-size:14px; background:#fff; }
+.language-control + .menu-toggle { margin-left:0; }
+html[lang="ja"] body { font-family:Inter,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; }
+html[lang="ja"] .eyebrow,html[lang="ja"] .sidebar-caption { letter-spacing:.04em; }
+html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3 { overflow-wrap:anywhere; }
+@media(min-width:901px){ .header-search { width:30%; } .header-links { gap:16px; } }
+@media(max-width:700px){ .language-control select { width:100px; font-size:13px; } .in-session .header-session { overflow-wrap:anywhere; white-space:normal; font-size:12px; } .in-session .logo { font-size:18px; } .in-session .language-control { margin-left:0; } html[lang="ja"] .nav a { font-size:12px; } }
+.import-details label { position:relative; display:inline-flex; padding:12px 16px; border:1px solid var(--control); border-radius:10px; cursor:pointer; }
+#importReview { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+.import-details label:focus-within { outline:2px solid #5266ff; outline-offset:3px; }
+.in-session .header-session { min-width:0; }

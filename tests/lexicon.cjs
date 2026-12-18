@@ -28,6 +28,11 @@ const dictionaryURL = pathToFileURL(dictionaryRoot + '/').href;
         assert.equal(new Set(core.map(word => word.character)).size, core.length);
         assert.equal(new Set(core.map(word => word.headword)).size, core.length);
         assert.equal(await page.evaluate(() => basicWords.some(word => word.id.startsWith('core-'))), false);
+        const expected = new Map([['海', 'pa'], ['龍', 'la'], ['四', 'sàe'], ['語', 'nòy'], ['對', 'dwày'], ['海星', 'háyseng']]);
+        for (const [character, form] of expected) {
+            assert.equal(core.find(word => word.character === character)?.form, form, character);
+        }
+        assert.equal(core.find(word => word.character === '語')?.headword, 'language');
 
         const company = core.find(word => word.headword === 'company');
         assert.equal(company.character, '會社');
@@ -38,6 +43,9 @@ const dictionaryURL = pathToFileURL(dictionaryRoot + '/').href;
         assert.match(await page.locator('#dictionaryDetail').innerText(), /company/);
         await page.locator('[data-language-select]').selectOption('ja');
         assert.match(await page.locator('#dictionaryDetail').innerText(), /会社/u);
+        await query.fill('海');
+        await page.locator('.entry-select').filter({hasText: /^pa 海/u}).click();
+        assert.match(await page.locator('#dictionaryDetail').innerText(), /\bpa\b/);
         await query.fill('儕');
         assert.match(await page.locator('#wordResults .entry-select').first().innerText(), /-say/u);
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
@@ -52,6 +60,8 @@ const dictionaryURL = pathToFileURL(dictionaryRoot + '/').href;
         assert.equal(await page.locator('#lexicon-results li').count(), 40);
         await page.locator('#lexicon-more').click();
         assert.equal(await page.locator('#lexicon-results li').count(), 80);
+        await page.locator('#word-query').fill('龍');
+        assert.match(await page.locator('#lexicon-results li').first().innerText(), /\bla\s*龍/u);
         await page.locator('#word-query').fill('company');
         assert.match(await page.locator('#lexicon-results li').first().innerText(), /hwàeisáe.*會社/su);
         await page.locator('#lexicon-results li').first().getByRole('link', {name: '會社'}).click();

@@ -86,7 +86,7 @@ core-01324e540d05	swìmin	sleep · to rest in state of reduced consciousness	cor
 core-38e407198b9c	doewshats	head louse · insect	core_lexicon	頭蝨	noun	head louse	人虱	doew shats
 core-a79a7755dc46	shóubì	arm · upper appendage from shoulder to wrist	core_lexicon	手臂	noun	arm	腕	shóu bì
 core-d8a6471fac57	hwàeisáe	company · in legal context, a corporation	core_lexicon	會社	noun	company	会社	hwàei sáe
-core-0ac6d5192ec2	háy	sea · large body of water	core_lexicon	海	noun	sea	海	háy
+core-0ac6d5192ec2	pa	sea · large body of water	core_lexicon	海	noun	sea	海	pa
 core-bb9e2120c6ad	zhènjang	war · conflict involving organized use of arms	core_lexicon	戰爭	noun	war	戦争	zhèn jang
 core-82d3130fa582	sáewang	death · cessation of life	core_lexicon	死亡	noun	death	死	sáe wang
 core-a4c3313deb18	sam	three · digit/figure 3	core_lexicon	三	noun	three	三	sam
@@ -1601,7 +1601,7 @@ core-c0dc89507f05	shithaeng	perform · transitive: to do (something)	core_lexico
 core-da9280c85446	yeulam	cradle · oscillating bed for a baby	core_lexicon	搖籃	noun	cradle	揺り籠	yeu lam
 core-ab13976bf4b2	limyoch	shower · device for bathing	core_lexicon	淋浴	noun	shower	シャワー	lim yoch
 core-c91ded4602b7	ek	grip · to take hold	core_lexicon	握	verb	grip	掴む	ek
-core-4834c87e2efa	leong	dragon · mythical creature	core_lexicon	龍	noun	dragon	竜	leong
+core-4834c87e2efa	la	dragon · mythical creature	core_lexicon	龍	noun	dragon	竜	la
 core-f8829e6d110d	zhik'un	employee · person who provides labor to a company or another person	core_lexicon	職員	noun	employee	従業員	zhik un
 core-11a77577d9f4	hwàeybò	canvas · piece of canvas cloth on which one may paint	core_lexicon	畫布	noun	canvas	画布	hwàey bò
 core-736e0da52b5c	háengzí	apricot · fruit	core_lexicon	杏子	noun	apricot	杏子	háeng zí
@@ -2369,7 +2369,7 @@ core-4d4d1d6862e9	yóuse	occasionally · at relatively infrequent intervals	core
 core-e9396280b817	hwabyeong	vase · container used mainly for displaying flowers	core_lexicon	花瓶	noun	vase	花瓶	hwa byeong
 core-15666533b2a4	gànn'ì	suggest · to ask for without demanding	core_lexicon	建議	verb	suggest	提案する	gànn ì
 core-df655bec60b5	shysháh	alms · something given to the poor as charity	core_lexicon	施捨	noun	alms	施し物	shy sháh
-core-de7754f7eec8	úh	kurdish · language family of Kurdistan	core_lexicon	語	noun	kurdish	クルド語	úh
+core-de7754f7eec8	nòy	language · a system of words used as a form of communication	core_lexicon	語	noun	language	言語	nòy
 core-12eebfc8314b	getýrget'sae	kyrgyz · of, from, or pertaining to Kyrgyzstan, the Kyrgyz people or the Kyrgyz language	core_lexicon	吉爾吉斯	adjective	kyrgyz	キルギス	get ýr get sae
 core-23fbb1a42b87	diaeuzí	cop · police officer (informal)	core_lexicon	條子	noun	cop	おまわりさん	diaeu zí
 core-136e69faa5f5	kaakhóudwan	client · computing: the role of a computer application or system	core_lexicon	客戶端	noun	client	クライアント	kaak hóu dwan

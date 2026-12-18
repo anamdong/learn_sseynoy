@@ -2,16 +2,16 @@ form	english_gloss	status
 soi	I/me	creator_confirmed_2026-11-21
 je	you	creator_confirmed_2026-11-21
 y	he/she; third person	contextual_gloss
-soidáy	we	creator_confirmed_2026-11-21
-jedáy	you plural	creator_confirmed_2026-11-21
-ydáy	they	contextual_gloss
+soisay	we	creator_plural_reform
+jesay	you plural	creator_plural_reform
+ysay	they	creator_plural_reform
 sek	my	creator_confirmed_2026-11-21
 jek	your	creator_confirmed_2026-11-21
 ydek	his/her	contextual_gloss
-soidáydek	our	creator_confirmed_2026-11-21
-jedáydek	your plural	creator_confirmed_2026-11-21
-ydáydek	their	contextual_gloss
--dáy	plural	contextual_gloss
+soisaydek	our	creator_plural_reform
+jesaydek	your plural	creator_plural_reform
+ysaydek	their	creator_plural_reform
+-say	plural	creator_plural_reform
 -dek	genitive	contextual_gloss
 -ek	proposed reduced genitive ending	creator_proposed_analysis
 gàa	general classifier; indefinite marker; possessive linker	contextual_gloss

@@ -2954,7 +2954,11 @@
     },
     {
       "id": "p09-05",
-      "sseynoy": "Ydáy sang hàw.",
+      "sseynoy": "Ysay sang hàw.",
+      "proposal_original": {
+        "sseynoy": "Ydáy sang hàw.",
+        "english": "They like each other."
+      },
       "english": "They like each other.",
       "status": "proposed_for_creator_review",
       "pattern_sources": [
@@ -2968,7 +2972,7 @@
       "unit": "relationships",
       "lexical_evidence": [
         {
-          "form": "ydáy",
+          "form": "ysay",
           "source": "course-word:w5",
           "usage": "attested lexical form; new combination proposed"
         },
@@ -2986,7 +2990,11 @@
     },
     {
       "id": "p09-06",
-      "sseynoy": "Soidáy sang ày.",
+      "sseynoy": "Soisay sang ày.",
+      "proposal_original": {
+        "sseynoy": "Soidáy sang ày.",
+        "english": "We love each other."
+      },
       "english": "We love each other.",
       "status": "proposed_for_creator_review",
       "pattern_sources": [
@@ -3000,7 +3008,7 @@
       "unit": "relationships",
       "lexical_evidence": [
         {
-          "form": "soidáy",
+          "form": "soisay",
           "source": "course-word:w3",
           "usage": "attested lexical form; new combination proposed"
         },

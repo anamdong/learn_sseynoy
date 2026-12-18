@@ -18,7 +18,7 @@ Open this directory in Codex and read `AGENTS.md`, then `SSEYNOY_REFERENCE.md`.
 
 ## Updates in this release
 
-- Pronoun reform: tsòi → soi; zzhi → je; tsèk → sek; zzhek → jek; plurals soidáy / jedáy and genitives soidáydek / jedáydek. Third person unchanged. All unmarked (level) tone for new first/second singular pronouns.
+- Pronoun reform: tsòi → soi; zzhi → je; tsèk → sek; zzhek → jek; plurals soisay / jesay and genitives soisaydek / jesaydek. The plural suffix is -say (儕) throughout the paradigm, including ysay and ysaydek. All unmarked (level) tone for new first/second singular pronouns.
 - Expanded diphthong analysis and precise phonetic correspondences, especially oi /oj/ versus oy /oy/, ai /aj/, ei /ej/, ui /uj/, aei /ɛj/, aey /ɛy/.
 - ey = /iː/ is **not** a diphthong; au and aw both = /au/.
 - 鞋 haey, 害 hàei are confirmed but **near-minimal** due to additional tonal contrast.

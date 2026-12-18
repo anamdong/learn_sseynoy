@@ -841,7 +841,7 @@ const COURSE = {
     },
     {
       "english": "People",
-      "sseynoy": "rindáy",
+      "sseynoy": "rinsay",
       "status": "accepted",
       "modernized_from_2026_11_20": "",
       "id": "e93",
@@ -850,7 +850,7 @@ const COURSE = {
     },
     {
       "english": "Dogs",
-      "sseynoy": "kuíndáy",
+      "sseynoy": "kuínsay",
       "status": "accepted",
       "modernized_from_2026_11_20": "",
       "id": "e94",
@@ -926,7 +926,7 @@ const COURSE = {
     },
     {
       "english": "They love each other.",
-      "sseynoy": "Ydáy sang ày.",
+      "sseynoy": "Ysay sang ày.",
       "status": "creator_confirmed_2026-11-25",
       "modernized_from_2026_11_20": "",
       "id": "g1125-4",
@@ -1041,25 +1041,25 @@ const COURSE = {
       "row": 4
     },
     {
-      "form": "soidáy",
+      "form": "soisay",
       "english_gloss": "we",
-      "status": "creator_confirmed_2026-11-21",
+      "status": "creator_plural_reform",
       "id": "w3",
       "source": "words.tsv",
       "row": 5
     },
     {
-      "form": "jedáy",
+      "form": "jesay",
       "english_gloss": "you plural",
-      "status": "creator_confirmed_2026-11-21",
+      "status": "creator_plural_reform",
       "id": "w4",
       "source": "words.tsv",
       "row": 6
     },
     {
-      "form": "ydáy",
+      "form": "ysay",
       "english_gloss": "they",
-      "status": "contextual_gloss",
+      "status": "creator_plural_reform",
       "id": "w5",
       "source": "words.tsv",
       "row": 7
@@ -1089,33 +1089,34 @@ const COURSE = {
       "row": 10
     },
     {
-      "form": "soidáydek",
+      "form": "soisaydek",
       "english_gloss": "our",
-      "status": "creator_confirmed_2026-11-21",
+      "status": "creator_plural_reform",
       "id": "w9",
       "source": "words.tsv",
       "row": 11
     },
     {
-      "form": "jedáydek",
+      "form": "jesaydek",
       "english_gloss": "your plural",
-      "status": "creator_confirmed_2026-11-21",
+      "status": "creator_plural_reform",
       "id": "w10",
       "source": "words.tsv",
       "row": 12
     },
     {
-      "form": "ydáydek",
+      "form": "ysaydek",
       "english_gloss": "their",
-      "status": "contextual_gloss",
+      "status": "creator_plural_reform",
       "id": "w11",
       "source": "words.tsv",
       "row": 13
     },
     {
-      "form": "-dáy",
+      "form": "-say",
+      "character": "儕",
       "english_gloss": "plural",
-      "status": "contextual_gloss",
+      "status": "creator_plural_reform",
       "id": "w12",
       "source": "words.tsv",
       "row": 14
@@ -2301,25 +2302,25 @@ const COURSE = {
     {
       "person": "1",
       "singular": "soi",
-      "plural": "soidáy",
+      "plural": "soisay",
       "singular_genitive": "sek",
-      "plural_genitive": "soidáydek",
+      "plural_genitive": "soisaydek",
       "status": "confirmed_reform_2026-11-21"
     },
     {
       "person": "2",
       "singular": "je",
-      "plural": "jedáy",
+      "plural": "jesay",
       "singular_genitive": "jek",
-      "plural_genitive": "jedáydek",
+      "plural_genitive": "jesaydek",
       "status": "confirmed_reform_2026-11-21"
     },
     {
       "person": "3",
       "singular": "y",
-      "plural": "ydáy",
+      "plural": "ysay",
       "singular_genitive": "ydek",
-      "plural_genitive": "ydáydek",
+      "plural_genitive": "ysaydek",
       "status": "unchanged"
     }
   ],

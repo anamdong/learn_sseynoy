@@ -7,7 +7,7 @@
 
 ### Release changes — 2026-11-21
 
-**Authoritative pronoun reform:** previous `tsòi` → `soi` (I/me, /soj/, level); `zzhi` → `je` (you, /dʑe/, level); genitives `tsèk` → `sek` and `zzhek` → `jek`. New plural `soidáy`, `jedáy`; new plural genitives `soidáydek`, `jedáydek`. The third-person system `y`, `ydáy`, `ydek`, `ydáydek` is unchanged. The historical spellings remain in `legacy/`; they are **not current standard Sseynoy**. Case and capitalization vary by sentence position.
+**Authoritative pronoun reform:** previous `tsòi` → `soi` (I/me, /soj/, level); `zzhi` → `je` (you, /dʑe/, level); genitives `tsèk` → `sek` and `zzhek` → `jek`. The plural suffix is `-say` (儕). Plural pronouns are `soisay`, `jesay`, and `ysay`; plural genitives are `soisaydek`, `jesaydek`, and `ysaydek`. Third-person singular forms are `y` and `ydek`. The historical spellings remain in `legacy/`; they are **not current standard Sseynoy**. Case and capitalization vary by sentence position.
 
 **Pronunciation expansion:** `oi`=/oj/, `oy`=/oy/, `ai`=/aj/, `ei`=/ej/, `ui`=/uj/, `aei`=/ɛj/, `aey`=/ɛy/, `uei`=/yj/, `ey`=/iː/ (not a diphthong). `au` and `aw` both represent /au/. Creator confirms phonemic distinction of `oi` and `oy` in all environments, and single diphthong phoneme analysis. Newly confirmed reading: 鞋 `haey`, 害 `hàei`. See `data/diphthongs.tsv` and `data/character_reading_overrides_2026-11-21.tsv`.
 
@@ -128,7 +128,7 @@ Three pitch contours, with a segmentally distinguished entering-tone class. Exac
 
 ### 2.5 Writing and lexical strata
 
-Character readings are primarily monosyllabic; most lexical words may comprise one or multiple such morphemes. The Latin script has nonphonemic conventions that can distinguish native forms and historical spellings; reverse IPA lookup is not uniquely reversible. Retain acute/grave marks, apostrophes, hyphens, and known concatenation. Examples: gweyga, zaakrit, myngrit; numeral-classifier it-gàa, it-gueon; contracted zhi'ng, oe'ng, shik'gwa; plural soidáy; use original spelling sik in the attested relative clause rather than silently correcting it. Capitalization varies in sources. Native (純胡文) vs Sino-derived readings are not interchangeable in every context. The inherited dictionary preferred column may be Sino-derived even where colloquial forms are explicitly known (e.g. 我 áa vs **soi**; 汝 rúe vs **je**; 胡 hou vs ssey; 語 úh vs nòy). Do not replace one with the other in the base data. Source: earlier dictionary report; see `data/native_readings_reported.tsv` for reported native entries, separate from explicit evidence. Former `tsòi/zzhi` in the inherited dictionary or quoted corpus are **historical** and not a reason to revert the reform.
+Character readings are primarily monosyllabic; most lexical words may comprise one or multiple such morphemes. The Latin script has nonphonemic conventions that can distinguish native forms and historical spellings; reverse IPA lookup is not uniquely reversible. Retain acute/grave marks, apostrophes, hyphens, and known concatenation. Examples: gweyga, zaakrit, myngrit; numeral-classifier it-gàa, it-gueon; contracted zhi'ng, oe'ng, shik'gwa; plural soisay; use original spelling sik in the attested relative clause rather than silently correcting it. Capitalization varies in sources. Native (純胡文) vs Sino-derived readings are not interchangeable in every context. The inherited dictionary preferred column may be Sino-derived even where colloquial forms are explicitly known (e.g. 我 áa vs **soi**; 汝 rúe vs **je**; 胡 hou vs ssey; 語 úh vs nòy). Do not replace one with the other in the base data. Source: earlier dictionary report; see `data/native_readings_reported.tsv` for reported native entries, separate from explicit evidence. Former `tsòi/zzhi` in the inherited dictionary or quoted corpus are **historical** and not a reason to revert the reform.
 
 ## 3. Nominal structure (名詞句)
 
@@ -136,15 +136,15 @@ Character readings are primarily monosyllabic; most lexical words may comprise o
 
 | Person | Singular | Plural | Singular genitive | Plural genitive |
 |---|---|---|---|---|
-| 1 | soi | soidáy | sek | soidáydek |
-| 2 | je | jedáy | jek | jedáydek |
-| 3 | y | ydáy | ydek | ydáydek |
+| 1 | soi | soisay | sek | soisaydek |
+| 2 | je | jesay | jek | jesaydek |
+| 3 | y | ysay | ydek | ysaydek |
 
-The singular first and second possessives are **confirmed contracted forms** (sek, jek), following the creator’s 2026-11-21 reform, while plural forms permit pronoun + -dáy + -dek. Third person y is attested with both male and female English referents. The same base forms occur in subject, direct object and recipient positions; other cases and inclusive/exclusive distinctions untested. gy is used in a possessive relative (its/her father), not assumed a colloquial synonym in every context. See exact paradigm `data/pronouns.tsv`.
+The singular first and second possessives are **confirmed contracted forms** (sek, jek), following the creator’s 2026-11-21 reform, while plural forms permit pronoun + -say (儕) + -dek. Third person y is attested with both male and female English referents. The same base forms occur in subject, direct object and recipient positions; other cases and inclusive/exclusive distinctions untested. gy is used in a possessive relative (its/her father), not assumed a colloquial synonym in every context. See exact paradigm `data/pronouns.tsv`.
 
 ### 3.2 Number, classifiers and determination
 
--dáy is accepted for pronouns and animate nouns rindáy (people), kuíndáy (dogs); generalization to inanimate nouns is untested. It is not assumed obligatory with plural referents. Numeral + classifier + noun: it-gueon shuh / it-gàa shuh (a book), it-gàa kuín (a dog). gueon is specialized for books in the attested context; gàa general. Bare nouns can be definite or generic. Attested determiners:
+-say (儕) marks plural on pronouns and animate nouns rinsay (people), kuínsay (dogs); generalization to inanimate nouns is untested. It is not assumed obligatory with plural referents. Numeral + classifier + noun: it-gueon shuh / it-gàa shuh (a book), it-gàa kuín (a dog). gueon is specialized for books in the attested context; gàa general. Bare nouns can be definite or generic. Attested determiners:
 
 | Form | Meaning |
 |---|---|

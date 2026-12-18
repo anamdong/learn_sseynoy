@@ -16,6 +16,12 @@ Japanese covers navigation, lessons and exercise feedback, dictionary meanings a
 
 `sseynoy-i18n.js` handles display localization and `locales/ja.js` supplies Japanese strings and prose. Run `node tests/i18n.cjs` for bilingual verification. Like the responsive test, it accepts `PLAYWRIGHT_MODULE`, `CHROME_PATH`, and `SSEYNOY_ORIGIN`.
 
+## Core lexicon and plural suffix
+
+The Words tab searches the expanded core vocabulary by Sseynoy spelling, characters, English, or Japanese. See [Core lexicon](CORE-LEXICON.md) for the source acknowledgments and [TSV download](core-lexicon.tsv) for the headwords.
+
+Plural pronouns and possessives use `-say` (儕), as do the attested animate-noun plurals `rinsay` and `kuínsay`. The lesson engine migrates older saved forms when resuming an exercise. `tests/lexicon.cjs` checks bilingual lookup and standalone dictionary navigation when the dictionary checkout is available.
+
 The deployable repository has a standalone responsive smoke test: `node tests/redesign.cjs`. In the full workspace, run `node app/tests/redesign.cjs`. Both accept `PLAYWRIGHT_MODULE` and `CHROME_PATH`. The full language and learning regression suite below requires the full workspace and source evidence.
 
 ## Course and proposal preview

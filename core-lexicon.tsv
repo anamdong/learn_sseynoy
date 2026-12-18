@@ -2999,3 +2999,23 @@ core-df7371d7b211	shuhdìm	bookshop · shop that sells books	core_lexicon	書店
 core-40a71688e076	sòurú	breastfeed · feed a baby milk via the breasts	core_lexicon	授乳	verb	breastfeed	授乳	sòu rú
 core-64566e3bd076	rémshoktái	chromosome · structure in the cell nucleus	core_lexicon	染色體	noun	chromosome	染色体	rém shok tái
 core-6c0b68f23985	zỳziet	byte · unit of digital information	core_lexicon	字節	noun	byte	バイト	zỳ ziet
+"loan-sandwich"	"sandwich"	"bread with a filling between slices or inside a roll"	"english_loan"	""	"noun"	"sandwich"	"サンドイッチ"	""
+"loan-menu"	"menu"	"a list of dishes available to order, or a list of options in an interface"	"english_loan"	""	"noun"	"menu"	"メニュー（料理の一覧・画面上の選択肢）"	""
+"loan-hamburger"	"hamburger"	"a ground meat patty served in a bun"	"english_loan"	""	"noun"	"hamburger"	"ハンバーガー"	""
+"loan-hot-dog"	"hot dog"	"a cooked sausage served in a split bun"	"english_loan"	""	"noun"	"hot dog"	"ホットドッグ"	""
+"loan-brownie"	"brownie"	"a dense, usually chocolate baked square"	"english_loan"	""	"noun"	"brownie"	"ブラウニー"	""
+"loan-waffle"	"waffle"	"a batter cake cooked in a patterned iron"	"english_loan"	""	"noun"	"waffle"	"ワッフル"	""
+"loan-muffin"	"muffin"	"a small, individually baked quick bread"	"english_loan"	""	"noun"	"muffin"	"マフィン"	""
+"loan-doughnut"	"doughnut"	"a small fried cake, often ring-shaped"	"english_loan"	""	"noun"	"doughnut"	"ドーナツ"	""
+"loan-byte"	"byte"	"a unit of digital information consisting of eight bits in modern computing"	"english_loan"	""	"noun"	"byte"	"バイト（現代のコンピューターでは8ビット）"	""
+"loan-kilobyte"	"kilobyte"	"a unit of digital information equal to 1,000 bytes"	"english_loan"	""	"noun"	"kilobyte"	"キロバイト（1,000バイト）"	""
+"loan-megabyte"	"megabyte"	"a unit of digital information equal to 1,000,000 bytes"	"english_loan"	""	"noun"	"megabyte"	"メガバイト（100万バイト）"	""
+"loan-gigabyte"	"gigabyte"	"a unit of digital information equal to 1,000,000,000 bytes"	"english_loan"	""	"noun"	"gigabyte"	"ギガバイト（10億バイト）"	""
+"loan-pixel"	"pixel"	"an individual picture element in a digital image or display"	"english_loan"	""	"noun"	"pixel"	"ピクセル（画素）"	""
+"loan-podcast"	"podcast"	"an audio or video program distributed online, often as a series"	"english_loan"	""	"noun"	"podcast"	"ポッドキャスト"	""
+"loan-selfie"	"selfie"	"a photograph taken of oneself"	"english_loan"	""	"noun"	"selfie"	"自撮り写真"	""
+"loan-hashtag"	"hashtag"	"a word or phrase preceded by # and used to label or group online posts"	"english_loan"	""	"noun"	"hashtag"	"ハッシュタグ"	""
+"loan-meme"	"meme"	"an image, phrase, or idea that spreads online, often through variations"	"english_loan"	""	"noun"	"meme"	"インターネット・ミーム"	""
+"loan-jazz"	"jazz"	"a style of music with roots in African American traditions, often featuring improvisation"	"english_loan"	""	"noun"	"jazz"	"ジャズ"	""
+"loan-hip-hop"	"hip-hop"	"a cultural movement that includes rap, DJing, dance, and graffiti, or the music associated with it"	"english_loan"	""	"noun"	"hip-hop"	"ヒップホップ"	""
+"loan-t-shirt"	"T-shirt"	"a collarless shirt, typically with short sleeves"	"english_loan"	""	"noun"	"T-shirt"	"Tシャツ"	""

@@ -1199,6 +1199,7 @@ window.SSEYNOY_JA={
     "(儕). The possessive ending": "（儕）です。所有接尾辞",
     "follows the plural suffix.": "は複数接尾辞の後に付きます。",
     "Download the core lexicon": "基礎語彙表をダウンロード",
+    "English loanword": "英語からの借用語",
     "SKIP TO CONTENT": "本文へ移動",
     "LOOK UP A WORD OR CHARACTER": "語や漢字を調べる",
     "LEARNING PATH": "学習コース",
@@ -2379,7 +2380,8 @@ window.SSEYNOY_JA={
     "THE PLURAL SUFFIX IS": "複数接尾辞は",
     "(儕). THE POSSESSIVE ENDING": "（儕）です。所有接尾辞",
     "FOLLOWS THE PLURAL SUFFIX.": "は複数接尾辞の後に付きます。",
-    "DOWNLOAD THE CORE LEXICON": "基礎語彙表をダウンロード"
+    "DOWNLOAD THE CORE LEXICON": "基礎語彙表をダウンロード",
+    "ENGLISH LOANWORD": "英語からの借用語"
   },
   "blocks": {
     "sseynoy-about.html": {

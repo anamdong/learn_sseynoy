@@ -8,7 +8,7 @@
   try { localStorage.setItem(KEY,language); } catch {}
   const catalog=window.SSEYNOY_JA||{};
   const strings=catalog.strings||{};
-  const wordGlosses=new Map((typeof SSEYNOY_LEXICON==='undefined'?[]:SSEYNOY_LEXICON.core).map(w=>[w.english_gloss,w.japanese_gloss]));
+  const wordGlosses=new Map((typeof SSEYNOY_LEXICON==='undefined'?[]:[...SSEYNOY_LEXICON.core,...(SSEYNOY_LEXICON.loanwords||[])]).map(w=>[w.english_gloss,w.japanese_gloss]));
   const textRecords=new WeakMap(),attributeRecords=new WeakMap(),blockRecords=new WeakMap();
   const file=location.pathname.split('/').pop()||'index.html';
   const blockSelector='article p,article h1,article h2,article h3,article dt,article dd,article th,article td,article caption,article summary,article .example span,article footer,article .sources>li,article>ul>li,article>ol>li,.article-contents a,.article-contents summary,.article-contents strong';

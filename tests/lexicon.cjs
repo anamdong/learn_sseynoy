@@ -33,16 +33,30 @@ const dictionaryURL = pathToFileURL(dictionaryRoot + '/').href;
             assert.equal(core.find(word => word.character === character)?.form, form, character);
         }
         assert.equal(core.find(word => word.character === '語')?.headword, 'language');
+        const loans = await page.evaluate(() => SSEYNOY_LEXICON.loanwords);
+        for (const form of ['sandwich', 'byte', 'menu', 'hot dog', 'hip-hop', 'T-shirt']) {
+            const loan = loans.find(word => word.form === form);
+            assert.ok(loan, form);
+            assert.equal(loan.character, '', form);
+            assert.deepEqual(loan.readings, [], form);
+        }
 
         const company = core.find(word => word.headword === 'company');
         assert.equal(company.character, '會社');
         const query = page.locator('#search');
+        await query.fill('sandwich');
+        assert.equal(await page.locator('#dictionaryDetail h2').innerText(), 'sandwich');
+        assert.match(await page.locator('#dictionaryDetail').innerText(), /English loanword/);
+        assert.match(await page.locator('#wordResults').innerText(), /三文治/u);
         await query.fill(company.character);
         await page.locator('.entry-select').first().click();
         assert.match(await page.locator('#dictionaryDetail').innerText(), /hwàeisáe/);
         assert.match(await page.locator('#dictionaryDetail').innerText(), /company/);
         await page.locator('[data-language-select]').selectOption('ja');
         assert.match(await page.locator('#dictionaryDetail').innerText(), /会社/u);
+        await query.fill('メニュー');
+        assert.equal(await page.locator('#dictionaryDetail h2').innerText(), 'menu');
+        assert.match(await page.locator('#dictionaryDetail').innerText(), /英語からの借用語/u);
         await query.fill('海');
         await page.locator('.entry-select').filter({hasText: /^pa 海/u}).click();
         assert.match(await page.locator('#dictionaryDetail').innerText(), /\bpa\b/);
@@ -60,6 +74,11 @@ const dictionaryURL = pathToFileURL(dictionaryRoot + '/').href;
         assert.equal(await page.locator('#lexicon-results li').count(), 40);
         await page.locator('#lexicon-more').click();
         assert.equal(await page.locator('#lexicon-results li').count(), 80);
+        await page.locator('#word-query').fill('byte');
+        assert.match(await page.locator('#lexicon-results li').first().innerText(), /^byte\b/);
+        assert.match(await page.locator('#lexicon-results').innerText(), /字節/u);
+        await page.locator('#word-query').fill('t-shirt');
+        assert.match(await page.locator('#lexicon-results li').first().innerText(), /^T-shirt\b/);
         await page.locator('#word-query').fill('龍');
         assert.match(await page.locator('#lexicon-results li').first().innerText(), /\bla\s*龍/u);
         await page.locator('#word-query').fill('company');

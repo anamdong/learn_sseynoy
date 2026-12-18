@@ -8,4 +8,6 @@ Start from SVO. Preserve the source distinction between topic fronting and **zà
 
 Check lexical register before selecting a reading. The core lexicon supplies Sino-derived words with glosses and character segmentation. Consult the current character tables for new Hanzi transcription. Readings in the character tables can coexist with separate colloquial forms. Preserve tone accents and phonotactic boundaries in both strata. Bracket unknown forms and record unresolved pronunciation or semantic choices. The unmarked tone is level, acute accents mark rising tone, and grave accents mark falling tone.
 
+The [direct English loans](data/english-loanwords.tsv) retain their listed English spellings, including case, spaces, and hyphens. They are Latin-script words with bilingual glosses. Pronunciation is unspecified in this list. Existing Sino-derived equivalents remain available, including 三文治 for `sandwich`, 字節 for `byte`, and 餐牌 for the restaurant sense of `menu`.
+
 The project preserves the dated translator recipe in the November 25 upstream handoff ZIP. These current rules incorporate the later creator corrections for relatives, mass quantification, and plural marking.
